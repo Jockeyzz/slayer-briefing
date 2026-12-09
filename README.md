@@ -6,7 +6,7 @@ the monster attacks with and its weakness, and which items you own to wear and b
 Information only: the plugin never automates gameplay, sends input or changes menus. It does not say which prayer to
 use, because Jagex's third-party client guidelines forbid that.
 
-![Overlay](docs/screenshots/overlay.png)
+![Overlay](overlay.png)
 
 ## What it shows
 
@@ -25,7 +25,7 @@ and the weapon and style to use from what you own.
 - **Location:** route, arrival point, needs, area facts (multicombat, cannon, safespot), other places, and places
   that are out of reach with the reason.
 
-<img src="docs/screenshots/panel-client.png" alt="Side panel" width="233">
+<img src="panel-client.png" alt="Side panel" width="233">
 
 ## Getting started
 
