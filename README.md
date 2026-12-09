@@ -25,10 +25,7 @@ and the weapon and style to use from what you own.
 - **Location:** route, arrival point, needs, area facts (multicombat, cannon, safespot), other places, and places
   that are out of reach with the reason.
 
-<img src="docs/screenshots/panel.png" alt="Side panel" width="225">
-
-*The renders above come from the plugin's snapshot tests. Item pictures there are lettered placeholders; the client
-shows the real item sprites.*
+<img src="docs/screenshots/panel.png" alt="Side panel" width="233">
 
 ## Getting started
 
