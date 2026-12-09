@@ -44,7 +44,8 @@ import net.runelite.client.util.ImageUtil;
 @PluginDescriptor(
 	name = "Slayer Briefing",
 	description = "Where and how to do your current slayer task, with gear advice from items you own",
-	tags = {"slayer", "task", "gear", "location"}
+	tags = {"slayer", "slayer task", "task", "gear", "loadout", "dps", "location", "teleport", "weakness", "monster",
+		"ironman"}
 )
 public class SlayerCompanionPlugin extends Plugin
 {
