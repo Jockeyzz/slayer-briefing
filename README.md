@@ -25,7 +25,7 @@ and the weapon and style to use from what you own.
 - **Location:** route, arrival point, needs, area facts (multicombat, cannon, safespot), other places, and places
   that are out of reach with the reason.
 
-<img src="docs/screenshots/panel.png" alt="Side panel" width="233">
+<img src="docs/screenshots/panel-client.png" alt="Side panel" width="233">
 
 ## Getting started
 
