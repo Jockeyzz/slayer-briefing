@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "taskId": 66,
+  "page": null,
+  "locations": [
+    {
+      "id": "mourner-tunnels",
+      "name": "Mourner Tunnels",
+      "konarAreaId": 28,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1988,
+            4659
+          ],
+          [
+            1988,
+            4664
+          ],
+          [
+            1990,
+            4651
+          ],
+          [
+            1992,
+            4656
+          ],
+          [
+            1993,
+            4632
+          ],
+          [
+            1994,
+            4647
+          ],
+          [
+            1994,
+            4660
+          ],
+          [
+            1995,
+            4650
+          ],
+          [
+            1996,
+            4664
+          ],
+          [
+            1999,
+            4638
+          ],
+          [
+            2000,
+            4645
+          ],
+          [
+            2020,
+            4659
+          ],
+          [
+            2021,
+            4664
+          ],
+          [
+            2023,
+            4655
+          ],
+          [
+            2024,
+            4661
+          ],
+          [
+            2028,
+            4660
+          ],
+          [
+            2029,
+            4664
+          ],
+          [
+            2032,
+            4657
+          ],
+          [
+            2033,
+            4662
+          ]
+        ],
+        "amount": 19,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Dark_beast",
+      "tableNote": "The task page's Location comparison table (row 'Mourner Tunnels'); copied because datagen.wikitable cannot read this page ('no table in the locations section').",
+      "monsterKeys": [
+        "dark-beast"
+      ],
+      "routes": [
+        {
+          "methodId": "slayer-ring-dark-beasts",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_ring",
+      "routesNote": "The slayer ring's Dark Beasts teleport lands in their chamber; otherwise the tunnels are entered from the Mourner HQ basement in West Ardougne (mourner gear/new key until Song of the Elves)."
+    },
+    {
+      "id": "iorwerth-dungeon",
+      "name": "Iorwerth Dungeon (Prifddinas)",
+      "konarAreaId": 42,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3158,
+            12427
+          ],
+          [
+            3161,
+            12422
+          ],
+          [
+            3165,
+            12431
+          ],
+          [
+            3169,
+            12425
+          ],
+          [
+            3219,
+            12391
+          ],
+          [
+            3224,
+            12385
+          ],
+          [
+            3226,
+            12393
+          ],
+          [
+            3228,
+            12399
+          ],
+          [
+            3232,
+            12388
+          ],
+          [
+            3234,
+            12394
+          ]
+        ],
+        "amount": 10,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Dark_beast",
+      "tableNote": "The task page's Location comparison table (row 'Iorwerth Dungeon').",
+      "monsterKeys": [
+        "dark-beast"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routes": [],
+      "routesNote": "The Iorwerth Dungeon page names no teleport; its entrance is in Prifddinas' Iorwerth district."
+    }
+  ]
+}

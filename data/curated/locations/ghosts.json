@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "taskId": 12,
+  "page": "Slayer task/Ghosts",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "ghost#level-19"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "stronghold-of-security-sepulchre-of-death",
+      "row": "[[Stronghold of Security]]: [[Sepulchre of Death]]",
+      "name": "Stronghold of Security (Sepulchre of Death)",
+      "monsterKeys": [
+        "ghost#level-76",
+        "ghost#level-77"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-cooks-guild",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "varrock-teleport",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "The Stronghold is entered through a hole in Barbarian Village; the Barbarian Village page lists the skull sceptre, skills necklace (Cooks' Guild), amulet of glory (Edgeville) and Varrock Teleport. Each level below the first is reached through the previous one."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon",
+      "monsterKeys": [
+        "ghost#level-19"
+      ],
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    }
+  ]
+}

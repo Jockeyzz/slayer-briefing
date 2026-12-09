@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "taskId": 83,
+  "page": "Slayer task/Suqah",
+  "locations": [
+    {
+      "id": "lunar-isle-north",
+      "row": "North [[Lunar Isle]]",
+      "name": "Lunar Isle (north)",
+      "monsterKeys": [
+        "suqah#1",
+        "suqah#2",
+        "suqah#3",
+        "suqah#4",
+        "suqah#5",
+        "suqah#6",
+        "suqah#7"
+      ],
+      "monsterKeysNote": "The Suqah versions (1-7) are not tied to places on the wiki; all are level 111.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Lunar Diplomacy",
+              "questId": "LUNAR_DIPLOMACY",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Lunar Diplomacy gives access to Lunar Isle."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lunar_Isle",
+      "routes": [
+        {
+          "methodId": "moonclan-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lunar_Isle"
+    },
+    {
+      "id": "lunar-isle-south-west",
+      "row": "South-west [[Lunar Isle]]",
+      "name": "Lunar Isle (south-west, melee only)",
+      "monsterKeys": [
+        "suqah#1",
+        "suqah#2",
+        "suqah#3",
+        "suqah#4",
+        "suqah#5",
+        "suqah#6",
+        "suqah#7"
+      ],
+      "monsterKeysNote": "The Suqah versions (1-7) are not tied to places on the wiki; all are level 111.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Lunar Diplomacy",
+              "questId": "LUNAR_DIPLOMACY",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Lunar Diplomacy gives access to Lunar Isle."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lunar_Isle",
+      "routes": [
+        {
+          "methodId": "moonclan-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lunar_Isle"
+    },
+    {
+      "id": "lunar-isle-south-east",
+      "row": "South-east [[Lunar Isle]]",
+      "name": "Lunar Isle (south-east)",
+      "monsterKeys": [
+        "suqah#1",
+        "suqah#2",
+        "suqah#3",
+        "suqah#4",
+        "suqah#5",
+        "suqah#6",
+        "suqah#7"
+      ],
+      "monsterKeysNote": "The Suqah versions (1-7) are not tied to places on the wiki; all are level 111.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Lunar Diplomacy",
+              "questId": "LUNAR_DIPLOMACY",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Lunar Diplomacy gives access to Lunar Isle."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lunar_Isle",
+      "routes": [
+        {
+          "methodId": "moonclan-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lunar_Isle"
+    }
+  ]
+}

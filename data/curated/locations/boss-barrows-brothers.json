@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 17,
+  "page": null,
+  "locations": [
+    {
+      "id": "barrows",
+      "name": "Barrows (crypts)",
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Barrows",
+      "tableNote": "The brothers appear in their crypts under the six mounds; the page gives no map point for them.",
+      "monsterKeys": [
+        "ahrim-the-blighted",
+        "dharok-the-wretched",
+        "guthan-the-infested",
+        "karil-the-tainted",
+        "torag-the-corrupted",
+        "verac-the-defiled"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        },
+        {
+          "type": "quest",
+          "quest": "His Faithful Servants",
+          "questId": "HIS_FAITHFUL_SERVANTS",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Barrows",
+      "requirementsNote": "Started His Faithful Servants is needed to dig into the crypts. Starting Nature Spirit is only needed for walking routes through the Mort Myre gate.",
+      "routes": [
+        {
+          "methodId": "barrows-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "barrows-teleport-tablet",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barrows"
+    }
+  ]
+}

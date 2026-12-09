@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "taskId": 22,
+  "page": "Slayer task/Dogs",
+  "locations": [
+    {
+      "id": "hosidius-marketplace",
+      "name": "Hosidius marketplace",
+      "row": "[[Hosidius]] marketplace",
+      "monsterKeys": [
+        "guard-dog#hosidius"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-glade",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Hosidius"
+    },
+    {
+      "id": "west-of-nardah",
+      "name": "West of Nardah",
+      "row": "West of [[Nardah]]",
+      "monsterKeys": [
+        "jackal"
+      ],
+      "requirementsNote": "The task page notes that some protection from the desert heat is required (not modelled).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Dogs",
+      "routesNote": "The task page: jackals are easiest to reach directly west of fairy ring DLQ."
+    },
+    {
+      "id": "brimhaven-dungeon",
+      "name": "Brimhaven Dungeon (central)",
+      "row": "Central [[Brimhaven Dungeon]]",
+      "monsterKeys": [
+        "wild-dog#normal"
+      ],
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Axe (to cut the vines)",
+          "itemIds": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            25378,
+            30352,
+            13241,
+            25066,
+            30347,
+            23279,
+            23673,
+            20011
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (875 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 875
+            },
+            {
+              "type": "unknown",
+              "note": "One-off 1,000,000 coin payment to Saniboch for permanent access (not readable by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "requirementsNote": "Saniboch charges 875 coins per entry (or 1,000,000 once); an axe and 10 Woodcutting cut the vines (a blessed axe does not work). Axe ids from the cache extract: standard axes, dragon/infernal/crystal/gilded/3rd age; felling axes not included (the page does not say).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ckr",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-karamja",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "routesNote": "From fairy ring CKR walk north to the entrance; from the Karamja glory teleport run west then south."
+    }
+  ]
+}

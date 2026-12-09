@@ -1,0 +1,47 @@
+{
+  "_comment": "Ammunition rules the wiki tables state only in prose. Read by tools/datagen/datagen/ammo.py; every entry has a source and a reason.",
+  "ammunition": [
+    {
+      "ammo": ["Bone bolts"],
+      "kind": "BOLT",
+      "exclusive": ["Dorgeshuun crossbow"],
+      "reason": "Not in the Ammunition page's bolt table; the Bolts page says they 'are only usable with the Dorgeshuun crossbow'.",
+      "source": "https://oldschool.runescape.wiki/w/Bolts"
+    },
+    {
+      "ammo": ["Bronze brutal", "Iron brutal", "Steel brutal", "Black brutal", "Mithril brutal", "Adamant brutal", "Rune brutal"],
+      "kind": "ARROW",
+      "exclusive": ["Ogre bow", "Comp ogre bow"],
+      "reason": "Brutal arrows have level 'Varies' on the Ammunition page; the Brutal arrows page says they can only be fired from ogre bows and composite ogre bows.",
+      "source": "https://oldschool.runescape.wiki/w/Brutal_arrows"
+    }
+  ],
+  "aliases": [
+    {
+      "ammo": ["Opal dragon bolts (e)", "Jade dragon bolts (e)", "Pearl dragon bolts (e)", "Topaz dragon bolts (e)", "Sapphire dragon bolts (e)", "Emerald dragon bolts (e)", "Ruby dragon bolts (e)", "Diamond dragon bolts (e)", "Dragonstone dragon bolts (e)", "Onyx dragon bolts (e)"],
+      "sameAs": "Dragon bolts",
+      "reason": "Enchanted dragon bolts are dragon bolts with gem tips (Bolts page, 'Gem-tipped and enchanted dragon bolts'); the Ammunition table lists only plain dragon bolts.",
+      "source": "https://oldschool.runescape.wiki/w/Bolts"
+    }
+  ],
+  "weapons": [
+    {
+      "weapon": "Dorgeshuun crossbow",
+      "ammo": ["Bronze bolts", "Barbed bolts", "Blurite bolts", "Iron bolts", "Bone bolts"],
+      "reason": "Up to iron bolts except silver, no tipped bolts except barbed, plus bone bolts.",
+      "source": "https://oldschool.runescape.wiki/w/Crossbow_(weapon)"
+    },
+    {
+      "weapon": "Ogre bow",
+      "ammo": ["Ogre arrow", "Bronze brutal", "Iron brutal", "Steel brutal", "Black brutal", "Mithril brutal"],
+      "reason": "Ogre arrows and brutal arrows up to mithril (Bow page); Brutal arrows page table order bronze, iron, steel, black, mithril, adamant, rune.",
+      "source": "https://oldschool.runescape.wiki/w/Brutal_arrows"
+    },
+    {
+      "weapon": "Comp ogre bow",
+      "ammo": ["Ogre arrow", "Bronze brutal", "Iron brutal", "Steel brutal", "Black brutal", "Mithril brutal", "Adamant brutal", "Rune brutal"],
+      "reason": "Ogre arrows and all brutal arrows (Bow page; Brutal arrows page: composite ogre bows can fire all types).",
+      "source": "https://oldschool.runescape.wiki/w/Brutal_arrows"
+    }
+  ]
+}

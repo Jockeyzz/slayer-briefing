@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taskId": 110,
+  "page": null,
+  "locations": [
+    {
+      "id": "chaos-temple-wilderness",
+      "name": "Chaos Temple (Wilderness)",
+      "wilderness": true,
+      "wildernessNote": "Chaos Temple page: 'located around level 11 Wilderness'.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3229,
+            3613
+          ],
+          [
+            3231,
+            3607
+          ],
+          [
+            3235,
+            3615
+          ],
+          [
+            3245,
+            3616
+          ],
+          [
+            3249,
+            3608
+          ],
+          [
+            3249,
+            3611
+          ],
+          [
+            3231,
+            3610
+          ],
+          [
+            3232,
+            3615
+          ],
+          [
+            3239,
+            3613
+          ],
+          [
+            3240,
+            3603
+          ],
+          [
+            3241,
+            3607
+          ],
+          [
+            3247,
+            3613
+          ],
+          [
+            3249,
+            3606
+          ]
+        ],
+        "amount": 13,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Elder_Chaos_druid",
+      "tableNote": "Pins (13) from the Elder Chaos druid page; 'The area is also multi-combat' from the Chaos Temple (Wilderness) page.",
+      "monsterKeys": [
+        "elder-chaos-druid"
+      ],
+      "routes": [
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chaos_Temple_(Wilderness)",
+      "routesNote": "Burning amulet lands at the north entrance in level 15 Wilderness; or ring of dueling to the Ferox Enclave and run east."
+    }
+  ]
+}

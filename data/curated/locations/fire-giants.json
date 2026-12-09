@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "taskId": 16,
+  "page": "Slayer task/Fire giants",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "fire-giant#level-104",
+        "fire-giant#level-109"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "stronghold-slayer-cave",
+      "row": "[[Stronghold Slayer Cave]]",
+      "name": "Stronghold Slayer Cave",
+      "routes": [
+        {
+          "methodId": "slayer-ring-stronghold-slayer-cave",
+          "path": [
+            "stronghold-slayer-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stronghold_Slayer_Cave",
+      "taskOnly": true,
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "konarAreaId": 2
+    },
+    {
+      "id": "deep-wilderness-dungeon",
+      "row": "[[Deep Wilderness Dungeon]]",
+      "name": "Deep Wilderness Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Deep Wilderness Dungeon page: 'It is entirely single-way combat and covers level 49 to 56 Wilderness.'",
+      "requirementsNote": "No access requirement stated. Deep Wilderness Dungeon page: without the crevice shortcut (46 Agility and the medium Wilderness Diary) the way passes shadow spiders that drain Prayer.",
+      "routes": [
+        {
+          "methodId": "ice-plateau-teleport",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Deep_Wilderness_Dungeon",
+      "routesNote": "Deep Wilderness Dungeon page: Ice Plateau Teleport and run east (~90 tiles); the Edgeville/Ardougne lever and run west past the Mage Arena (needs a knife or slash weapon for the web at the Deserted Keep); or the level 44 obelisk, north to the gate in the Wilderness fence, then east."
+    },
+    {
+      "id": "brimhaven-dungeon",
+      "row": "[[Brimhaven Dungeon]]",
+      "name": "Brimhaven Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "monsterKeysNote": "Fire giant page: the level 86 version; access and routes as in dogs.json (Brimhaven Dungeon page).",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Axe (to cut the vines)",
+          "itemIds": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            25378,
+            30352,
+            13241,
+            25066,
+            30347,
+            23279,
+            23673,
+            20011
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (875 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 875
+            },
+            {
+              "type": "unknown",
+              "note": "One-off 1,000,000 coin payment to Saniboch for permanent access (not readable by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "requirementsNote": "Saniboch charges 875 coins per entry (or 1,000,000 once); an axe and 10 Woodcutting cut the vines (a blessed axe does not work). Axe ids from the cache extract: standard axes, dragon/infernal/crystal/gilded/3rd age; felling axes not included (the page does not say).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ckr",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-karamja",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "routesNote": "From fairy ring CKR walk north to the entrance; from the Karamja glory teleport run west then south.",
+      "konarAreaId": 5
+    },
+    {
+      "id": "karuulm-slayer-dungeon",
+      "row": "[[Karuulm Slayer Dungeon]]",
+      "name": "Karuulm Slayer Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; from fairy ring CIR the mountain is a short walk north.",
+      "konarAreaId": 3
+    },
+    {
+      "id": "isle-of-souls-dungeon",
+      "row": "[[Isle of Souls Dungeon]]",
+      "name": "Isle of Souls Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-bjp",
+          "path": [
+            "isle-of-souls-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Isle_of_Souls_Dungeon",
+      "routesNote": "'teleporting to fairy ring code BJP on the northern coast of the isle, then running south-east'. The Soul Wars minigame teleport is not curated.",
+      "konarAreaId": 47
+    },
+    {
+      "id": "waterfall-dungeon",
+      "row": "[[Waterfall Dungeon]]",
+      "name": "Waterfall Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "konarAreaId": 8,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Waterfall Quest",
+              "questId": "WATERFALL_QUEST",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "During the Waterfall Quest, Glarial's amulet in the inventory or worn gives entry."
+            }
+          ]
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Rope",
+              "itemIds": [
+                954
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KANDARIN",
+              "tier": "MEDIUM"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Waterfall_Dungeon",
+      "routes": [
+        {
+          "methodId": "games-necklace-barbarian-outpost",
+          "path": [
+            "waterfall-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Waterfall_Dungeon",
+      "routesNote": "Games necklace to the Barbarian Outpost, run south to Baxtorian Falls, then the log raft and rope (page)."
+    },
+    {
+      "id": "giants-den",
+      "row": "[[Giants' Den]]",
+      "name": "Giants' Den",
+      "monsterKeys": [
+        "fire-giant#level-104",
+        "fire-giant#level-109"
+      ],
+      "monsterKeysNote": "Task page row: levels 104, 109 (the Catacombs variants).",
+      "konarAreaId": 48,
+      "requirementsNote": "No access requirement stated. Giants' Den page: the Catacombs vine ladder must be used once to unlock the strange passage (the catacombs route uses the ladder itself).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [
+            "giants-den-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kharedsts-memoirs-history-and-hearsay",
+          "path": [
+            "giants-den-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Giants%27_Den",
+      "routesNote": "Giants' Den page: fairy ring DJR and run south-west along the coast to the cave south of the dock; Kharedst's memoirs 'History and Hearsay' and run south-west then north-west; or Kourend Castle Teleport / Xeric's talisman (Xeric's Heart), enter the Catacombs, run west to the skeletons and climb the vine ladder (2 transitions). The Lovakengj minecart to Shayzien West is not modelled."
+    },
+    {
+      "id": "charred-dungeon",
+      "row": "[[Charred Dungeon]]",
+      "name": "Charred Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 60,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "Charred Island can only be reached by sailing a player-owned boat there (or Teleport to Boat with a docked boat); a rope is needed on the dark hole the first time (one spawns on the island)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Charred_Dungeon",
+      "requirementsNote": "Charred Island 'requires level 60 Sailing' to dock, unboosted (Charred Island page); task page row: 'Requires level 60 Sailing to access.'",
+      "routes": [
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [
+            "charred-island-mooring",
+            "charred-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Nechryael",
+      "routesNote": "Slayer task/Nechryael: the Charred Dungeon 'is very close to Wyrmscraig, allowing for reasonably quick access with a necklace of passage should the player not have a boat docked at Charred Island'. The sail from Wyrmscraig to Charred Island has no wiki coordinates, so this route is not timed against others. Sailing from Red Rock / the Void Knights' Outpost and Teleport to Boat cannot be expressed as routes."
+    },
+    {
+      "id": "smoke-dungeon",
+      "row": "[[Smoke Dungeon]]",
+      "name": "Smoke Dungeon",
+      "monsterKeys": [
+        "fire-giant#level-86"
+      ],
+      "rowNote": "Task page: Konar 'won't assign them in the Smoke Dungeon', so no konarAreaId.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Desert Treasure I",
+              "questId": "DESERT_TREASURE_I",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Progressing Desert Treasure I up to constructing the mystical mirrors is enough to enter."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Smoke_Dungeon",
+      "requirementsNote": "Smoke Dungeon: 'Progressing the quest up until constructing the mystical mirrors is required to be able to enter the dungeon.' A facemask, slayer helmet or gas mask protects from the smoke. The western, multicombat part is task-only (Dusty Aliv; no cannon there).",
+      "routes": [
+        {
+          "methodId": "pollnivneach-teleport",
+          "path": [
+            "smoke-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [
+            "smoke-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Smoke_Dungeon",
+      "routesNote": "Pollnivneach house teleport (redirected tablet), or fairy ring DLQ north of Nardah. Magic carpet and Jaldraocht Pyramid routes are not curated."
+    }
+  ]
+}

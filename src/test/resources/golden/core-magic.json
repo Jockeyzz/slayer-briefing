@@ -1,0 +1,1131 @@
+{
+ "cases": [
+  {
+   "equipment": {
+    "body": 4091,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4093,
+    "neck": 1712,
+    "weapon": 1381
+   },
+   "expected": {
+    "accuracy": 0.9658335969629864,
+    "attackRoll": 6321,
+    "attackSpeed": 5,
+    "defenceRoll": 430,
+    "dps": 1.3235497439863146,
+    "maxHit": 8,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "cow#1",
+   "name": "wind-strike-low-cow-autocast-air-staff",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "spell": "Wind Strike",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4091,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4093,
+    "neck": 1712,
+    "weapon": 1381
+   },
+   "expected": {
+    "accuracy": 0.8804648588821251,
+    "attackRoll": 1806,
+    "attackSpeed": 5,
+    "defenceRoll": 430,
+    "dps": 0.6456742298468918,
+    "maxHit": 4,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "cow#1",
+   "name": "wind-strike-tier-mag5",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 5,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "spell": "Wind Strike",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4091,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4093,
+    "neck": 1712,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9361505812880605,
+    "attackRoll": 5418,
+    "attackSpeed": 5,
+    "defenceRoll": 690,
+    "dps": 1.7422802485083353,
+    "maxHit": 11,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "cave-crawler#standard-1",
+   "name": "earth-bolt-tier-below-fire-bolt",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 33,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "spell": "Earth Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4091,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4093,
+    "neck": 1712,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9390523163642769,
+    "attackRoll": 5676,
+    "attackSpeed": 5,
+    "defenceRoll": 690,
+    "dps": 1.9021828972507149,
+    "maxHit": 12,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "cave-crawler#standard-1",
+   "name": "fire-bolt-low-crawler",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 35,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "spell": "Fire Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4091,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4093,
+    "neck": 1712,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9824422651059791,
+    "attackRoll": 6321,
+    "attackSpeed": 5,
+    "defenceRoll": 220,
+    "dps": 1.346309770700786,
+    "maxHit": 8,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Defensive Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "chicken#normal",
+   "name": "fire-strike-low-goblin-defensive-autocast",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "spell": "Fire Strike",
+   "style": "Spell",
+   "styleStance": "Defensive Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9791571975845724,
+    "attackRoll": 15400,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.7924112671856323,
+    "maxHit": 17,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "nechryael#normal",
+   "name": "fire-blast-mid-nechryael-magic-pot",
+   "potions": [
+    "MAGIC"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Fire Blast",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9806928906531938,
+    "attackRoll": 16625,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.6100868728392927,
+    "maxHit": 22,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "hellhound#level-127",
+   "name": "water-wave-mid-hellhound-mystic-might",
+   "prayers": [
+    "MYSTIC_MIGHT"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Water Wave",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 1409
+   },
+   "expected": {
+    "accuracy": 0.9781647506972315,
+    "attackRoll": 14700,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.413386196598223,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "lizardman-brute#standard",
+   "name": "iban-blast-mid-lizardman-brute",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Iban Blast",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 4675
+   },
+   "expected": {
+    "accuracy": 0.9787712452880101,
+    "attackRoll": 15120,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.928135264422547,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "ice-burst-mid-abyssal-demon-ancient-staff",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Ice Burst",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 4170
+   },
+   "expected": {
+    "accuracy": 0.9784114600847401,
+    "attackRoll": 14868,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.935234380254221,
+    "maxHit": 18,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "bloodveld#normal",
+   "name": "magic-dart-mid-bloodveld-slayers-staff",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 4170
+   },
+   "expected": {
+    "accuracy": 0.9846315890266673,
+    "attackRoll": 20886,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.4462105615933347,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "bloodveld#normal",
+   "name": "magic-dart-max-bloodveld-slayers-staff-heart",
+   "potions": [
+    "IMBUED_HEART"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 21006
+   },
+   "expected": {
+    "accuracy": 0.6782131979695432,
+    "attackRoll": 24624,
+    "attackSpeed": 5,
+    "defenceRoll": 15846,
+    "dps": 3.7368217378321886,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "lizardman-shaman#standard",
+   "name": "fire-surge-max-kodai-lizardman-shaman",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 21006
+   },
+   "expected": {
+    "accuracy": 0.7667559532569982,
+    "attackRoll": 33972,
+    "attackSpeed": 5,
+    "defenceRoll": 15846,
+    "dps": 4.352252839439724,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "lizardman-shaman#standard",
+   "name": "fire-surge-max-kodai-lizardman-shaman-augury",
+   "potions": [
+    "SATURATED_HEART"
+   ],
+   "prayers": [
+    "AUGURY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 21006
+   },
+   "expected": {
+    "accuracy": 0.18155872947112262,
+    "attackRoll": 28500,
+    "attackSpeed": 5,
+    "defenceRoll": 78486,
+    "dps": 1.3025463394632815,
+    "maxHit": 43,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "night-beast",
+   "name": "ice-barrage-max-kodai-night-beast",
+   "prayers": [
+    "MYSTIC_VIGOUR"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Ice Barrage",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 21006
+   },
+   "expected": {
+    "accuracy": 0.48136998084216287,
+    "attackRoll": 24624,
+    "attackSpeed": 5,
+    "defenceRoll": 25576,
+    "dps": 2.8124486843648593,
+    "maxHit": 35,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "malevolent-mage",
+   "name": "blood-blitz-max-kodai-malevolent-mage",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Blood Blitz",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 6914
+   },
+   "expected": {
+    "accuracy": 0.352438590245639,
+    "attackRoll": 25740,
+    "attackSpeed": 5,
+    "defenceRoll": 36516,
+    "dps": 1.4144535421858315,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "aquanite#no-lure",
+   "name": "shadow-burst-max-master-wand-aquanite",
+   "prayers": [
+    "MYSTIC_LORE"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Shadow Burst",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 2415
+   },
+   "expected": {
+    "accuracy": 0.7348416289592761,
+    "attackRoll": 14364,
+    "attackSpeed": 5,
+    "defenceRoll": 7616,
+    "dps": 2.5830796654326074,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "elder-chaos-druid",
+   "name": "saradomin-strike-mid-saradomin-staff-elder-druid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Saradomin Strike",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9792649053678703,
+    "attackRoll": 15480,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 4.302830644798218,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "bloodveld#normal",
+   "name": "trident-seas-accurate-mid-bloodveld",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9787712452880101,
+    "attackRoll": 15120,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 4.300661532326106,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Longrange",
+     "stance": "Longrange",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "bloodveld#normal",
+   "name": "trident-seas-longrange-mid-bloodveld",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Longrange"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 12899
+   },
+   "expected": {
+    "accuracy": 0.4128214256373744,
+    "attackRoll": 30150,
+    "attackSpeed": 4,
+    "defenceRoll": 36516,
+    "dps": 3.444373886669556,
+    "maxHit": 40,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "aquanite#no-lure",
+   "name": "trident-swamp-accurate-max-aquanite",
+   "prayers": [
+    "AUGURY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 22323
+   },
+   "expected": {
+    "accuracy": 0.9905521544619732,
+    "attackRoll": 33975,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 10.366403449820789,
+    "maxHit": 55,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "sanguinesti-accurate-max-abyssal-demon",
+   "potions": [
+    "SATURATED_HEART"
+   ],
+   "prayers": [
+    "AUGURY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 28585
+   },
+   "expected": {
+    "accuracy": 0.9605814396343786,
+    "attackRoll": 15753,
+    "attackSpeed": 4,
+    "defenceRoll": 1240,
+    "dps": 3.8223136452117976,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "elf-warrior#1",
+   "name": "warped-sceptre-accurate-mid-elf-warrior",
+   "prayers": [
+    "MYSTIC_WILL"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 27665
+   },
+   "expected": {
+    "accuracy": 0.4773820229112093,
+    "attackRoll": 24420,
+    "attackSpeed": 4,
+    "defenceRoll": 25576,
+    "dps": 3.287851677403182,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "malevolent-mage",
+   "name": "accursed-sceptre-accurate-max-malevolent-mage",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "weapon": 27275
+   },
+   "expected": {
+    "accuracy": 0.4828952565392995,
+    "attackRoll": 75802,
+    "attackSpeed": 5,
+    "defenceRoll": 78486,
+    "dps": 4.992472652263446,
+    "maxHit": 62,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "night-beast",
+   "name": "shadow-accurate-max-night-beast",
+   "potions": [
+    "SATURATED_HEART"
+   ],
+   "prayers": [
+    "AUGURY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "weapon": 27275
+   },
+   "expected": {
+    "accuracy": 0.8538465794861391,
+    "attackRoll": 54216,
+    "attackSpeed": 5,
+    "defenceRoll": 15846,
+    "dps": 7.689794043129714,
+    "maxHit": 54,
+    "oracleStyle": {
+     "name": "Longrange",
+     "stance": "Longrange",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "lizardman-shaman#standard",
+   "name": "shadow-longrange-max-lizardman-shaman",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Longrange"
+  },
+  {
+   "equipment": {
+    "body": 21021,
+    "feet": 13235,
+    "hands": 19544,
+    "head": 21018,
+    "legs": 21024,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 27251,
+    "weapon": 31113
+   },
+   "expected": {
+    "accuracy": 0.9895850231984685,
+    "attackRoll": 30820,
+    "attackSpeed": 3,
+    "defenceRoll": 640,
+    "dps": 9.361788473433133,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "nechryael#normal",
+   "name": "eye-of-ayak-accurate-max-nechryael",
+   "prayers": [
+    "AUGURY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 4712,
+    "feet": 4097,
+    "hands": 4095,
+    "head": 4089,
+    "legs": 4714,
+    "neck": 12002,
+    "ring": 11770,
+    "shield": 6889,
+    "weapon": 31113
+   },
+   "expected": {
+    "accuracy": 0.815167226938636,
+    "attackRoll": 17550,
+    "attackSpeed": 3,
+    "defenceRoll": 6486,
+    "dps": 4.775727188125342,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "catablepon#level-68",
+   "name": "eye-of-ayak-accurate-mid-catablepon",
+   "potions": [
+    "MAGIC"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Accurate"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py tools/oracle/cases/core.json core",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

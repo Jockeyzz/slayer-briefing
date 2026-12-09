@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "taskId": 50,
+  "page": "Slayer task/Jellies",
+  "locations": [
+    {
+      "id": "fremennik-slayer-dungeon",
+      "name": "Fremennik Slayer Dungeon",
+      "row": "[[Fremennik Slayer Dungeon]]",
+      "monsterKeys": [
+        "jelly#regular",
+        "jelly#grey",
+        "jelly#tan",
+        "jelly#olive",
+        "jelly#dark",
+        "jelly#green"
+      ],
+      "konarAreaId": 26,
+      "routes": [
+        {
+          "methodId": "slayer-ring-fremennik-slayer-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajr",
+          "path": [
+            "fremennik-slayer-dungeon-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "fremennik-slayer-dungeon-inside"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon",
+      "monsterKeysNote": "Non-Wilderness Jelly versions (the '(w)' versions are a separate infobox; the Jelly page lists FSD spawns as level 78 'Jelly')."
+    },
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "warped-jelly"
+      ],
+      "konarAreaId": 1,
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "taskOnly": true,
+      "wildernessNote": "Level 23-25 Wilderness and task only (Wilderness Slayer Cave page)",
+      "monsterKeys": [
+        "jelly#regular-w",
+        "jelly#grey-w",
+        "jelly#tan-w",
+        "jelly#olive-w",
+        "jelly#dark-w"
+      ],
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance",
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "wilderness-crabs-teleport",
+          "path": [
+            "wilderness-slayer-cave-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave, the Graveyard of Shadows (Carrallanger) or the level 19 obelisk, north from the Chaos Temple (burning amulet), or east from the Corporeal Beast's lair (games necklace) to the level 18 entrance; the Wilderness crabs teleport lands in level 33 and runs west to the level 29 entrance. The Hunter cape route is not modelled."
+    },
+    {
+      "id": "ruins-of-tapoyauik",
+      "row": "[[Ruins of Tapoyauik]]",
+      "name": "Ruins of Tapoyauik (bottom floor)",
+      "monsterKeys": [
+        "chilled-jelly"
+      ],
+      "konarAreaId": 51,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Heart of Darkness",
+          "questId": "THE_HEART_OF_DARKNESS",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Chilled_jelly",
+      "requirementsNote": "Chilled jelly: they 'require either completion of The Heart of Darkness or level 87 Sailing to reach'; the ruins and the lift need the quest (Ruins of Tapoyauik page).",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-twilight-temple",
+          "path": [
+            "tapoyauik-lift-platform-top"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "tapoyauik-lift-platform-bottom"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_of_Tapoyauik",
+      "routesNote": "Pendant of Ates to the Twilight Temple, near the lift; chilled jellies are on the bottom floor, 'north-east from lift platform'. Quetzal routes not curated."
+    },
+    {
+      "id": "grimstone-dungeon",
+      "row": "[[Grimstone Dungeon]]",
+      "name": "Grimstone Dungeon",
+      "monsterKeys": [
+        "chilled-jelly"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 87,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Grimstone",
+      "requirementsNote": "Grimstone requires 87 Sailing (not boostable) to moor on (as in frost-dragons.json); chilled jellies are 'to the north and west of the fairy ring' (Grimstone Dungeon page).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dlp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Grimstone_Dungeon",
+      "routesNote": "Fairy ring DLP is inside the dungeon (only after mooring on Grimstone once). Sailing to the island is not curated."
+    }
+  ]
+}

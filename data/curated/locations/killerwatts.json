@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "taskId": 73,
+  "page": null,
+  "locations": [
+    {
+      "id": "killerwatt-plane",
+      "name": "Killerwatt plane",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2642,
+            5202
+          ],
+          [
+            2642,
+            5212
+          ],
+          [
+            2643,
+            5224
+          ],
+          [
+            2644,
+            5206
+          ],
+          [
+            2646,
+            5226
+          ],
+          [
+            2647,
+            5198
+          ],
+          [
+            2647,
+            5219
+          ],
+          [
+            2650,
+            5211
+          ],
+          [
+            2651,
+            5204
+          ],
+          [
+            2652,
+            5230
+          ],
+          [
+            2655,
+            5225
+          ],
+          [
+            2656,
+            5210
+          ],
+          [
+            2656,
+            5218
+          ],
+          [
+            2657,
+            5229
+          ],
+          [
+            2660,
+            5199
+          ],
+          [
+            2663,
+            5211
+          ],
+          [
+            2663,
+            5223
+          ],
+          [
+            2664,
+            5201
+          ],
+          [
+            2666,
+            5197
+          ],
+          [
+            2666,
+            5216
+          ],
+          [
+            2666,
+            5222
+          ],
+          [
+            2669,
+            5204
+          ],
+          [
+            2671,
+            5226
+          ],
+          [
+            2672,
+            5211
+          ],
+          [
+            2673,
+            5201
+          ],
+          [
+            2675,
+            5215
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Killerwatt",
+      "tableNote": "Pins from the Killerwatt page's location map; 'A dwarf multicannon cannot be set up in the Killerwatt plane'. No amount is given.",
+      "monsterKeys": [
+        "killerwatt#idle",
+        "killerwatt#attacking"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Ernest the Chicken",
+          "questId": "ERNEST_THE_CHICKEN",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Killerwatt_plane",
+      "requirementsNote": "Insulated boots greatly reduce their damage (Killerwatt page).",
+      "routes": [
+        {
+          "methodId": "draynor-manor-teleport",
+          "path": [
+            "draynor-manor-portal-machine"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "draynor-manor-teleport-tablet",
+          "path": [
+            "draynor-manor-portal-machine"
+          ],
+          "then": "enter",
+          "transitions": 3
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Draynor_Manor",
+      "routesNote": "Climb to the top floor of Draynor Manor (plane 2: two staircases) and use Professor Oddenstein's portal machine."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 32,
+  "page": null,
+  "locations": [
+    {
+      "id": "shellbane-gryphon-cave",
+      "name": "Shellbane Gryphon Cave",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Shellbane_Gryphon_Cave",
+      "tableNote": "No wiki map gives the boss's spawn; cannons cannot be set up in the cave (Shellbane Gryphon Cave page). Elder Nama only admits players with a gryphon task or the elite clue step.",
+      "monsterKeys": [
+        "shellbane-gryphon#post-quest"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Troubled Tortugans",
+          "questId": "TROUBLED_TORTUGANS",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Shellbane_Gryphon/Strategies",
+      "routes": [
+        {
+          "methodId": "fairy-ring-cjq",
+          "path": [
+            "shellbane-gryphon-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Shellbane_Gryphon/Strategies",
+      "routesNote": "Fairy ring CJQ, then run north to the cave. A charter ship to the Great Conch is the alternative without fairy rings."
+    }
+  ]
+}

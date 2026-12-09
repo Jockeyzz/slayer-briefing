@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "taskId": 10,
+  "page": null,
+  "locations": [
+    {
+      "id": "stronghold-of-security-catacomb-of-famine",
+      "name": "Stronghold of Security (Catacomb of Famine)",
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": 52,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Zombies",
+      "tableNote": "Amount (Spawns column) and flags from the task page's Location Comparison table, which the parser cannot read (it has 'Spawns' instead of 'Amount') and which has no map pins.",
+      "monsterKeys": [
+        "zombie-stronghold-of-security#level-30-1",
+        "zombie-stronghold-of-security#level-30-2",
+        "zombie-stronghold-of-security#level-30-3",
+        "zombie-stronghold-of-security#level-44-1",
+        "zombie-stronghold-of-security#level-44-2",
+        "zombie-stronghold-of-security#level-44-3",
+        "zombie-stronghold-of-security#level-53-1",
+        "zombie-stronghold-of-security#level-53-2",
+        "zombie-stronghold-of-security#level-53-3"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-cooks-guild",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "varrock-teleport",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "The Stronghold is entered through a hole in Barbarian Village; the Barbarian Village page lists the skull sceptre, skills necklace (Cooks' Guild), amulet of glory (Edgeville) and Varrock Teleport. Each level below the first is reached through the previous one."
+    },
+    {
+      "id": "edgeville-dungeon",
+      "name": "Edgeville Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3139,
+            9885
+          ],
+          [
+            3140,
+            9893
+          ],
+          [
+            3143,
+            9904
+          ],
+          [
+            3146,
+            9892
+          ],
+          [
+            3147,
+            9883
+          ],
+          [
+            3147,
+            9899
+          ],
+          [
+            3148,
+            9904
+          ],
+          [
+            3150,
+            9889
+          ],
+          [
+            3150,
+            9907
+          ],
+          [
+            3151,
+            9884
+          ]
+        ],
+        "amount": 10,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Zombies",
+      "tableNote": "Amount and flags from the task page's Location Comparison table; pins from the Zombie page LocLine 'Edgeville Dungeon' (level 18, NPC ids 42-44).",
+      "monsterKeys": [
+        "zombie#level-18-1",
+        "zombie#level-18-2",
+        "zombie#level-18-3"
+      ],
+      "routes": [
+        {
+          "methodId": "paddewwa-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "routesNote": "Paddewwa Teleport lands inside the dungeon (Edgeville Dungeon page); the amulet of glory to Edgeville is from the Edgeville page, then the trapdoor south of the bank."
+    },
+    {
+      "id": "graveyard-of-shadows",
+      "name": "Graveyard of Shadows (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3152,
+            3674
+          ],
+          [
+            3153,
+            3658
+          ],
+          [
+            3153,
+            3676
+          ],
+          [
+            3157,
+            3681
+          ],
+          [
+            3158,
+            3676
+          ],
+          [
+            3162,
+            3665
+          ],
+          [
+            3163,
+            3685
+          ],
+          [
+            3165,
+            3678
+          ],
+          [
+            3166,
+            3663
+          ],
+          [
+            3168,
+            3668
+          ],
+          [
+            3172,
+            3669
+          ],
+          [
+            3161,
+            3679
+          ],
+          [
+            3169,
+            3680
+          ],
+          [
+            3164,
+            3682
+          ],
+          [
+            3165,
+            3672
+          ],
+          [
+            3167,
+            3686
+          ],
+          [
+            3168,
+            3684
+          ],
+          [
+            3169,
+            3688
+          ],
+          [
+            3170,
+            3672
+          ],
+          [
+            3175,
+            3665
+          ],
+          [
+            3180,
+            3669
+          ]
+        ],
+        "amount": 21,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Zombies",
+      "tableNote": "Amount (Spawns) and flags from the task page's 'Graveyard of Shadows (Wilderness)' row, which has no map; pins from the Zombie (Wilderness) page's Graveyard of Shadows line.",
+      "monsterKeys": [
+        "zombie-wilderness#level-18-1",
+        "zombie-wilderness#level-18-2",
+        "zombie-wilderness#level-18-3",
+        "zombie-wilderness#level-18-4",
+        "zombie-wilderness#level-18-5",
+        "zombie-wilderness#level-18-6",
+        "zombie-wilderness#level-18-7",
+        "zombie-wilderness#level-24-1",
+        "zombie-wilderness#level-24-2",
+        "zombie-wilderness#level-24-3",
+        "zombie-wilderness#level-24-4",
+        "zombie-wilderness#level-24-5"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Graveyard of Shadows page: level 18-21 Wilderness.",
+      "routes": [
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Graveyard_of_Shadows",
+      "routesNote": "Graveyard of Shadows page: Carrallanger Teleport goes directly to the graveyard (the tablet lands on the same spot); or run north from the Ferox Enclave."
+    },
+    {
+      "id": "ruins-east",
+      "name": "Eastern Ruins (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3145,
+            3742
+          ],
+          [
+            3146,
+            3734
+          ],
+          [
+            3149,
+            3725
+          ],
+          [
+            3153,
+            3729
+          ],
+          [
+            3153,
+            3740
+          ],
+          [
+            3156,
+            3731
+          ],
+          [
+            3158,
+            3746
+          ],
+          [
+            3159,
+            3723
+          ],
+          [
+            3163,
+            3726
+          ],
+          [
+            3167,
+            3743
+          ],
+          [
+            3173,
+            3728
+          ],
+          [
+            3174,
+            3737
+          ],
+          [
+            3177,
+            3729
+          ],
+          [
+            3177,
+            3733
+          ],
+          [
+            3170,
+            3743
+          ]
+        ],
+        "amount": 15,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Zombies",
+      "tableNote": "Amount (Spawns) and flags from the task page's 'Ruins (east) (Wilderness)' row, which has no map; pins from the Zombie (Wilderness) page's Ruins (east) line.",
+      "monsterKeys": [
+        "zombie-wilderness#level-18-1",
+        "zombie-wilderness#level-18-2",
+        "zombie-wilderness#level-18-3",
+        "zombie-wilderness#level-18-4",
+        "zombie-wilderness#level-18-5",
+        "zombie-wilderness#level-18-6",
+        "zombie-wilderness#level-18-7"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Ruins (east) page: level 25-28 Wilderness.",
+      "routes": [
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-35",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_(east)",
+      "routesNote": "Ruins (east) page, nearest first: games necklace to the Corporeal Beast (leave the lair through the cave), Carrallanger Teleport (directly south; the tablet lands on the same spot), ring of dueling to the Ferox Enclave, the Revenant cave teleport, and the burning amulet ('well north-west'); obelisks at level 19 and 35 are 'a medium walk away'. The canoe and the Hunter cape are not modelled."
+    },
+    {
+      "id": "chaos-temple-wilderness",
+      "name": "Chaos Temple (Wilderness), zombie pirates",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3234,
+            3621
+          ],
+          [
+            3235,
+            3626
+          ],
+          [
+            3243,
+            3621
+          ],
+          [
+            3248,
+            3614
+          ],
+          [
+            3239,
+            3622
+          ],
+          [
+            3243,
+            3617
+          ],
+          [
+            3252,
+            3610
+          ],
+          [
+            3242,
+            3607
+          ],
+          [
+            3237,
+            3607
+          ],
+          [
+            3249,
+            3603
+          ],
+          [
+            3236,
+            3599
+          ],
+          [
+            3245,
+            3598
+          ],
+          [
+            3250,
+            3606
+          ],
+          [
+            3237,
+            3618
+          ],
+          [
+            3227,
+            3610
+          ],
+          [
+            3226,
+            3608
+          ],
+          [
+            3240,
+            3599
+          ],
+          [
+            3244,
+            3619
+          ],
+          [
+            3251,
+            3607
+          ],
+          [
+            3233,
+            3620
+          ],
+          [
+            3227,
+            3606
+          ],
+          [
+            3231,
+            3616
+          ],
+          [
+            3229,
+            3605
+          ],
+          [
+            3251,
+            3613
+          ],
+          [
+            3245,
+            3603
+          ],
+          [
+            3248,
+            3599
+          ],
+          [
+            3242,
+            3598
+          ],
+          [
+            3234,
+            3599
+          ],
+          [
+            3230,
+            3603
+          ],
+          [
+            3239,
+            3601
+          ],
+          [
+            3245,
+            3600
+          ],
+          [
+            3225,
+            3614
+          ],
+          [
+            3226,
+            3612
+          ],
+          [
+            3235,
+            3624
+          ]
+        ],
+        "amount": 34,
+        "multiCombat": "yes",
+        "cannon": "yes",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Zombies",
+      "tableNote": "Amount (34 spawns) and flags from the task page's 'Chaos Temple (Wilderness)' row, which has no map; pins from the zombie pirate table of Slayer task/Pirate (as in pirates.json).",
+      "monsterKeys": [
+        "zombie-pirate#level-22",
+        "zombie-pirate#level-28",
+        "zombie-pirate#level-34"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Chaos Temple page: 'located around level 11 Wilderness'.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chaos_Temple_(Wilderness)",
+      "routesNote": "Burning amulet lands at the north entrance in level 15 Wilderness; or ring of dueling to the Ferox Enclave and run east."
+    }
+  ]
+}

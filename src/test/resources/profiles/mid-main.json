@@ -1,0 +1,350 @@
+{
+  "name": "mid-main",
+  "description": "Mid-game main around base 70s: whip, dragon defender, mid-tier ranged and magic, typical early-member quests.",
+  "accountType": "NORMAL",
+  "members": true,
+  "spellbook": "STANDARD",
+  "levels": {
+    "ATTACK": 75,
+    "DEFENCE": 70,
+    "STRENGTH": 76,
+    "HITPOINTS": 76,
+    "RANGED": 72,
+    "PRAYER": 52,
+    "MAGIC": 70,
+    "COOKING": 55,
+    "WOODCUTTING": 55,
+    "FLETCHING": 55,
+    "FISHING": 55,
+    "FIREMAKING": 55,
+    "CRAFTING": 62,
+    "SMITHING": 55,
+    "MINING": 55,
+    "HERBLORE": 58,
+    "AGILITY": 62,
+    "THIEVING": 55,
+    "SLAYER": 72,
+    "FARMING": 55,
+    "RUNECRAFT": 55,
+    "HUNTER": 55,
+    "CONSTRUCTION": 50,
+    "SAILING": 20
+  },
+  "quests": {
+    "FINISHED": [
+      "Cook's Assistant",
+      "Rune Mysteries",
+      "Priest in Peril",
+      "Lost City",
+      "Dragon Slayer I",
+      "Monkey Madness I",
+      "Heroes' Quest",
+      "Animal Magnetism",
+      "The Fremennik Trials",
+      "The Fremennik Isles",
+      "Underground Pass",
+      "Waterfall Quest",
+      "Druidic Ritual",
+      "Tree Gnome Village",
+      "Ghosts Ahoy",
+      "Fairytale I - Growing Pains",
+      "Horror from the Deep",
+      "Witch's House",
+      "Ernest the Chicken"
+    ],
+    "IN_PROGRESS": [
+      "Fairytale II - Cure a Queen",
+      "Recipe for Disaster"
+    ]
+  },
+  "diaries": [
+    {
+      "region": "VARROCK",
+      "tier": "EASY"
+    },
+    {
+      "region": "VARROCK",
+      "tier": "MEDIUM"
+    },
+    {
+      "region": "ARDOUGNE",
+      "tier": "EASY"
+    },
+    {
+      "region": "FALADOR",
+      "tier": "EASY"
+    },
+    {
+      "region": "LUMBRIDGE",
+      "tier": "EASY"
+    },
+    {
+      "region": "KARAMJA",
+      "tier": "EASY"
+    },
+    {
+      "region": "KARAMJA",
+      "tier": "MEDIUM"
+    },
+    {
+      "region": "MORYTANIA",
+      "tier": "EASY"
+    }
+  ],
+  "slayerUnlocks": [
+    "slayer_rewards_unlock_reddragons"
+  ],
+  "varbits": {},
+  "bankCapturedAt": "2026-12-05T20:30:00Z",
+  "items": {
+    "WORN": [
+      {
+        "id": 4151,
+        "name": "Abyssal whip",
+        "qty": 1
+      },
+      {
+        "id": 12954,
+        "name": "Dragon defender",
+        "version": "Normal",
+        "qty": 1
+      },
+      {
+        "id": 10828,
+        "name": "Helm of Neitiznot",
+        "qty": 1
+      },
+      {
+        "id": 10551,
+        "name": "Fighter torso",
+        "version": "Normal",
+        "qty": 1
+      },
+      {
+        "id": 1079,
+        "name": "Rune platelegs",
+        "qty": 1
+      },
+      {
+        "id": 1712,
+        "name": "Amulet of glory",
+        "version": "4",
+        "qty": 1
+      },
+      {
+        "id": 6568,
+        "name": "Obsidian cape",
+        "qty": 1
+      },
+      {
+        "id": 7458,
+        "name": "Mithril gloves",
+        "qty": 1
+      },
+      {
+        "id": 11840,
+        "name": "Dragon boots",
+        "qty": 1
+      },
+      {
+        "id": 6735,
+        "name": "Warrior ring",
+        "qty": 1
+      }
+    ],
+    "INVENTORY": [
+      {
+        "id": 4587,
+        "name": "Dragon scimitar",
+        "qty": 1
+      },
+      {
+        "id": 7946,
+        "gameval": "MONKFISH",
+        "qty": 12
+      },
+      {
+        "id": 4155,
+        "gameval": "SLAYER_GEM",
+        "qty": 1
+      }
+    ],
+    "BANK": [
+      {
+        "id": 8901,
+        "name": "Black mask",
+        "version": "(10)",
+        "qty": 1
+      },
+      {
+        "id": 861,
+        "name": "Magic shortbow",
+        "qty": 1
+      },
+      {
+        "id": 892,
+        "name": "Rune arrow",
+        "version": "Unpoisoned",
+        "qty": 600
+      },
+      {
+        "id": 9185,
+        "name": "Rune crossbow",
+        "qty": 1
+      },
+      {
+        "id": 9143,
+        "name": "Adamant bolts",
+        "version": "Unpoisoned",
+        "qty": 400
+      },
+      {
+        "id": 1135,
+        "name": "Green d'hide body",
+        "qty": 1
+      },
+      {
+        "id": 1099,
+        "name": "Green d'hide chaps",
+        "qty": 1
+      },
+      {
+        "id": 1065,
+        "name": "Green d'hide vambraces",
+        "qty": 1
+      },
+      {
+        "id": 10499,
+        "name": "Ava's accumulator",
+        "qty": 1
+      },
+      {
+        "id": 1409,
+        "name": "Iban's staff",
+        "version": "Regular",
+        "qty": 1
+      },
+      {
+        "id": 4089,
+        "name": "Mystic hat",
+        "qty": 1
+      },
+      {
+        "id": 4091,
+        "name": "Mystic robe top",
+        "qty": 1
+      },
+      {
+        "id": 4093,
+        "name": "Mystic robe bottom",
+        "qty": 1
+      },
+      {
+        "id": 3105,
+        "name": "Climbing boots",
+        "qty": 1
+      },
+      {
+        "id": 1163,
+        "name": "Rune full helm",
+        "qty": 1
+      },
+      {
+        "id": 1127,
+        "name": "Rune platebody",
+        "qty": 1
+      },
+      {
+        "id": 1201,
+        "name": "Rune kiteshield",
+        "qty": 1
+      },
+      {
+        "id": 4158,
+        "name": "Leaf-bladed spear",
+        "qty": 1
+      },
+      {
+        "id": 4156,
+        "name": "Mirror shield",
+        "qty": 1
+      },
+      {
+        "id": 4166,
+        "name": "Earmuffs",
+        "qty": 1
+      },
+      {
+        "id": 4168,
+        "name": "Nose peg",
+        "qty": 1
+      },
+      {
+        "id": 4551,
+        "name": "Spiny helmet",
+        "qty": 1
+      },
+      {
+        "id": 7159,
+        "name": "Insulated boots",
+        "qty": 1
+      },
+      {
+        "id": 4162,
+        "gameval": "SLAYER_ROCK_HAMMER",
+        "qty": 1
+      },
+      {
+        "id": 4161,
+        "gameval": "SLAYER_BAG_OF_SALT",
+        "qty": 200
+      },
+      {
+        "id": 6696,
+        "gameval": "SLAYER_ICY_WATER",
+        "qty": 50
+      },
+      {
+        "id": 554,
+        "gameval": "FIRERUNE",
+        "qty": 5000
+      },
+      {
+        "id": 556,
+        "gameval": "AIRRUNE",
+        "qty": 8000
+      },
+      {
+        "id": 560,
+        "gameval": "DEATHRUNE",
+        "qty": 1500
+      },
+      {
+        "id": 562,
+        "gameval": "CHAOSRUNE",
+        "qty": 1200
+      },
+      {
+        "id": 565,
+        "gameval": "BLOODRUNE",
+        "qty": 400
+      },
+      {
+        "id": 563,
+        "gameval": "LAWRUNE",
+        "qty": 300
+      },
+      {
+        "id": 385,
+        "gameval": "SHARK",
+        "qty": 150
+      },
+      {
+        "id": 995,
+        "gameval": "COINS",
+        "qty": 4500000
+      }
+    ]
+  },
+  "combatLevel": 92
+}

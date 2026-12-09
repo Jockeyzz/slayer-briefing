@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "taskId": 62,
+  "page": "Slayer task/Cave slimes",
+  "locations": [
+    {
+      "id": "dorgesh-kaan-south-dungeon",
+      "row": "[[Dorgesh-Kaan South Dungeon]]",
+      "name": "Dorgesh-Kaan South Dungeon",
+      "monsterKeys": [
+        "cave-slime"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Death to the Dorgeshuun",
+          "questId": "DEATH_TO_THE_DORGESHUUN",
+          "state": "FINISHED"
+        },
+        {
+          "type": "item",
+          "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+          "itemIds": [
+            32,
+            33,
+            594,
+            4524,
+            4531,
+            4534,
+            4539,
+            4550,
+            4702,
+            5013,
+            9065,
+            9804,
+            9805,
+            13137,
+            13138,
+            13139,
+            13140,
+            13280,
+            13342,
+            20720,
+            26824,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            29777,
+            34030
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_South_Dungeon",
+      "requirementsNote": "Entry requires completion of Death to the Dorgeshuun; the dungeon is dark ('requires the player to have a light source or face relentless damage').",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ajq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_South_Dungeon",
+      "routesNote": "Fairy ring AJQ is inside the dungeon (same map as the spawns).",
+      "lightSourceNote": "Lit item ids from the Light source page and each item's version list (as cave-horrors.json): https://oldschool.runescape.wiki/w/Light_source"
+    },
+    {
+      "id": "lumbridge-swamp-caves",
+      "row": "[[Lumbridge Swamp Caves]]",
+      "name": "Lumbridge Swamp Caves",
+      "monsterKeys": [
+        "cave-slime"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+              "itemIds": [
+                32,
+                33,
+                594,
+                4524,
+                4531,
+                4534,
+                4539,
+                4550,
+                4702,
+                5013,
+                9065,
+                9804,
+                9805,
+                13137,
+                13138,
+                13139,
+                13140,
+                13280,
+                13342,
+                20720,
+                26824,
+                26826,
+                26828,
+                26830,
+                26832,
+                26834,
+                26836,
+                26838,
+                26840,
+                26842,
+                26844,
+                26846,
+                26848,
+                29777,
+                34030
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "unknown",
+              "note": "A Fire of Eternal Light built near the cave entrance replaces the light source."
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The swamp entrance needs a rope the first time; after one rope has been used further ropes are not required (not readable by the plugin)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lumbridge_Swamp_Caves",
+      "requirementsNote": "Exposed light sources can explode in the northern slime room; a bullseye lantern is the suggested enclosed option.",
+      "routes": [],
+      "routesNote": "Neither the Lumbridge Swamp Caves nor the Lumbridge Swamp page names a teleport; the rope entrance is in the swamp near the candle seller.",
+      "lightSourceNote": "Lit item ids from the Light source page and each item's version list (as cave-horrors.json): https://oldschool.runescape.wiki/w/Light_source"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 6,
+  "page": null,
+  "locations": [
+    {
+      "id": "mole-hole",
+      "name": "Mole Hole (under Falador Park)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1759,
+            5189
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Giant_Mole",
+      "monsterKeys": [
+        "giant-mole"
+      ],
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Spade",
+          "itemIds": [
+            952
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Mole_Hole",
+      "requirementsNote": "Dig on a mole hill in Falador Park with a spade. A light source is needed to avoid damage in the tunnels unless the Fire of Eternal Light has been built (Making Friends with My Arm).",
+      "routes": [
+        {
+          "methodId": "ring-of-wealth-falador-park",
+          "path": [
+            "falador-park-mole-hills"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Giant_Mole/Strategies"
+    }
+  ]
+}

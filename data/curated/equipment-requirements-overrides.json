@@ -1,0 +1,402 @@
+{
+  "about": "Equip requirements the game cache params 434-437 do not carry (script-enforced levels, quest locks) or where the wiki states a different value. mode 'add' appends to the cache requirements; 'replace' replaces them. Selectors as in equipment-effects.json. Only items that can be owned before the requirement is met matter (tradeable or otherwise transferable); obtain-gated items (e.g. Culinaromancer's gloves) are not listed.",
+  "overrides": [
+    {
+      "items": [
+        {
+          "namePattern": "(?:[A-Z][a-z]+ )?[Ss]layer helmet"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "DEFENCE",
+          "level": 10,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki: 'It requires 10 Defence to equip.' The cache has no params on the non-imbued helmets; the imbued ones carry Defence 10 in params 434/436.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_helmet"
+    },
+    {
+      "items": [
+        {
+          "name": "Dragon hunter lance"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "ATTACK",
+          "level": 78,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "Barbarian Training: Firemaking (not the pyre step), Fishing and Smithing sections"
+        }
+      ],
+      "reason": "Cache param 436 says 75; the wiki says 78 and records the change on 11 May 2022 (Equipment Rebalance). The stricter, wiki-stated value is used until checked in the client (step 17). The wiki also requires three Barbarian Training sections, which cannot be checked as a quest state, so they are an unknown requirement.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_hunter_lance"
+    },
+    {
+      "items": [
+        {
+          "name": "Dragon scimitar"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Monkey Madness I",
+          "questId": "MONKEY_MADNESS_I",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: can only be wielded by players who have completed Monkey Madness I.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_scimitar"
+    },
+    {
+      "items": [
+        {
+          "name": "Dragon longsword"
+        },
+        {
+          "name": "Dragon dagger"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Lost City",
+          "questId": "LOST_CITY",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: wielded only after completion of Lost City.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_longsword"
+    },
+    {
+      "items": [
+        {
+          "name": "Dragon battleaxe"
+        },
+        {
+          "name": "Dragon mace"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Heroes' Quest",
+          "questId": "HEROES_QUEST",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: requires completion of Heroes' Quest to wield.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_battleaxe"
+    },
+    {
+      "items": [
+        {
+          "name": "Dragon halberd"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Regicide",
+          "questId": "REGICIDE",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: requires completion of Regicide to wield.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_halberd"
+    },
+    {
+      "items": [
+        {
+          "name": "Dragon sq shield"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Legends' Quest",
+          "questId": "LEGENDS_QUEST",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: requires 60 Defence along with completion of Legends' Quest.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_sq_shield"
+    },
+    {
+      "items": [
+        {
+          "name": "Rune platebody"
+        },
+        {
+          "name": "Green d'hide body"
+        },
+        {
+          "name": "Dragon platebody"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer I",
+          "questId": "DRAGON_SLAYER_I",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: each requires completion of Dragon Slayer I to equip.",
+      "source": "https://oldschool.runescape.wiki/w/Rune_platebody"
+    },
+    {
+      "items": [
+        {
+          "name": "Heavy ballista"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "RANGED",
+          "level": 75,
+          "boostable": false
+        },
+        {
+          "type": "quest",
+          "quest": "Monkey Madness II",
+          "questId": "MONKEY_MADNESS_II",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: requires level 75 Ranged and completion of Monkey Madness II to wield, and 'there is no direct Defence requirement'. The cache's Defence 33 (params 435/437) is dropped.",
+      "source": "https://oldschool.runescape.wiki/w/Heavy_ballista"
+    },
+    {
+      "items": [
+        {
+          "name": "Berserker helm"
+        },
+        {
+          "name": "Warrior helm"
+        },
+        {
+          "name": "Archer helm"
+        },
+        {
+          "name": "Farseer helm"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Fremennik Trials",
+          "questId": "THE_FREMENNIK_TRIALS",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: players must have completed The Fremennik Trials to wear them.",
+      "source": "https://oldschool.runescape.wiki/w/Berserker_helm"
+    },
+    {
+      "items": [
+        {
+          "name": "Crystal bow",
+          "versions": [
+            "Active"
+          ]
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Roving Elves",
+          "questId": "ROVING_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "reason": "Wiki: to wield the crystal bow a player must have completed Roving Elves.",
+      "source": "https://oldschool.runescape.wiki/w/Crystal_bow"
+    },
+    {
+      "items": [
+        {
+          "name": "Air battlestaff"
+        },
+        {
+          "name": "Water battlestaff"
+        },
+        {
+          "name": "Earth battlestaff"
+        },
+        {
+          "name": "Fire battlestaff"
+        },
+        {
+          "name": "Bryophyta's staff"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "ATTACK",
+          "level": 30,
+          "boostable": false
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 30,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki: 'requiring 30 Attack and 30 Magic to wield'. The cache params hold the Crafting level to make the staff (54-66), not an equip requirement.",
+      "source": "https://oldschool.runescape.wiki/w/Air_battlestaff"
+    },
+    {
+      "items": [
+        {
+          "name": "Camphor blowpipe"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "RANGED",
+          "level": 45,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki text states 45 Ranged; the cache params hold the Fletching level to make it (58).",
+      "source": "https://oldschool.runescape.wiki/w/Camphor_blowpipe"
+    },
+    {
+      "items": [
+        {
+          "name": "Ironwood blowpipe"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "RANGED",
+          "level": 55,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki text states 55 Ranged; the cache params hold the Fletching level to make it (72).",
+      "source": "https://oldschool.runescape.wiki/w/Ironwood_blowpipe"
+    },
+    {
+      "items": [
+        {
+          "name": "Rosewood blowpipe"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "RANGED",
+          "level": 65,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki text states 65 Ranged; the cache params hold the Fletching level to make it (84).",
+      "source": "https://oldschool.runescape.wiki/w/Rosewood_blowpipe"
+    },
+    {
+      "items": [
+        {
+          "name": "Pegasian boots"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "DEFENCE",
+          "level": 75,
+          "boostable": false
+        },
+        {
+          "type": "skill",
+          "skill": "RANGED",
+          "level": 75,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki: 'boots that require level 75 Ranged and Defence to wear'. The cache pairs Ranged with Attack 75.",
+      "source": "https://oldschool.runescape.wiki/w/Pegasian_boots"
+    },
+    {
+      "items": [
+        {
+          "name": "Master wand"
+        }
+      ],
+      "mode": "replace",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 60,
+          "boostable": false
+        }
+      ],
+      "reason": "Wiki: 'requiring 60 Magic to wield'; cache param says 55. The stricter, wiki-stated value is used until checked in the client (step 17).",
+      "source": "https://oldschool.runescape.wiki/w/Master_wand"
+    },
+    {
+      "items": [
+        {
+          "namePattern": "(?:Bronze|Iron|Steel|Black|Mithril|Adamant|Rune|Dragon|Gilded|White) hasta"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "Barbarian Training: Smithing section"
+        }
+      ],
+      "reason": "Wiki: wielding a hasta needs the Barbarian Training miniquest through its Smithing section, which cannot be checked as a quest state.",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_hasta"
+    },
+    {
+      "items": [
+        {
+          "name": "Crystal halberd"
+        }
+      ],
+      "mode": "add",
+      "requirements": [
+        {
+          "type": "diary",
+          "region": "WESTERN_PROVINCES",
+          "tier": "HARD"
+        }
+      ],
+      "reason": "Wiki: 'requires completion of the Hard Western Provinces Diary to wield'.",
+      "source": "https://oldschool.runescape.wiki/w/Crystal_halberd"
+    }
+  ]
+}

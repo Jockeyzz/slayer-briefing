@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "taskId": 48,
+  "page": "Slayer task/Bloodveld",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "mutated-bloodveld"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "stronghold-slayer-cave",
+      "row": "[[Stronghold Slayer Cave]]",
+      "name": "Stronghold Slayer Cave",
+      "routes": [
+        {
+          "methodId": "slayer-ring-stronghold-slayer-cave",
+          "path": [
+            "stronghold-slayer-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stronghold_Slayer_Cave",
+      "monsterKeys": [
+        "bloodveld#normal"
+      ],
+      "konarAreaId": 2
+    },
+    {
+      "id": "slayer-tower-floor-1",
+      "row": "[[Slayer Tower]] ({{FloorNumber|uk=1}})",
+      "name": "Slayer Tower, first floor",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "monsterKeys": [
+        "bloodveld#normal"
+      ],
+      "konarAreaId": 9
+    },
+    {
+      "id": "slayer-tower-basement",
+      "name": "Slayer Tower basement",
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "routesNote": "The basement ladder is on the ground floor near the entrance.",
+      "row": "[[Slayer Tower]] (basement)",
+      "monsterKeys": [
+        "bloodveld#normal"
+      ]
+    },
+    {
+      "id": "wilderness-god-wars-dungeon",
+      "row": "[[Wilderness God Wars Dungeon]]",
+      "name": "Wilderness God Wars Dungeon",
+      "wilderness": true,
+      "wildernessNote": "Level 28 Wilderness (the whole dungeon counts as the Wilderness)",
+      "monsterKeys": [
+        "bloodveld#gwd"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "STRENGTH",
+              "level": 60,
+              "boostable": true
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 60,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "requirementsNote": "Past the entrance cavern, a boulder (60 Strength) or a jutting wall (60 Agility) leads to the main cavern; temporary boosts can be used. Monsters are aggressive unless an item of their god is worn.",
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "cemetery-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "routesNote": "Cemetery Teleport: run east; Dareeyak Teleport: Ruins (west), level 23; burning amulet: Bandit Camp, run west then north; or run from the Ferox Enclave. Transitions: the cave entrance and the crevice behind the boulder/jutting wall. The Trollheim Agility shortcut (64 Agility), Wilderness obelisks and the Revenant cave teleport are not modelled."
+    },
+    {
+      "id": "god-wars-dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "name": "God Wars Dungeon",
+      "monsterKeys": [
+        "bloodveld#gwd"
+      ],
+      "konarAreaId": 10,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time. Two more ropes for Saradomin's Encampment on the first visit (task page).",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon"
+    },
+    {
+      "id": "iorwerth-dungeon",
+      "row": "[[Iorwerth Dungeon]]",
+      "name": "Iorwerth Dungeon",
+      "monsterKeys": [
+        "mutated-bloodveld"
+      ],
+      "konarAreaId": 42,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-prifddinas",
+          "path": [
+            "iorwerth-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routesNote": "Task page: the mutated bloodveld section 'is very close to the entrance of the cave'."
+    },
+    {
+      "id": "buccaneers-laboratory",
+      "row": "[[Buccaneers' Laboratory]]",
+      "name": "Buccaneers' Laboratory (Buccaneers' Haven)",
+      "monsterKeys": [
+        "mutated-bloodveld"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 76,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Buccaneers%27_Haven",
+      "requirementsNote": "Buccaneers' Haven 'requires 76 Sailing (not boostable) to moor on'. Once its rowboat amenity is built, a rowboat on the south coast of Pirates' Cove also reaches the island (needs an earlier Lunar Diplomacy visit).",
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Buccaneers%27_Haven",
+      "routesNote": "Reached by the player's own ship, or the player-built rowboat from Pirates' Cove; neither can be expressed as a route."
+    },
+    {
+      "id": "meiyerditch-laboratories",
+      "row": "[[Meiyerditch Laboratories]]",
+      "name": "Meiyerditch Laboratories",
+      "monsterKeys": [
+        "bloodveld#normal",
+        "mutated-bloodveld"
+      ],
+      "monsterKeysNote": "Task page row: 4 bloodveld and 7 mutated bloodveld; the Bloodveld page's Meiyerditch line is level 76 (the Normal version).",
+      "konarAreaId": 46,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Sins of the Father",
+              "questId": "SINS_OF_THE_FATHER",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Access to the complete laboratory is granted after killing the mutated bloodveld that appears during Sins of the Father."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Meiyerditch_Laboratories",
+      "requirementsNote": "'Access to the complete laboratory is granted after the player kills the mutated bloodveld that appears during the Sins of the Father quest'.",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-darkmeyer",
+          "path": [
+            "meiyerditch-laboratories-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Meiyerditch_Laboratories",
+      "routesNote": "Drakan's medallion to Darkmeyer, run north, east, south and west to the cracked wall, then to the house with the slashed tapestry and down the stairs. Ver Sinhaza (via the mine), Hallowed crystal shard and the 93 Agility Myreque Hideout shortcut are not curated."
+    }
+  ]
+}

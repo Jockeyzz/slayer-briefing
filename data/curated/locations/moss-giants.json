@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "taskId": 17,
+  "page": null,
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "moss-giant#level-42"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1685,
+            10049
+          ],
+          [
+            1688,
+            10050
+          ],
+          [
+            1689,
+            10047
+          ],
+          [
+            1687,
+            10044
+          ],
+          [
+            1690,
+            10036
+          ],
+          [
+            1687,
+            10034
+          ],
+          [
+            1693,
+            10033
+          ],
+          [
+            1686,
+            10030
+          ],
+          [
+            1691,
+            10030
+          ],
+          [
+            1638,
+            10017
+          ],
+          [
+            1655,
+            10012
+          ],
+          [
+            1658,
+            10014
+          ],
+          [
+            1662,
+            10014
+          ]
+        ],
+        "amount": 13,
+        "multiCombat": "yes",
+        "cannon": "no",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Moss_giants",
+      "tableNote": "Copied from the task page's Location Comparison row: its table has 'Spawns' instead of 'Amount', which wikitable.parse rejects.",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "brimhaven-dungeon",
+      "name": "Brimhaven Dungeon",
+      "monsterKeys": [
+        "moss-giant#level-42"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2653,
+            9574
+          ],
+          [
+            2651,
+            9564
+          ],
+          [
+            2663,
+            9556
+          ],
+          [
+            2670,
+            9544
+          ],
+          [
+            2636,
+            9544
+          ],
+          [
+            2645,
+            9532
+          ],
+          [
+            2642,
+            9492
+          ],
+          [
+            2640,
+            9583
+          ],
+          [
+            2673,
+            9592
+          ],
+          [
+            2647,
+            9554
+          ],
+          [
+            2680,
+            9544
+          ],
+          [
+            2636,
+            9528
+          ],
+          [
+            2647,
+            9487
+          ],
+          [
+            2654,
+            9587
+          ],
+          [
+            2680,
+            9594
+          ],
+          [
+            2682,
+            9573
+          ],
+          [
+            2648,
+            9537
+          ],
+          [
+            2646,
+            9484
+          ],
+          [
+            2659,
+            9548
+          ],
+          [
+            2642,
+            9518
+          ]
+        ],
+        "amount": 20,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Moss_giants",
+      "tableNote": "Copied from the task page's Location Comparison row: its table has 'Spawns' instead of 'Amount', which wikitable.parse rejects.",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Axe (to cut the vines)",
+          "itemIds": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            25378,
+            30352,
+            13241,
+            25066,
+            30347,
+            23279,
+            23673,
+            20011
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (875 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 875
+            },
+            {
+              "type": "unknown",
+              "note": "One-off 1,000,000 coin payment to Saniboch for permanent access (not readable by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "requirementsNote": "Saniboch charges 875 coins per entry (or 1,000,000 once); an axe and 10 Woodcutting cut the vines (a blessed axe does not work). Axe ids from the cache extract: standard axes, dragon/infernal/crystal/gilded/3rd age; felling axes not included (the page does not say).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ckr",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-karamja",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "routesNote": "From fairy ring CKR walk north to the entrance; from the Karamja glory teleport run west then south."
+    },
+    {
+      "id": "wilderness-pond",
+      "name": "Wilderness Pond (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3144,
+            3822
+          ],
+          [
+            3139,
+            3818
+          ],
+          [
+            3140,
+            3805
+          ],
+          [
+            3141,
+            3826
+          ],
+          [
+            3145,
+            3812
+          ],
+          [
+            3147,
+            3805
+          ]
+        ],
+        "amount": 6,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Moss_giants",
+      "tableNote": "Row '[[Wilderness]] (by the pond reachable using a [[canoe]])' of the task page's table (the parser cannot read the table).",
+      "monsterKeys": [
+        "moss-giant#level-42"
+      ],
+      "monsterKeysNote": "Moss giant page: the Wilderness Pond line is level 42, drop version Regular.",
+      "wilderness": true,
+      "wildernessNote": "Wilderness Pond page: level 35 Wilderness (Krystilia: 'South-east of the Lava Maze', ~35).",
+      "routes": [
+        {
+          "methodId": "house-obelisk-level-35",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Pond",
+      "routesNote": "Wilderness Pond page: canoe directly to the pond (not modelled), level 35 obelisk and run east, or the Revenant cave teleport and run south."
+    }
+  ]
+}

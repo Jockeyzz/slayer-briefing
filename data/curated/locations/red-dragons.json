@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "taskId": 26,
+  "page": "Slayer task/Red dragons",
+  "locations": [
+    {
+      "id": "brimhaven-dungeon",
+      "name": "Brimhaven Dungeon",
+      "row": "[[Brimhaven Dungeon]]",
+      "monsterKeys": [
+        "red-dragon#1",
+        "red-dragon#2",
+        "red-dragon#3",
+        "red-dragon#4",
+        "red-dragon#5",
+        "baby-red-dragon#1",
+        "baby-red-dragon#2",
+        "baby-red-dragon#3"
+      ],
+      "monsterKeysNote": "Red dragon and Baby red dragon pages list this location without per-version ids; all level 152 / level 48 numbered versions included. The row's pins are the adults only (babies are in the page's second table).",
+      "konarAreaId": 5,
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Axe (to cut the vines)",
+          "itemIds": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            25378,
+            30352,
+            13241,
+            25066,
+            30347,
+            23279,
+            23673,
+            20011
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (875 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 875
+            },
+            {
+              "type": "unknown",
+              "note": "One-off 1,000,000 coin payment to Saniboch for permanent access (not readable by the plugin)."
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "Slayer task/Red dragons: 'Brimhaven Dungeon requires at least 30 Agility'; the Brimhaven Dungeon page says 34 Woodcutting is needed to get further in (black demons and beyond)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "requirementsNote": "Saniboch charges 875 coins per entry (or 1,000,000 once); an axe and 10 Woodcutting cut the vines (a blessed axe does not work). Axe ids from the cache extract: standard axes, dragon/infernal/crystal/gilded/3rd age; felling axes not included (the page does not say).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ckr",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-karamja",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "routesNote": "From fairy ring CKR walk north to the entrance; from the Karamja glory teleport run west then south."
+    },
+    {
+      "id": "forthos-dungeon",
+      "name": "Forthos Dungeon",
+      "row": "[[Forthos Dungeon]]",
+      "monsterKeys": [
+        "red-dragon#1",
+        "red-dragon#2",
+        "red-dragon#3",
+        "red-dragon#4",
+        "red-dragon#5",
+        "baby-red-dragon#1",
+        "baby-red-dragon#2",
+        "baby-red-dragon#3"
+      ],
+      "monsterKeysNote": "Red dragon and Baby red dragon pages list this location without per-version ids; all level 152 / level 48 numbered versions included. The row's pins are the adults only (babies are in the page's second table).",
+      "konarAreaId": 41,
+      "routes": [
+        {
+          "methodId": "xerics-talisman-glade",
+          "path": [
+            "forthos-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Forthos_Dungeon",
+      "routesNote": "Xeric's Glade is just east of the eastern entrance."
+    },
+    {
+      "id": "catacombs-of-kourend",
+      "name": "Catacombs of Kourend (brutal red dragons)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1611,
+            10076
+          ],
+          [
+            1616,
+            10077
+          ],
+          [
+            1617,
+            10071
+          ]
+        ],
+        "amount": 3,
+        "multiCombat": "no",
+        "cannon": "no",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Red_dragons",
+      "tableNote": "Row '[[Catacombs of Kourend]]' of the page's third table ('Brutal red dragon'); the parser reads only the first table.",
+      "monsterKeys": [
+        "brutal-red-dragon"
+      ],
+      "konarAreaId": 1,
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "myths-guild-dungeon",
+      "row": "[[Corsair Cove Dungeon]]",
+      "name": "Myths' Guild Dungeon",
+      "monsterKeys": [
+        "red-dragon#1",
+        "red-dragon#2",
+        "red-dragon#3",
+        "red-dragon#4",
+        "red-dragon#5",
+        "baby-red-dragon#1",
+        "baby-red-dragon#2",
+        "baby-red-dragon#3"
+      ],
+      "monsterKeysNote": "The Red dragon and Baby red dragon pages list this location without per-version ids; all numbered (generic) versions are included. The row's pins are the adults only (babies are in the page's second table).",
+      "konarAreaId": 27,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Corsair_Cove_Dungeon",
+      "requirementsNote": "'The western side of the dungeon, which is the Myths' Guild basement, is only accessible to members who have completed Dragon Slayer II.'",
+      "routes": [
+        {
+          "methodId": "mythical-cape-myths-guild",
+          "path": [
+            "mythic-statue-myths-guild"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Corsair_Cove_Dungeon",
+      "routesNote": "Mythical cape to the Myths' Guild, then the cave entrance in the base of the Mythic Statue to the guild basement (western Corsair Cove Dungeon). Spirit tree / charter ship routes not curated."
+    }
+  ]
+}

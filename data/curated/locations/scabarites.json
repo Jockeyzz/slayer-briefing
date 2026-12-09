@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "taskId": 85,
+  "page": "Slayer task/Scabarites",
+  "locations": [
+    {
+      "id": "sophanem-dungeon-cavern",
+      "row": "[[Sophanem Dungeon]] (cavern level)",
+      "name": "Sophanem Dungeon (cavern level)",
+      "monsterKeys": [
+        "locust-rider#lancer",
+        "locust-rider#ranger",
+        "scarab-mage#level-93"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Contact!",
+              "questId": "CONTACT",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Contact! gives access to the dungeon."
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+          "itemIds": [
+            32,
+            33,
+            594,
+            4524,
+            4531,
+            4534,
+            4539,
+            4550,
+            4702,
+            5013,
+            9065,
+            9804,
+            9805,
+            13137,
+            13138,
+            13139,
+            13140,
+            13280,
+            13342,
+            20720,
+            26824,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            29777,
+            34030
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Sophanem_Dungeon",
+      "requirementsNote": "'Players must have partially completed Contact! to enter the dungeon'; 'A light source is required for the full dungeon.'",
+      "routes": [
+        {
+          "methodId": "pharaohs-sceptre-jalsavrah",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "fairy-ring-akp",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "pollnivneach-teleport",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "nardah-teleport",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "desert-amulet-4-nardah",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Sophanem",
+      "routesNote": "Sophanem page transport list: Pharaoh's sceptre (Jalsavrah, Pyramid Plunder in Sophanem); fairy ring AKP (Necropolis island, 62 Agility); magic carpet from southern Pollnivneach to Sophanem (reach Pollnivneach by a redirected house teleport such as the Pollnivneach tablet, per Slayer task/Scabarites); Nardah teleport or desert amulet then carpet or run south-west; fairy ring DLQ north of Nardah. The dungeon is under the Temple of the Lesser Gods: down to the bank level, then down to the maze level, and a ladder down to the cavern level."
+    },
+    {
+      "id": "sophanem-dungeon-maze",
+      "row": "[[Sophanem Dungeon]] (maze level)",
+      "name": "Sophanem Dungeon (maze level)",
+      "monsterKeys": [
+        "locust-rider#ranger",
+        "scarab-mage#level-93"
+      ],
+      "monsterKeysNote": "Row map: level 98 locust riders (the ranger version) and scarab mages (level 93).",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Contact!",
+              "questId": "CONTACT",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Contact! gives access to the dungeon."
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+          "itemIds": [
+            32,
+            33,
+            594,
+            4524,
+            4531,
+            4534,
+            4539,
+            4550,
+            4702,
+            5013,
+            9065,
+            9804,
+            9805,
+            13137,
+            13138,
+            13139,
+            13140,
+            13280,
+            13342,
+            20720,
+            26824,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            29777,
+            34030
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Sophanem_Dungeon",
+      "requirementsNote": "'Players must have partially completed Contact! to enter the dungeon'; 'A light source is required for the full dungeon.' Maze level: 'Players must bring a light source with them'.",
+      "routes": [
+        {
+          "methodId": "pharaohs-sceptre-jalsavrah",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-akp",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "pollnivneach-teleport",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "nardah-teleport",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "desert-amulet-4-nardah",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [
+            "sophanem-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Sophanem",
+      "routesNote": "Sophanem page transport list: Pharaoh's sceptre (Jalsavrah, Pyramid Plunder in Sophanem); fairy ring AKP (Necropolis island, 62 Agility); magic carpet from southern Pollnivneach to Sophanem (reach Pollnivneach by a redirected house teleport such as the Pollnivneach tablet, per Slayer task/Scabarites); Nardah teleport or desert amulet then carpet or run south-west; fairy ring DLQ north of Nardah. The dungeon is under the Temple of the Lesser Gods: down to the bank level, then down to the maze level."
+    },
+    {
+      "id": "uzer-mastaba",
+      "row": "[[Uzer Mastaba]]",
+      "name": "Uzer Mastaba (lower level)",
+      "monsterKeys": [
+        "small-scarab"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "The Curse of Arrav",
+              "questId": "THE_CURSE_OF_ARRAV",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "The lower level with the small scarabs needs partial completion of The Curse of Arrav."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Uzer_Mastaba",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [
+            "uzer-mastaba-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "nardah-teleport",
+          "path": [
+            "uzer-mastaba-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Uzer_Mastaba"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 21,
+  "page": null,
+  "locations": [
+    {
+      "id": "abyssal-nexus",
+      "name": "Abyssal Nexus",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3107,
+            4791
+          ],
+          [
+            2967,
+            4791
+          ],
+          [
+            2977,
+            4855
+          ],
+          [
+            3102,
+            4855
+          ]
+        ],
+        "amount": 4,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Abyssal_Sire",
+      "tableNote": "Pins: the four Sire chambers from the boss page's location table (LocLine, plane 0); multicombat from Abyssal Sire/Strategies ('the Sire is a boss residing in a multicombat area'). Amount: 'There are four Sires in each world' (Abyssal Sire/Strategies).",
+      "monsterKeys": [
+        "abyssal-sire#phase-1",
+        "abyssal-sire#phase-2",
+        "abyssal-sire#phase-3-stage-1",
+        "abyssal-sire#phase-3-stage-2"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-dip",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Abyssal_Sire/Strategies",
+      "routesNote": "Fairy ring DIP lands inside the Abyssal Nexus. The alternative (Mage of Zamorak and the one-way passage in the Abyss) crosses the Wilderness and is not curated.",
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "The Abyss must have been visited at least once (not readable by the plugin)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Abyssal_Sire",
+      "requirementsNote": "'the player must have visited the Abyss at least once, either through the Mage of Zamorak or the Fairy Ring network'"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 9,
+  "page": null,
+  "locations": [
+    {
+      "id": "callistos-den",
+      "name": "Callisto's Den",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Callisto's_Den",
+      "tableNote": "The boss page's location pin is on the surface map (the lair's position), not the boss's spawn inside the lair, so no pins.",
+      "monsterKeys": [
+        "callisto"
+      ],
+      "requirementsNote": "Callisto's Den: entering 'requires completion of the medium Wilderness diary OR a Callisto boss Slayer task, and a fee of 50,000 coins' (the task part is met while on this task).",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [
+            "callistos-den-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [
+            "callistos-den-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Callisto/Strategies",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (50,000 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 50000
+            },
+            {
+              "type": "unknown",
+              "note": "Fee already paid (it is paid again only after dying to a player before leaving the Wilderness; reduced by 10,000 per boss kill). Not readable by the plugin."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Callisto%27s_Den"
+    }
+  ]
+}

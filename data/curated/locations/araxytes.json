@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taskId": 124,
+  "page": "Slayer task/Araxytes",
+  "locations": [
+    {
+      "id": "main-room",
+      "row": "[[Morytania Spider Cave]] main room",
+      "name": "Morytania Spider Cave, main room",
+      "monsterKeys": [
+        "araxyte#level-96",
+        "araxyte#level-146"
+      ],
+      "routes": [
+        {
+          "methodId": "spider-cave-teleport",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Morytania_Spider_Cave",
+      "routesNote": "Spider cave teleport lands at the cave entrance; from fairy ring ALQ run south past the small bridge. Ectophial and Hallowed Sepulchre routes not curated."
+    },
+    {
+      "id": "south-eastern-room",
+      "row": "[[Morytania Spider Cave]] south-eastern room",
+      "name": "Morytania Spider Cave, south-eastern room (task-only)",
+      "taskOnly": true,
+      "taskOnlyNote": "Morytania Spider Cave page: the task-only section 'has three chambers; one chamber to the north and south containing level 146 araxytes, and one in the middle containing level 96 araxytes'.",
+      "monsterKeys": [
+        "araxyte#level-146"
+      ],
+      "routes": [
+        {
+          "methodId": "spider-cave-teleport",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Morytania_Spider_Cave",
+      "routesNote": "Spider cave teleport lands at the cave entrance; from fairy ring ALQ run south past the small bridge. Ectophial and Hallowed Sepulchre routes not curated."
+    },
+    {
+      "id": "araxxor-lair",
+      "row": "[[Araxxor]] boss lair",
+      "name": "Araxxor's lair",
+      "monsterKeys": [
+        "araxxor"
+      ],
+      "rowNote": "Araxxor's minions spawn here too but do not count towards the task (task page).",
+      "routes": [
+        {
+          "methodId": "spider-cave-teleport",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Morytania_Spider_Cave",
+      "routesNote": "Spider cave teleport lands at the cave entrance; from fairy ring ALQ run south past the small bridge. Ectophial and Hallowed Sepulchre routes not curated."
+    }
+  ]
+}

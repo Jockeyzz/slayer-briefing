@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "taskId": 104,
+  "page": null,
+  "locations": [
+    {
+      "id": "lava-dragon-isle",
+      "name": "Lava Dragon Isle",
+      "wilderness": true,
+      "wildernessNote": "Lava Dragon Isle page: 'stretches from level 36 to level 42'.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3223,
+            3830
+          ],
+          [
+            3205,
+            3834
+          ],
+          [
+            3190,
+            3834
+          ],
+          [
+            3212,
+            3846
+          ],
+          [
+            3201,
+            3814
+          ],
+          [
+            3211,
+            3809
+          ],
+          [
+            3213,
+            3819
+          ],
+          [
+            3187,
+            3812
+          ]
+        ],
+        "amount": 8,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Lava_dragon",
+      "tableNote": "Pins and 'Lava dragons can be safespotted both inside and outside their isle' from the Lava dragon page; 'It is a Multicombat area' and 'There are 8 lava dragons' from the Lava Dragon Isle page.",
+      "monsterKeys": [
+        "lava-dragon"
+      ],
+      "routes": [
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Dragon_Isle",
+      "routesNote": "Main entrance at the northern point of the isle: Revenant cave teleport (level 40 entrance) then head north-east, or Annakarl Teleport then head south-west. A 74 Agility shortcut is on the southern point."
+    }
+  ]
+}

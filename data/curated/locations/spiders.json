@@ -1,0 +1,1238 @@
+{
+  "schemaVersion": 1,
+  "taskId": 4,
+  "page": "Slayer task/Spiders",
+  "locations": [
+    {
+      "id": "stronghold-of-security-pit-of-pestilence",
+      "row": "[[Stronghold of Security]], Pit of Pestilence (level 3)",
+      "name": "Stronghold of Security (Pit of Pestilence)",
+      "monsterKeys": [
+        "spider#stronghold-of-security",
+        "giant-spider#level-50"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-cooks-guild",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "varrock-teleport",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "The Stronghold is entered through a hole in Barbarian Village; the Barbarian Village page lists the skull sceptre, skills necklace (Cooks' Guild), amulet of glory (Edgeville) and Varrock Teleport. Each level below the first is reached through the previous one."
+    },
+    {
+      "id": "port-piscarilius",
+      "row": "[[Port Piscarilius]]",
+      "name": "Port Piscarilius",
+      "monsterKeys": [
+        "spider#common"
+      ],
+      "routes": [
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Port_Piscarilius",
+      "routesNote": "Port Piscarilius page: Kourend Castle Teleport or Xeric's talisman to Xeric's Heart, then run east past Kingstown and north along the coast."
+    },
+    {
+      "id": "spider-hill",
+      "name": "'Spider hill', north of Lava Dragon Isle (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3162,
+            3882
+          ],
+          [
+            3163,
+            3892
+          ],
+          [
+            3165,
+            3889
+          ],
+          [
+            3165,
+            3895
+          ],
+          [
+            3166,
+            3883
+          ],
+          [
+            3168,
+            3877
+          ],
+          [
+            3169,
+            3888
+          ],
+          [
+            3171,
+            3883
+          ],
+          [
+            3171,
+            3894
+          ],
+          [
+            3173,
+            3888
+          ],
+          [
+            3177,
+            3877
+          ],
+          [
+            3181,
+            3887
+          ],
+          [
+            3162,
+            3887
+          ],
+          [
+            3163,
+            3879
+          ],
+          [
+            3164,
+            3881
+          ],
+          [
+            3164,
+            3887
+          ],
+          [
+            3166,
+            3886
+          ],
+          [
+            3167,
+            3889
+          ],
+          [
+            3168,
+            3886
+          ],
+          [
+            3168,
+            3893
+          ],
+          [
+            3169,
+            3883
+          ],
+          [
+            3171,
+            3881
+          ],
+          [
+            3171,
+            3889
+          ],
+          [
+            3173,
+            3882
+          ],
+          [
+            3173,
+            3885
+          ],
+          [
+            3174,
+            3879
+          ],
+          [
+            3176,
+            3887
+          ],
+          [
+            3177,
+            3883
+          ],
+          [
+            3178,
+            3885
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Giant_spider",
+      "tableNote": "Pins of the Giant spider page's 'North of the Lava Dragon Isle' line plus the Spider page's 'Wilderness spider nest holding a Sapphire spawn' line (the task page's 'spider hill', pin 3169,3886).",
+      "monsterKeys": [
+        "giant-spider#level-27",
+        "spider#common"
+      ],
+      "monsterKeysNote": "Spider page nest line is level 1; spider#common is the level 1 version outside the Underground Pass.",
+      "wilderness": true,
+      "wildernessNote": "Task page: 'spider hill' is 'located around level 46 Wilderness'.",
+      "routes": [
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Dragon_Isle",
+      "routesNote": "No page gives routes to the hill itself; these are the Lava Dragon Isle page's routes to the isle's north entrance (Revenant cave teleport and head north-east, or Annakarl Teleport and head south-west); the hill is north-west of the isle."
+    },
+    {
+      "id": "ruins-east",
+      "name": "Eastern Ruins (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3145,
+            3730
+          ],
+          [
+            3149,
+            3734
+          ],
+          [
+            3150,
+            3744
+          ],
+          [
+            3157,
+            3740
+          ],
+          [
+            3164,
+            3734
+          ],
+          [
+            3168,
+            3736
+          ],
+          [
+            3170,
+            3739
+          ],
+          [
+            3174,
+            3733
+          ],
+          [
+            3178,
+            3737
+          ],
+          [
+            3156,
+            3737
+          ],
+          [
+            3167,
+            3728
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Deadly_red_spider",
+      "tableNote": "Pins of the Deadly red spider page's Eastern Ruins line; Krystilia's task list names the Eastern Ruins.",
+      "monsterKeys": [
+        "deadly-red-spider"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Ruins (east) page: level 25-28 Wilderness.",
+      "routes": [
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-35",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_(east)",
+      "routesNote": "Ruins (east) page, nearest first: games necklace to the Corporeal Beast (leave the lair through the cave), Carrallanger Teleport (directly south; the tablet lands on the same spot), ring of dueling to the Ferox Enclave, the Revenant cave teleport, and the burning amulet ('well north-west'); obelisks at level 19 and 35 are 'a medium walk away'. The canoe and the Hunter cape are not modelled."
+    },
+    {
+      "id": "south-of-demonic-ruins",
+      "name": "South of the Demonic Ruins (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3268,
+            3820
+          ],
+          [
+            3270,
+            3822
+          ],
+          [
+            3271,
+            3795
+          ],
+          [
+            3271,
+            3797
+          ],
+          [
+            3271,
+            3802
+          ],
+          [
+            3272,
+            3798
+          ],
+          [
+            3272,
+            3810
+          ],
+          [
+            3272,
+            3825
+          ],
+          [
+            3273,
+            3795
+          ],
+          [
+            3274,
+            3812
+          ],
+          [
+            3275,
+            3818
+          ],
+          [
+            3276,
+            3787
+          ],
+          [
+            3276,
+            3815
+          ],
+          [
+            3278,
+            3816
+          ],
+          [
+            3278,
+            3832
+          ],
+          [
+            3280,
+            3786
+          ],
+          [
+            3280,
+            3830
+          ],
+          [
+            3281,
+            3833
+          ],
+          [
+            3283,
+            3791
+          ],
+          [
+            3283,
+            3817
+          ],
+          [
+            3285,
+            3788
+          ],
+          [
+            3286,
+            3790
+          ],
+          [
+            3286,
+            3794
+          ],
+          [
+            3286,
+            3823
+          ],
+          [
+            3288,
+            3790
+          ],
+          [
+            3290,
+            3823
+          ],
+          [
+            3291,
+            3795
+          ],
+          [
+            3293,
+            3796
+          ],
+          [
+            3293,
+            3833
+          ],
+          [
+            3294,
+            3819
+          ],
+          [
+            3294,
+            3832
+          ],
+          [
+            3295,
+            3815
+          ],
+          [
+            3295,
+            3818
+          ],
+          [
+            3295,
+            3833
+          ],
+          [
+            3297,
+            3793
+          ],
+          [
+            3297,
+            3812
+          ],
+          [
+            3297,
+            3825
+          ],
+          [
+            3298,
+            3803
+          ],
+          [
+            3299,
+            3806
+          ],
+          [
+            3300,
+            3830
+          ],
+          [
+            3302,
+            3786
+          ],
+          [
+            3302,
+            3825
+          ],
+          [
+            3303,
+            3787
+          ],
+          [
+            3303,
+            3794
+          ],
+          [
+            3303,
+            3800
+          ],
+          [
+            3304,
+            3785
+          ],
+          [
+            3304,
+            3790
+          ],
+          [
+            3305,
+            3800
+          ],
+          [
+            3305,
+            3833
+          ],
+          [
+            3306,
+            3796
+          ],
+          [
+            3306,
+            3799
+          ],
+          [
+            3306,
+            3819
+          ],
+          [
+            3306,
+            3834
+          ],
+          [
+            3307,
+            3801
+          ],
+          [
+            3307,
+            3808
+          ],
+          [
+            3307,
+            3814
+          ],
+          [
+            3307,
+            3829
+          ],
+          [
+            3308,
+            3805
+          ],
+          [
+            3308,
+            3821
+          ],
+          [
+            3310,
+            3818
+          ],
+          [
+            3310,
+            3820
+          ],
+          [
+            3314,
+            3813
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Poison_spider",
+      "tableNote": "Pins of the Poison spider page's 'South of the Demonic Ruins' line (Krystilia: 'south of Callisto').",
+      "monsterKeys": [
+        "poison-spider#level-64"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Level not stated for this spot; the Demonic Ruins to the north span level 44-48.",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Demonic_Ruins",
+      "routesNote": "Demonic Ruins page: Annakarl Teleport (or tablet) to the ruins, or the level 50 obelisk; the spiders are south of the ruins."
+    },
+    {
+      "id": "edgeville-dungeon-wilderness",
+      "name": "Edgeville Dungeon (Wilderness part)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3118,
+            9950
+          ],
+          [
+            3118,
+            9956
+          ],
+          [
+            3120,
+            9952
+          ],
+          [
+            3122,
+            9955
+          ],
+          [
+            3124,
+            9951
+          ],
+          [
+            3125,
+            9958
+          ],
+          [
+            3126,
+            9948
+          ],
+          [
+            3127,
+            9956
+          ],
+          [
+            3128,
+            9954
+          ],
+          [
+            3088,
+            9945
+          ],
+          [
+            3089,
+            9943
+          ],
+          [
+            3090,
+            9944
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Deadly_red_spider",
+      "tableNote": "Pins of the Deadly red spider and Poison spider pages' Edgeville Dungeon lines (dungeon map 12). Edgeville Dungeon page: 9 deadly red spiders and 3 poison spiders in the northern half.",
+      "monsterKeys": [
+        "deadly-red-spider",
+        "poison-spider#level-64"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Edgeville Dungeon page: 'The northern half of the dungeon is within the Wilderness' (members only).",
+      "routes": [
+        {
+          "methodId": "paddewwa-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "routesNote": "Edgeville Dungeon page: Paddewwa Teleport lands inside the dungeon; or the trapdoor south of Edgeville bank (amulet of glory from the Edgeville page)."
+    },
+    {
+      "id": "lava-maze-dungeon",
+      "name": "Lava Maze Dungeon (by the King Black Dragon lever)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3037,
+            10263
+          ],
+          [
+            3043,
+            10262
+          ],
+          [
+            3044,
+            10252
+          ],
+          [
+            3051,
+            10257
+          ],
+          [
+            3055,
+            10253
+          ],
+          [
+            3067,
+            10255
+          ],
+          [
+            3067,
+            10257
+          ],
+          [
+            3068,
+            10253
+          ],
+          [
+            3069,
+            10257
+          ],
+          [
+            3069,
+            10259
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Poison_spider",
+      "tableNote": "Pins of the Poison spider page's 'Lava Maze Dungeon' and 'Outside the King Black Dragon Lair' lines (dungeon map 26).",
+      "monsterKeys": [
+        "poison-spider#level-64"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Lava Maze Dungeon page: the western entrance's area 'containing only poison spiders and the lever' to the King Black Dragon Lair 'covers level 42 to 43 Wilderness'.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "The western entrance is in the fenced area west of the Lava Maze (Lava Maze Dungeon page); the burning amulet and Ghorrock Teleport reach the maze's west side (Lava Maze page)."
+    },
+    {
+      "id": "north-of-lava-maze",
+      "name": "North of the Lava Maze (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3046,
+            3882
+          ],
+          [
+            3046,
+            3884
+          ],
+          [
+            3047,
+            3874
+          ],
+          [
+            3047,
+            3876
+          ],
+          [
+            3047,
+            3890
+          ],
+          [
+            3047,
+            3892
+          ],
+          [
+            3049,
+            3896
+          ],
+          [
+            3050,
+            3871
+          ],
+          [
+            3052,
+            3871
+          ],
+          [
+            3052,
+            3896
+          ],
+          [
+            3058,
+            3897
+          ],
+          [
+            3061,
+            3897
+          ],
+          [
+            3067,
+            3896
+          ],
+          [
+            3070,
+            3896
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Deadly_red_spider",
+      "tableNote": "Pins of the Deadly red spider page's 'North of the Lava Maze' line.",
+      "monsterKeys": [
+        "deadly-red-spider"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Lava Maze page: 'around level 40-45'.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "Lava Maze page: the burning amulet teleports 'directly to the maze's entrance on the west side'; Ghorrock Teleport (the tablet goes to the same plateau) and the level 44 obelisk also reach the west side; the level 35 obelisk and the Revenant cave teleport land near the south-east side. Webs in the maze need a slash weapon or knife."
+    },
+    {
+      "id": "ruins-west",
+      "name": "Ruins (west), west of the Bandit Camp (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2982,
+            3683
+          ],
+          [
+            2987,
+            3683
+          ],
+          [
+            2988,
+            3679
+          ],
+          [
+            2989,
+            3686
+          ],
+          [
+            2991,
+            3692
+          ],
+          [
+            2993,
+            3684
+          ],
+          [
+            2985,
+            3677
+          ],
+          [
+            2987,
+            3687
+          ],
+          [
+            2989,
+            3684
+          ],
+          [
+            2990,
+            3688
+          ],
+          [
+            2992,
+            3689
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Spider",
+      "tableNote": "Pins of the Spider page's 'Ruins (west)' line plus the Giant spider page's 'West of the Wilderness Bandit Camp' line (same spot).",
+      "monsterKeys": [
+        "spider#common",
+        "giant-spider#level-2"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Ruins (west) page: level 21-24 Wilderness.",
+      "routes": [
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "cemetery-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_(west)",
+      "routesNote": "Ruins (west) page: Dareeyak Teleport to the ruins centre, burning amulet to the Bandit Camp, Cemetery Teleport, or the ring of dueling to the Ferox Enclave (a long run); the obelisk and Ghommal's hilt routes are not used."
+    },
+    {
+      "id": "frozen-waste-plateau",
+      "name": "Frozen Waste Plateau (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2959,
+            3917
+          ],
+          [
+            2960,
+            3925
+          ],
+          [
+            2961,
+            3920
+          ],
+          [
+            2962,
+            3915
+          ],
+          [
+            2962,
+            3933
+          ],
+          [
+            2963,
+            3923
+          ],
+          [
+            2963,
+            3929
+          ],
+          [
+            2965,
+            3927
+          ],
+          [
+            2965,
+            3931
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ice_spider",
+      "tableNote": "Pins of the Ice spider page's Frozen Waste Plateau line.",
+      "monsterKeys": [
+        "ice-spider#normal"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Krystilia lists level 61 ice spiders for her spider task; the plateau is deep Wilderness (Ice Plateau Teleport page: level 53).",
+      "routes": [
+        {
+          "methodId": "ice-plateau-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Frozen_Waste_Plateau",
+      "routesNote": "Frozen Waste Plateau page: Ghorrock Teleport (south of the Wilderness fence) or Ice Plateau Teleport (north of the fence); which side the spiders are on is not stated."
+    },
+    {
+      "id": "deep-wilderness-dungeon",
+      "name": "Deep Wilderness Dungeon (shadow spiders)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3015,
+            10318
+          ],
+          [
+            3016,
+            10323
+          ],
+          [
+            3019,
+            10313
+          ],
+          [
+            3020,
+            10322
+          ],
+          [
+            3020,
+            10329
+          ],
+          [
+            3025,
+            10330
+          ],
+          [
+            3026,
+            10339
+          ],
+          [
+            3028,
+            10327
+          ],
+          [
+            3029,
+            10334
+          ],
+          [
+            3030,
+            10346
+          ],
+          [
+            3032,
+            10342
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Shadow_spider",
+      "tableNote": "Pins of the Shadow spider page's Deep Wilderness Dungeon line (dungeon map 26); the task page lists shadow spiders there.",
+      "monsterKeys": [
+        "shadow-spider"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Deep Wilderness Dungeon page: 'It is entirely single-way combat and covers level 49 to 56 Wilderness.'",
+      "routes": [
+        {
+          "methodId": "ice-plateau-teleport",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Deep_Wilderness_Dungeon",
+      "routesNote": "Deep Wilderness Dungeon page: Ice Plateau Teleport and run east (~90 tiles); the Edgeville/Ardougne lever and run west past the Mage Arena (needs a knife or slash weapon for the web at the Deserted Keep); or the level 44 obelisk, north to the gate in the Wilderness fence, then east."
+    },
+    {
+      "id": "morytania-spider-cave",
+      "row": "[[Morytania Spider Cave]]",
+      "name": "Morytania Spider Cave",
+      "monsterKeys": [
+        "araxyte#level-96",
+        "araxyte#level-146"
+      ],
+      "rowNote": "Row note: 'many of the Spiders here require 92 Slayer to kill. Also contains the boss Araxxor' (Araxxor is curated in boss-araxxor.json).",
+      "routes": [
+        {
+          "methodId": "spider-cave-teleport",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Araxxor/Strategies",
+      "routesNote": "The lair is entered through a web tunnel just north-west of the cave entrance. From fairy ring ALQ run south past the small bridge."
+    }
+  ]
+}

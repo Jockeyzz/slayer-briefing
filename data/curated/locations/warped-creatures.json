@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "taskId": 122,
+  "page": "Slayer task/Warped creatures",
+  "locations": [
+    {
+      "id": "poison-waste-dungeon-main-tortoises",
+      "row": "[[Poison Waste Dungeon]] - main level tortoises",
+      "name": "Poison Waste Dungeon, main level (tortoises)",
+      "konarAreaId": 49,
+      "monsterKeys": [
+        "warped-tortoise"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "The Path of Glouphrie",
+              "questId": "THE_PATH_OF_GLOUPHRIE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of The Path of Glouphrie is required to access the dungeon."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Poison_Waste_Dungeon",
+      "routes": [
+        {
+          "methodId": "spirit-tree-poison-waste",
+          "path": [
+            "poison-waste-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Poison_Waste_Dungeon"
+    },
+    {
+      "id": "poison-waste-dungeon-main-terrorbirds",
+      "row": "[[Poison Waste Dungeon]] - main level terrorbirds",
+      "name": "Poison Waste Dungeon, main level (terrorbirds)",
+      "konarAreaId": 49,
+      "monsterKeys": [
+        "warped-terrorbird#level-96"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "The Path of Glouphrie",
+              "questId": "THE_PATH_OF_GLOUPHRIE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of The Path of Glouphrie is required to access the dungeon."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Poison_Waste_Dungeon",
+      "routes": [
+        {
+          "methodId": "spirit-tree-poison-waste",
+          "path": [
+            "poison-waste-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Poison_Waste_Dungeon"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "about": "Effect tags the DPS engine keys on (identifiers defined in docs/research/dps-formulas.md section 10). Each entry selects calc equipment records by exact name or full-match name pattern, optionally narrowed by calc version. tools/datagen fails if a selector matches nothing. Variant ids that are not calc records inherit tags through equipment.json variants -> canonical id.",
+  "effects": [
+    {
+      "effect": "SLAYER_HELM",
+      "items": [
+        {"name": "Black mask"},
+        {"namePattern": "(?:[A-Z][a-z]+ )?[Ss]layer helmet"}
+      ],
+      "note": "Melee only, while on task. Black mask bonus does not depend on its charges (charges drive a separate Defence-drain passive).",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_helmet"
+    },
+    {
+      "effect": "SLAYER_HELM_I",
+      "items": [
+        {"name": "Black mask (i)"},
+        {"namePattern": "(?:[A-Z][a-z]+ )?[Ss]layer helmet \\(i\\)"}
+      ],
+      "note": "Melee 7/6, ranged and magic 1.15, while on task.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_helmet_(i)"
+    },
+    {"effect": "SALVE", "items": [{"name": "Salve amulet"}], "source": "https://oldschool.runescape.wiki/w/Salve_amulet"},
+    {"effect": "SALVE_E", "items": [{"name": "Salve amulet (e)"}], "source": "https://oldschool.runescape.wiki/w/Salve_amulet"},
+    {"effect": "SALVE_I", "items": [{"name": "Salve amulet(i)"}], "source": "https://oldschool.runescape.wiki/w/Salve_amulet"},
+    {"effect": "SALVE_EI", "items": [{"name": "Salve amulet(ei)"}], "source": "https://oldschool.runescape.wiki/w/Salve_amulet_(ei)"},
+    {
+      "effect": "VOID_MELEE_HELM",
+      "items": [{"namePattern": "Void melee helm(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Void_Knight_equipment"
+    },
+    {
+      "effect": "VOID_RANGED_HELM",
+      "items": [{"namePattern": "Void ranger helm(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Void_Knight_equipment"
+    },
+    {
+      "effect": "VOID_MAGE_HELM",
+      "items": [{"namePattern": "Void mage helm(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Void_Knight_equipment"
+    },
+    {
+      "effect": "VOID_TOP",
+      "items": [{"namePattern": "Void knight top(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Void_Knight_equipment"
+    },
+    {
+      "effect": "VOID_ROBE",
+      "items": [{"namePattern": "Void knight robe(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Void_Knight_equipment"
+    },
+    {
+      "effect": "VOID_GLOVES",
+      "items": [{"namePattern": "Void knight gloves(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Void_Knight_equipment"
+    },
+    {
+      "effect": "ELITE_VOID_TOP",
+      "items": [{"namePattern": "Elite void top(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "note": "Counts as a void top; elite set adds the ranged damage 1.125 and magic +5% bonuses.",
+      "source": "https://oldschool.runescape.wiki/w/Elite_Void_Knight_equipment"
+    },
+    {
+      "effect": "ELITE_VOID_ROBE",
+      "items": [{"namePattern": "Elite void robe(?: \\(or\\))?", "excludeVersions": ["Broken"]}],
+      "source": "https://oldschool.runescape.wiki/w/Elite_Void_Knight_equipment"
+    },
+    {"effect": "SILVERLIGHT", "items": [{"name": "Silverlight"}], "note": "60% vs demons; dyed version is the same sword.", "source": "https://oldschool.runescape.wiki/w/Silverlight"},
+    {
+      "effect": "DARKLIGHT",
+      "items": [{"name": "Darklight"}, {"name": "Arclight", "versions": ["Inactive"]}],
+      "note": "An Arclight with no charges 'functions identically to Darklight' (wiki Arclight).",
+      "source": "https://oldschool.runescape.wiki/w/Darklight"
+    },
+    {"effect": "ARCLIGHT", "items": [{"name": "Arclight", "versions": ["Charged"]}], "source": "https://oldschool.runescape.wiki/w/Arclight"},
+    {"effect": "EMBERLIGHT", "items": [{"name": "Emberlight"}], "source": "https://oldschool.runescape.wiki/w/Emberlight"},
+    {"effect": "SCORCHING_BOW", "items": [{"name": "Scorching bow"}], "source": "https://oldschool.runescape.wiki/w/Scorching_bow"},
+    {"effect": "PURGING_STAFF", "items": [{"name": "Purging staff"}], "note": "Doubles demonbane spell bonuses under Mark of Darkness.", "source": "https://oldschool.runescape.wiki/w/Demonbane_spells"},
+    {"effect": "DRAGON_HUNTER_LANCE", "items": [{"name": "Dragon hunter lance"}], "source": "https://oldschool.runescape.wiki/w/Dragon_hunter_lance"},
+    {
+      "effect": "DRAGON_HUNTER_CROSSBOW",
+      "items": [{"namePattern": "Dragon hunter crossbow(?: \\([bt]\\))?"}],
+      "note": "(b) and (t) are recoloured variants made from the same crossbow (wiki Dragon hunter crossbow).",
+      "source": "https://oldschool.runescape.wiki/w/Dragon_hunter_crossbow"
+    },
+    {"effect": "DRAGON_HUNTER_WAND", "items": [{"name": "Dragon hunter wand"}], "source": "https://oldschool.runescape.wiki/w/Dragon_hunter_wand"},
+    {"effect": "LEAF_BLADED_BATTLEAXE", "items": [{"name": "Leaf-bladed battleaxe"}], "note": "+17.5% damage vs turoth/kurask; also counts as leaf-bladed.", "source": "https://oldschool.runescape.wiki/w/Leaf-bladed_battleaxe"},
+    {
+      "effect": "LEAF_BLADED",
+      "items": [{"name": "Leaf-bladed sword"}, {"name": "Leaf-bladed spear"}, {"name": "Leaf-bladed battleaxe"}],
+      "note": "Can damage turoth and kurask.",
+      "source": "https://oldschool.runescape.wiki/w/Turoth"
+    },
+    {
+      "effect": "BROAD_AMMO",
+      "items": [{"name": "Broad arrows"}, {"name": "Broad bolts"}, {"name": "Amethyst broad bolts"}],
+      "note": "Can damage turoth and kurask.",
+      "source": "https://oldschool.runescape.wiki/w/Kurask"
+    },
+    {"effect": "KERIS", "items": [{"name": "Keris"}], "note": "Keris partisans are not tagged: their kalphite bonus is not documented on the pages read.", "source": "https://oldschool.runescape.wiki/w/Keris"},
+    {"effect": "TWISTED_BOW", "items": [{"name": "Twisted bow"}], "source": "https://oldschool.runescape.wiki/w/Twisted_bow"},
+    {
+      "effect": "CRYSTAL_HELM",
+      "items": [{"namePattern": "Crystal helm(?: \\((?:Amlodd|Cadarn|Crwys|Hefin|Iorwerth|Ithell|Trahaearn)\\))?", "versions": ["Active"]}],
+      "note": "Only with a crystal bow or bow of Faerdhinen.",
+      "source": "https://oldschool.runescape.wiki/w/Crystal_armour"
+    },
+    {
+      "effect": "CRYSTAL_BODY",
+      "items": [{"namePattern": "Crystal body(?: \\((?:Amlodd|Cadarn|Crwys|Hefin|Iorwerth|Ithell|Trahaearn)\\))?", "versions": ["Active"]}],
+      "source": "https://oldschool.runescape.wiki/w/Crystal_armour"
+    },
+    {
+      "effect": "CRYSTAL_LEGS",
+      "items": [{"namePattern": "Crystal legs(?: \\((?:Amlodd|Cadarn|Crwys|Hefin|Iorwerth|Ithell|Trahaearn)\\))?", "versions": ["Active"]}],
+      "source": "https://oldschool.runescape.wiki/w/Crystal_armour"
+    },
+    {
+      "effect": "CRYSTAL_BOW",
+      "items": [
+        {"name": "Crystal bow", "versions": ["Active"]},
+        {"name": "Bow of Faerdhinen", "versions": ["Charged"]},
+        {"namePattern": "Bow of Faerdhinen \\(c\\)(?: \\((?:Amlodd|Cadarn|Crwys|Iorwerth|Ithell|Meilyr|Trahaearn)\\))?"}
+      ],
+      "note": "The weapons the crystal armour set bonus works with.",
+      "source": "https://oldschool.runescape.wiki/w/Crystal_armour"
+    },
+    {"effect": "INQUISITOR_HELM", "items": [{"name": "Inquisitor's great helm"}], "source": "https://oldschool.runescape.wiki/w/Inquisitor's_armour"},
+    {"effect": "INQUISITOR_BODY", "items": [{"name": "Inquisitor's hauberk"}], "source": "https://oldschool.runescape.wiki/w/Inquisitor's_armour"},
+    {"effect": "INQUISITOR_LEGS", "items": [{"name": "Inquisitor's plateskirt"}], "source": "https://oldschool.runescape.wiki/w/Inquisitor's_armour"},
+    {"effect": "OBSIDIAN_HELM", "items": [{"name": "Obsidian helmet"}], "source": "https://oldschool.runescape.wiki/w/Obsidian_armour"},
+    {"effect": "OBSIDIAN_BODY", "items": [{"name": "Obsidian platebody"}], "source": "https://oldschool.runescape.wiki/w/Obsidian_armour"},
+    {"effect": "OBSIDIAN_LEGS", "items": [{"name": "Obsidian platelegs"}], "source": "https://oldschool.runescape.wiki/w/Obsidian_armour"},
+    {
+      "effect": "OBSIDIAN_WEAPON",
+      "items": [{"name": "Toktz-xil-ak"}, {"name": "Toktz-xil-ek"}, {"name": "Tzhaar-ket-em"}, {"name": "Tzhaar-ket-om"}, {"name": "Tzhaar-ket-om (t)"}],
+      "note": "Obsidian melee weapons that the obsidian set and berserker necklace boost.",
+      "source": "https://oldschool.runescape.wiki/w/Obsidian_armour"
+    },
+    {"effect": "BERSERKER_NECKLACE", "items": [{"namePattern": "Berserker necklace(?: \\(or\\))?"}], "source": "https://oldschool.runescape.wiki/w/Berserker_necklace"},
+    {"effect": "TOME_OF_FIRE", "items": [{"name": "Tome of Fire", "versions": ["Charged"]}], "note": "Standard-book fire spells only.", "source": "https://oldschool.runescape.wiki/w/Tome_of_Fire"},
+    {"effect": "TOME_OF_WATER", "items": [{"name": "Tome of Water", "versions": ["Charged"]}], "source": "https://oldschool.runescape.wiki/w/Tome_of_water"},
+    {"effect": "TOME_OF_EARTH", "items": [{"name": "Tome of Earth", "versions": ["Charged"]}], "source": "https://oldschool.runescape.wiki/w/Tome_of_Earth"},
+    {
+      "effect": "SMOKE_STAFF",
+      "items": [{"name": "Smoke battlestaff"}, {"name": "Mystic smoke staff"}, {"name": "Twinflame staff"}],
+      "note": "+10% accuracy and +0.10 magic damage on standard-book spells.",
+      "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"
+    },
+    {"effect": "CHAOS_GAUNTLETS", "items": [{"name": "Chaos gauntlets"}], "source": "https://oldschool.runescape.wiki/w/Chaos_gauntlets"},
+    {
+      "effect": "WILDERNESS_MELEE",
+      "items": [{"name": "Viggora's chainmace", "versions": ["Charged"]}, {"name": "Ursine chainmace", "versions": ["Charged"]}],
+      "source": "https://oldschool.runescape.wiki/w/Viggora's_chainmace"
+    },
+    {
+      "effect": "WILDERNESS_RANGED",
+      "items": [{"name": "Craw's bow", "versions": ["Charged"]}, {"name": "Webweaver bow", "versions": ["Charged"]}],
+      "source": "https://oldschool.runescape.wiki/w/Maximum_ranged_hit"
+    },
+    {
+      "effect": "WILDERNESS_MAGIC",
+      "items": [
+        {"name": "Thammaron's sceptre", "versions": ["Charged"]},
+        {"name": "Thammaron's sceptre (a)", "versions": ["Charged"]},
+        {"name": "Accursed sceptre", "versions": ["Charged"]},
+        {"name": "Accursed sceptre (a)", "versions": ["Charged"]}
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"
+    },
+    {"effect": "BLISTERWOOD_FLAIL", "items": [{"name": "Blisterwood flail"}], "source": "https://oldschool.runescape.wiki/w/Blisterwood_flail"},
+    {"effect": "IVANDIS_FLAIL", "items": [{"name": "Ivandis flail"}], "source": "https://oldschool.runescape.wiki/w/Ivandis_flail"},
+    {"effect": "EFARITAYS_AID", "items": [{"name": "Efaritay's aid"}], "source": "https://oldschool.runescape.wiki/w/Efaritay's_aid"},
+    {"effect": "SLAYERS_STAFF_E", "items": [{"name": "Slayer's staff (e)"}], "note": "Magic Dart max hit floor(M/6)+13 on task.", "source": "https://oldschool.runescape.wiki/w/Magic_Dart"},
+    {
+      "effect": "POWERED_TRIDENT_OF_THE_SEAS",
+      "items": [
+        {"name": "Trident of the Seas", "excludeVersions": ["Uncharged"]},
+        {"name": "Trident of the Seas (e)", "versions": ["Charged"]}
+      ],
+      "note": "Built-in spell max hit floor(M/3)-5; the (e) page states the same curve (20 at 75 Magic).",
+      "source": "https://oldschool.runescape.wiki/w/Trident_of_the_Seas_(e)"
+    },
+    {
+      "effect": "POWERED_TRIDENT_OF_THE_SWAMP",
+      "items": [
+        {"name": "Trident of the Swamp", "versions": ["Charged"]},
+        {"name": "Trident of the Swamp (e)", "versions": ["Charged"]}
+      ],
+      "note": "Built-in spell max hit floor(M/3)-2; the (e) page states the same curve (24 at 78 Magic).",
+      "source": "https://oldschool.runescape.wiki/w/Trident_of_the_Swamp_(e)"
+    },
+    {
+      "effect": "POWERED_SANGUINESTI",
+      "items": [{"name": "Sanguinesti staff", "versions": ["Charged"]}, {"name": "Holy sanguinesti staff", "versions": ["Charged"]}],
+      "note": "Holy ornament 'gives no additional stat bonuses' (wiki Holy sanguinesti staff).",
+      "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"
+    },
+    {"effect": "POWERED_TUMEKENS_SHADOW", "items": [{"name": "Tumeken's shadow", "versions": ["Charged"]}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {"effect": "POWERED_WARPED_SCEPTRE", "items": [{"name": "Warped sceptre", "versions": ["Charged"]}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {
+      "effect": "POWERED_ACCURSED_SCEPTRE",
+      "items": [{"name": "Accursed sceptre", "versions": ["Charged"]}, {"name": "Accursed sceptre (a)", "versions": ["Charged"]}],
+      "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"
+    },
+    {
+      "effect": "POWERED_THAMMARONS_SCEPTRE",
+      "items": [{"name": "Thammaron's sceptre", "versions": ["Charged"]}, {"name": "Thammaron's sceptre (a)", "versions": ["Charged"]}],
+      "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"
+    },
+    {"effect": "POWERED_EYE_OF_AYAK", "items": [{"name": "Eye of Ayak", "versions": ["Charged"]}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {"effect": "SALAMANDER_SWAMP_LIZARD", "items": [{"name": "Swamp lizard"}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {"effect": "SALAMANDER_ORANGE", "items": [{"name": "Orange salamander"}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {"effect": "SALAMANDER_RED", "items": [{"name": "Red salamander"}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {"effect": "SALAMANDER_BLACK", "items": [{"name": "Black salamander"}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"},
+    {"effect": "SALAMANDER_TECU", "items": [{"name": "Tecu salamander"}], "source": "https://oldschool.runescape.wiki/w/Maximum_magic_hit"}
+  ]
+}

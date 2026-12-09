@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "taskId": 103,
+  "page": null,
+  "locations": [
+    {
+      "id": "dark-warriors-fortress",
+      "name": "Dark Warriors' Fortress",
+      "wilderness": true,
+      "wildernessNote": "Dark Warriors' Fortress page: 'a castle in level 14 to 16 Multi-combat Wilderness'.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3021,
+            3638
+          ],
+          [
+            3022,
+            3626
+          ],
+          [
+            3023,
+            3629
+          ],
+          [
+            3023,
+            3632
+          ],
+          [
+            3030,
+            3638
+          ],
+          [
+            3032,
+            3626
+          ],
+          [
+            3035,
+            3625
+          ],
+          [
+            3035,
+            3629
+          ],
+          [
+            3037,
+            3637
+          ],
+          [
+            3026,
+            3630
+          ],
+          [
+            3030,
+            3630
+          ],
+          [
+            3031,
+            3634
+          ],
+          [
+            3028,
+            3632
+          ],
+          [
+            3028,
+            3629
+          ],
+          [
+            3032,
+            3632
+          ],
+          [
+            3029,
+            3634
+          ],
+          [
+            3033,
+            3630
+          ],
+          [
+            3027,
+            3634
+          ],
+          [
+            3022,
+            3624
+          ],
+          [
+            3022,
+            3639
+          ],
+          [
+            3029,
+            3638
+          ],
+          [
+            3030,
+            3626
+          ],
+          [
+            3035,
+            3632
+          ],
+          [
+            3036,
+            3624
+          ],
+          [
+            3036,
+            3639
+          ]
+        ],
+        "amount": 25,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Dark_warrior",
+      "tableNote": "Ground-floor pins of the Dark warrior page (18 level 145 + 7 level 8); multi-combat from the Dark Warriors' Fortress page.",
+      "monsterKeys": [
+        "dark-warrior#level-145",
+        "dark-warrior#level-8"
+      ],
+      "routes": [
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dark_Warriors%27_Fortress",
+      "routesNote": "Burning amulet (Bandit Camp) then run south-west; Dareeyak Teleport then run south-east; run west from the Ferox Enclave."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "taskId": 78,
+  "page": null,
+  "locations": [
+    {
+      "id": "stronghold-of-security-pit-of-pestilence",
+      "name": "Stronghold of Security: Pit of Pestilence (level 3)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1927,
+            5040
+          ],
+          [
+            1928,
+            5036
+          ],
+          [
+            1928,
+            5043
+          ],
+          [
+            1930,
+            5035
+          ],
+          [
+            1931,
+            5046
+          ],
+          [
+            1935,
+            5049
+          ],
+          [
+            1937,
+            5046
+          ],
+          [
+            1938,
+            5042
+          ],
+          [
+            1950,
+            4996
+          ],
+          [
+            1953,
+            4996
+          ],
+          [
+            1953,
+            5000
+          ],
+          [
+            1956,
+            4997
+          ],
+          [
+            1957,
+            4999
+          ],
+          [
+            1960,
+            4995
+          ],
+          [
+            1961,
+            4998
+          ],
+          [
+            1963,
+            4996
+          ],
+          [
+            1966,
+            5026
+          ],
+          [
+            1969,
+            5025
+          ],
+          [
+            1970,
+            5028
+          ],
+          [
+            1971,
+            5045
+          ],
+          [
+            1972,
+            5024
+          ],
+          [
+            1974,
+            5047
+          ],
+          [
+            1974,
+            5050
+          ],
+          [
+            1975,
+            5044
+          ],
+          [
+            1977,
+            5047
+          ],
+          [
+            1978,
+            5050
+          ]
+        ],
+        "amount": 26,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Catablepon",
+      "tableNote": "Pins from the Catablepon page's location lines; amount from the Stronghold of Security page monster table (spawns=26).",
+      "monsterKeys": [
+        "catablepon#level-49",
+        "catablepon#level-64",
+        "catablepon#level-68"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "Skull sceptre lands at the Stronghold entrance; glory lands in Edgeville just north. Pass levels 1 and 2 to reach level 3."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+.project
+.settings/
+.classpath
+.vscode/
+nbactions.xml
+nb-configuration.xml
+nbproject/
+
+# Build artifacts
+*.class
+
+# Data-generation caches (wiki responses etc.)
+tools/**/.cache/
+
+# Node / Python
+node_modules/
+__pycache__/
+
+
+# macOS
+.DS_Store
+tools/oracle/cases/sweep.json

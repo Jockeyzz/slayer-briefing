@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "taskId": 47,
+  "page": "Slayer task/Pyrefiends",
+  "locations": [
+    {
+      "id": "fremennik-slayer-dungeon",
+      "name": "Fremennik Slayer Dungeon",
+      "row": "[[Fremennik Slayer Cave]] ({{Fairycode|ajr}})",
+      "monsterKeys": [
+        "pyrefiend#level-43"
+      ],
+      "routes": [
+        {
+          "methodId": "slayer-ring-fremennik-slayer-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajr",
+          "path": [
+            "fremennik-slayer-dungeon-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "fremennik-slayer-dungeon-inside"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon"
+    },
+    {
+      "id": "isle-of-souls",
+      "row": "[[Isle of Souls]] ({{Fairycode|bjp}})",
+      "name": "Isle of Souls",
+      "monsterKeys": [
+        "pyrefiend#level-43",
+        "pyrelord#1",
+        "pyrelord#2"
+      ],
+      "monsterKeysNote": "Pyrefiend page: Isle of Souls spawns are level 43; Pyrelord page lists Isle of Souls but not which of its two versions.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-bjp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Isle_of_Souls",
+      "routesNote": "Task page: 'Closest pyrefiends to a teleport.'"
+    }
+  ]
+}

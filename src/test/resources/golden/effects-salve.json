@@ -1,0 +1,1129 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 4081,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8799260749035169,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.328441231360185,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-whip-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 4081,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "abyssal-demon#standard",
+   "name": "salve-amulet-whip-living",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "neck": 4081,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8659506037987742,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 4.339064315808912,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-rcb-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 4081,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.852157304307936,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-fire-surge-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 4081,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8799260749035169,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.328441231360185,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-mask-i-whip-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "neck": 4081,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8834300791556728,
+    "attackRoll": 18949,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 5.014517401683628,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-mask-i-rcb-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 4081,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9650745294309651,
+    "attackRoll": 9190,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.354324364932569,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-mask-i-fire-surge-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 10588,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8832575837649297,
+    "attackRoll": 18921,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.532231640248082,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-(e)-whip-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 10588,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "abyssal-demon#standard",
+   "name": "salve-amulet-(e)-whip-living",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "neck": 10588,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8659506037987742,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 4.339064315808912,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-(e)-rcb-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 10588,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.852157304307936,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-(e)-fire-surge-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 10588,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8832575837649297,
+    "attackRoll": 18921,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.532231640248082,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-(e)-mask-i-whip-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "neck": 10588,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8834300791556728,
+    "attackRoll": 18949,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 5.014517401683628,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-(e)-mask-i-rcb-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 10588,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9650745294309651,
+    "attackRoll": 9190,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.354324364932569,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet-(e)-mask-i-fire-surge-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12017,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8799260749035169,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.328441231360185,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(i)-whip-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12017,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "abyssal-demon#standard",
+   "name": "salve-amulet(i)-whip-living",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "neck": 12017,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8850975292587776,
+    "attackRoll": 19224,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 5.171264268169339,
+    "maxHit": 35,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(i)-rcb-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12017,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9650745294309651,
+    "attackRoll": 9190,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.354324364932569,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(i)-fire-surge-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 12017,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8799260749035169,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.328441231360185,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(i)-mask-i-whip-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "neck": 12017,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8850975292587776,
+    "attackRoll": 19224,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 5.171264268169339,
+    "maxHit": 35,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(i)-mask-i-rcb-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 12017,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9650745294309651,
+    "attackRoll": 9190,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.354324364932569,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(i)-mask-i-fire-surge-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8832575837649297,
+    "attackRoll": 18921,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.532231640248082,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(ei)-whip-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "abyssal-demon#standard",
+   "name": "salve-amulet(ei)-whip-living",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "neck": 12018,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.888287650450086,
+    "attackRoll": 19773,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 5.337728494146012,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(ei)-rcb-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9665311229277448,
+    "attackRoll": 9590,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.521588126799909,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(ei)-fire-surge-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 12018,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8832575837649297,
+    "attackRoll": 18921,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.532231640248082,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(ei)-mask-i-whip-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "neck": 12018,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.888287650450086,
+    "attackRoll": 19773,
+    "attackSpeed": 5,
+    "defenceRoll": 4416,
+    "dps": 5.337728494146012,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(ei)-mask-i-rcb-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "neck": 12018,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9665311229277448,
+    "attackRoll": 9590,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.521588126799909,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-amulet(ei)-mask-i-fire-surge-undead-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9692204429954934,
+    "attackRoll": 10428,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 6.675268247101315,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-ei-trident-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 1381
+   },
+   "expected": {
+    "accuracy": 0.974896379135059,
+    "attackRoll": 12786,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 6.020412727290188,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "salve",
+   "monster": "ankou#level-75",
+   "name": "salve-ei-weakness-undead",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Wind Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

@@ -1,0 +1,1065 @@
+{
+ "cases": [
+  {
+   "equipment": {},
+   "expected": {
+    "accuracy": 0.933843797856049,
+    "attackRoll": 3264,
+    "attackSpeed": 4,
+    "defenceRoll": 430,
+    "dps": 1.0376042198400546,
+    "maxHit": 5,
+    "oracleStyle": {
+     "name": "Punch",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "cow#1",
+   "name": "unarmed-punch-low-cow",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Punch"
+  },
+  {
+   "equipment": {},
+   "expected": {
+    "accuracy": 0.8643019850309144,
+    "attackRoll": 3072,
+    "attackSpeed": 4,
+    "defenceRoll": 832,
+    "dps": 0.9603355389232382,
+    "maxHit": 5,
+    "oracleStyle": {
+     "name": "Kick",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "goblin#level-5",
+   "name": "unarmed-kick-low-goblin",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Kick"
+  },
+  {
+   "equipment": {
+    "body": 1127,
+    "feet": 3105,
+    "head": 1163,
+    "legs": 1079,
+    "neck": 1712,
+    "shield": 1201,
+    "weapon": 1333
+   },
+   "expected": {
+    "accuracy": 0.8352553542009885,
+    "attackRoll": 6069,
+    "attackSpeed": 4,
+    "defenceRoll": 1998,
+    "dps": 1.6009060955518948,
+    "maxHit": 9,
+    "oracleStyle": {
+     "name": "Chop",
+     "stance": "Accurate",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "cave-crawler#standard-1",
+   "name": "rune-scim-chop-low-crawler",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Chop"
+  },
+  {
+   "equipment": {
+    "body": 1127,
+    "feet": 3105,
+    "head": 1163,
+    "legs": 1079,
+    "neck": 1712,
+    "shield": 1201,
+    "weapon": 1333
+   },
+   "expected": {
+    "accuracy": 0.8249606161386311,
+    "attackRoll": 5712,
+    "attackSpeed": 4,
+    "defenceRoll": 1998,
+    "dps": 1.5811745142657094,
+    "maxHit": 9,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "cave-crawler#standard-1",
+   "name": "rune-scim-slash-low-crawler",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Slash"
+  },
+  {
+   "equipment": {
+    "body": 1127,
+    "feet": 3105,
+    "head": 1163,
+    "legs": 1079,
+    "neck": 1712,
+    "shield": 1201,
+    "weapon": 1333
+   },
+   "expected": {
+    "accuracy": 0.9720403022670026,
+    "attackRoll": 3969,
+    "attackSpeed": 4,
+    "defenceRoll": 220,
+    "dps": 1.863077246011755,
+    "maxHit": 9,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "melee",
+   "monster": "chicken#normal",
+   "name": "rune-scim-lunge-low-chicken",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Lunge"
+  },
+  {
+   "equipment": {
+    "body": 1127,
+    "feet": 3105,
+    "head": 1163,
+    "legs": 1079,
+    "neck": 1712,
+    "shield": 1201,
+    "weapon": 1329
+   },
+   "expected": {
+    "accuracy": 0.7261565446174085,
+    "attackRoll": 4560,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 1.243879266242783,
+    "maxHit": 8,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "bloodveld#normal",
+   "name": "mith-scim-slash-low-bloodveld-str-pot",
+   "potions": [
+    "STRENGTH"
+   ],
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Slash"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 4587
+   },
+   "expected": {
+    "accuracy": 0.9154653130287648,
+    "attackRoll": 14774,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 4.592584320360969,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "bloodveld#normal",
+   "name": "dragon-scim-slash-mid-bloodveld",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Slash"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 4587
+   },
+   "expected": {
+    "accuracy": 0.9284035540269419,
+    "attackRoll": 17444,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 5.621999299385371,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "bloodveld#normal",
+   "name": "dragon-scim-slash-mid-bloodveld-piety",
+   "prayers": [
+    "PIETY"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Slash"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 4587
+   },
+   "expected": {
+    "accuracy": 0.8384088880071421,
+    "attackRoll": 10080,
+    "attackSpeed": 4,
+    "defenceRoll": 3256,
+    "dps": 4.904691994841781,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "melee",
+   "monster": "lizardman-brute#standard",
+   "name": "dragon-scim-lunge-mid-lizardman-brute",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lunge"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.7046197495836675,
+    "attackRoll": 16212,
+    "attackSpeed": 4,
+    "defenceRoll": 9576,
+    "dps": 3.8275640718125143,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "nechryael#normal",
+   "name": "whip-lash-mid-nechryael",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lash"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.7415402881968806,
+    "attackRoll": 18528,
+    "attackSpeed": 4,
+    "defenceRoll": 9576,
+    "dps": 4.490438411858887,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Flick",
+     "stance": "Accurate",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "nechryael#normal",
+   "name": "whip-flick-mid-nechryael-attack-strength-pots",
+   "potions": [
+    "ATTACK",
+    "STRENGTH"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Flick"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.7358169192470629,
+    "attackRoll": 22896,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 5.52691312092107,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "abyssal-demon#standard",
+   "name": "whip-lash-max-abyssal-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8097858557906984,
+    "attackRoll": 31800,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 8.610463386492444,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "abyssal-demon#standard",
+   "name": "whip-lash-max-abyssal-demon-scb-piety",
+   "potions": [
+    "SUPER_COMBAT"
+   ],
+   "prayers": [
+    "PIETY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8565080107589755,
+    "attackRoll": 25652,
+    "attackSpeed": 4,
+    "defenceRoll": 7360,
+    "dps": 7.324503028514257,
+    "maxHit": 41,
+    "oracleStyle": {
+     "name": "Deflect",
+     "stance": "Defensive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "hellhound#level-127",
+   "name": "whip-deflect-max-hellhound-chivalry",
+   "prayers": [
+    "CHIVALRY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Deflect"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.859979459089353,
+    "attackRoll": 26288,
+    "attackSpeed": 4,
+    "defenceRoll": 7360,
+    "dps": 7.175235121060559,
+    "maxHit": 40,
+    "oracleStyle": {
+     "name": "Flick",
+     "stance": "Accurate",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "hellhound#level-127",
+   "name": "whip-flick-max-hellhound-incredible-ultimate",
+   "prayers": [
+    "INCREDIBLE_REFLEXES",
+    "ULTIMATE_STRENGTH"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Flick"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 22324
+   },
+   "expected": {
+    "accuracy": 0.8242591516560139,
+    "attackRoll": 34419,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 9.279159843642702,
+    "maxHit": 54,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "melee",
+   "monster": "abyssal-demon#standard",
+   "name": "rapier-lunge-max-abyssal-demon-super-atk-str",
+   "potions": [
+    "SUPER_ATTACK",
+    "SUPER_STRENGTH"
+   ],
+   "prayers": [
+    "PIETY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 22324
+   },
+   "expected": {
+    "accuracy": 0.5467063480762111,
+    "attackRoll": 35112,
+    "attackSpeed": 4,
+    "defenceRoll": 31831,
+    "dps": 6.040767673187765,
+    "maxHit": 53,
+    "oracleStyle": {
+     "name": "Stab",
+     "stance": "Accurate",
+     "type": "stab"
+    }
+   },
+   "group": "melee",
+   "monster": "night-beast",
+   "name": "rapier-stab-max-night-beast",
+   "potions": [
+    "SUPER_COMBAT"
+   ],
+   "prayers": [
+    "PIETY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Stab"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 13265
+   },
+   "expected": {
+    "accuracy": 0.8950521839969077,
+    "attackRoll": 15521,
+    "attackSpeed": 4,
+    "defenceRoll": 3256,
+    "dps": 5.607888683684328,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "melee",
+   "monster": "lizardman-brute#standard",
+   "name": "abyssal-dagger-lunge-mid-lizardman-brute",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lunge"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "weapon": 11804
+   },
+   "expected": {
+    "accuracy": 0.8620600264992223,
+    "attackRoll": 34717,
+    "attackSpeed": 6,
+    "defenceRoll": 9576,
+    "dps": 7.427095642766668,
+    "maxHit": 62,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "nechryael#normal",
+   "name": "bgs-slash-max-nechryael",
+   "potions": [
+    "SUPER_COMBAT"
+   ],
+   "prayers": [
+    "PIETY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "weapon": 11804
+   },
+   "expected": {
+    "accuracy": 0.6920693928128873,
+    "attackRoll": 19367,
+    "attackSpeed": 6,
+    "defenceRoll": 11926,
+    "dps": 4.137561332031593,
+    "maxHit": 43,
+    "oracleStyle": {
+     "name": "Smash",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "elf-warrior#1",
+   "name": "bgs-smash-max-elf-warrior",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Smash"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "weapon": 21003
+   },
+   "expected": {
+    "accuracy": 0.804755665821091,
+    "attackRoll": 35872,
+    "attackSpeed": 6,
+    "defenceRoll": 14006,
+    "dps": 7.15682282296449,
+    "maxHit": 64,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "lizardman-shaman#standard",
+   "name": "elder-maul-pound-max-lizardman-shaman",
+   "potions": [
+    "SUPER_COMBAT"
+   ],
+   "prayers": [
+    "PIETY"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "weapon": 13576
+   },
+   "expected": {
+    "accuracy": 0.8019656919601978,
+    "attackRoll": 16380,
+    "attackSpeed": 6,
+    "defenceRoll": 6486,
+    "dps": 3.1264371324501967,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "catablepon#level-68",
+   "name": "dwh-pummel-mid-catablepon",
+   "prayers": [
+    "SUPERHUMAN_STRENGTH",
+    "IMPROVED_REFLEXES"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Pummel"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "weapon": 4153
+   },
+   "expected": {
+    "accuracy": 0.9850508685722196,
+    "attackRoll": 14448,
+    "attackSpeed": 7,
+    "defenceRoll": 430,
+    "dps": 2.9407196259573594,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "cow#1",
+   "name": "granite-maul-pound-mid-cow",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Pound"
+  },
+  {
+   "equipment": {
+    "body": 11832,
+    "cape": 21295,
+    "feet": 13239,
+    "hands": 22981,
+    "head": 24271,
+    "legs": 11834,
+    "neck": 19553,
+    "ring": 11773,
+    "shield": 22322,
+    "weapon": 11889
+   },
+   "expected": {
+    "accuracy": 0.17328018260912714,
+    "attackRoll": 20952,
+    "attackSpeed": 4,
+    "defenceRoll": 60456,
+    "dps": 1.2294641527980927,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Controlled",
+     "type": "crush"
+    }
+   },
+   "group": "melee",
+   "monster": "night-beast",
+   "name": "hasta-pound-max-night-beast",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "equipment": {
+    "body": 10551,
+    "cape": 6570,
+    "feet": 11840,
+    "hands": 7462,
+    "head": 24271,
+    "legs": 1079,
+    "neck": 6585,
+    "ring": 11773,
+    "shield": 12954,
+    "weapon": 1305
+   },
+   "expected": {
+    "accuracy": 0.7622246624895033,
+    "attackRoll": 15480,
+    "attackSpeed": 5,
+    "defenceRoll": 7360,
+    "dps": 3.312383718472903,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "hellhound#level-127",
+   "name": "dragon-longsword-slash-mid-hellhound-burst-clarity",
+   "prayers": [
+    "BURST_OF_STRENGTH",
+    "CLARITY_OF_THOUGHT"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Slash"
+  },
+  {
+   "equipment": {
+    "body": 1127,
+    "feet": 3105,
+    "head": 1163,
+    "legs": 1079,
+    "neck": 1712,
+    "shield": 1201,
+    "weapon": 1323
+   },
+   "expected": {
+    "accuracy": 0.974095682613769,
+    "attackRoll": 4284,
+    "attackSpeed": 4,
+    "defenceRoll": 220,
+    "dps": 1.2756014891370786,
+    "maxHit": 6,
+    "oracleStyle": {
+     "name": "Chop",
+     "stance": "Accurate",
+     "type": "slash"
+    }
+   },
+   "group": "melee",
+   "monster": "chicken#normal",
+   "name": "iron-scim-chop-low-chicken",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Chop"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py tools/oracle/cases/core.json core",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

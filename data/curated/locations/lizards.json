@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taskId": 68,
+  "page": "Slayer task/Lizards",
+  "locations": [
+    {
+      "id": "kharidian-desert-north-of-nardah",
+      "row": "[[Kharidian Desert]], north of [[Nardah]] ({{fairycode|DLQ}})",
+      "name": "Kharidian Desert, north of Nardah",
+      "monsterKeys": [
+        "small-lizard#green",
+        "small-lizard#orange",
+        "desert-lizard#green",
+        "desert-lizard#orange",
+        "desert-lizard#yellow",
+        "lizard"
+      ],
+      "requirementsNote": "Ice coolers are required to finish these lizards; waterskins recommended (task page).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Nardah",
+      "routesNote": "Nardah page: fairy ring DLQ is 'north of Nardah, near the desert lizards'."
+    },
+    {
+      "id": "karuulm-slayer-dungeon",
+      "row": "[[Karuulm Slayer Dungeon]] ({{FloorNumber|uk=1}})",
+      "name": "Karuulm Slayer Dungeon (sulphur lizards)",
+      "monsterKeys": [
+        "sulphur-lizard"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SLAYER",
+          "level": 44,
+          "boostable": false
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Lizards",
+      "requirementsNote": "Sulphur lizards need 44 Slayer; boots of stone/brimstone or granite boots unless the elite Kourend & Kebos Diary is done (task page).",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon"
+    }
+  ]
+}

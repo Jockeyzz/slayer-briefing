@@ -1,0 +1,525 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-whip-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 8901,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6305277302711947,
+    "attackRoll": 16371,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.1594185194234066,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-rcb-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-whip-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6329267552642757,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.171439440356478,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-rcb-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.852157304307936,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-fire-surge-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9630652399033482,
+    "attackRoll": 8690,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 5.6317177103543505,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-trident-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6711963907158776,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.06446703266837,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-whip-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 8901,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6305277302711947,
+    "attackRoll": 16371,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.1594185194234066,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-rcb-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6711963907158776,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.06446703266837,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-whip-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6807915567282322,
+    "attackRoll": 18949,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.8643025505716806,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-rcb-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9650745294309651,
+    "attackRoll": 9190,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.354324364932569,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-fire-surge-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9678807284370622,
+    "attackRoll": 9993,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 6.4647589058485595,
+    "maxHit": 32,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "slayer",
+   "monster": "abyssal-demon#standard",
+   "name": "mask-i-trident-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 11902
+   },
+   "expected": {
+    "accuracy": 0.7223828362751066,
+    "attackRoll": 13143,
+    "attackSpeed": 4,
+    "defenceRoll": 7296,
+    "dps": 2.5751610367214446,
+    "maxHit": 17,
+    "oracleStyle": {
+     "name": "Stab",
+     "stance": "Accurate",
+     "type": "stab"
+    }
+   },
+   "group": "slayer",
+   "monster": "kurask#normal",
+   "name": "mask-i-whip-mid-on",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Stab"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9813187452714892,
+    "attackRoll": 17182,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 8.347499839585039,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "slayer",
+   "monster": "fire-giant#level-86",
+   "name": "mask-i-weakness-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

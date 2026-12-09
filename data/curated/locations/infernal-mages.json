@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "taskId": 40,
+  "page": "Slayer task/Infernal Mages",
+  "locations": [
+    {
+      "id": "slayer-tower-floor-1",
+      "row": "[[Slayer Tower]] ({{FloorNumber|uk=1}})",
+      "name": "Slayer Tower, first floor",
+      "monsterKeys": [
+        "infernal-mage"
+      ],
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower"
+    }
+  ]
+}

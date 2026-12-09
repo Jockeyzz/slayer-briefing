@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 25,
+  "page": null,
+  "locations": [
+    {
+      "id": "forthos-dungeon-burial-tomb",
+      "name": "Forthos Dungeon (burial tomb)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1840,
+            9900
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "yes",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Sarachnis",
+      "tableNote": "Pin from the boss page's location table (LocLine x:1840,y:9900, plane 0); multicombat from the Sarachnis page trivia ('a non-instanced boss in a multicombat area'); no cannon anywhere in the Forthos Dungeon (Forthos Dungeon page).",
+      "monsterKeys": [
+        "sarachnis"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Knife or Aranea boots",
+              "itemIds": [
+                946,
+                29806
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "unknown",
+              "note": "A slash weapon also cuts through the webs (not checked by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Sarachnis",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-glade",
+          "path": [
+            "forthos-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kharedsts-memoirs-lunch-by-the-lancalliums",
+          "path": [
+            "forthos-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Sarachnis/Strategies",
+      "requirementsNote": "Webs on the way to the tomb need a slash weapon or a knife unless wearing Aranea boots (Sarachnis page).",
+      "routesNote": "Both teleports land just east / north-east of the dungeon entrances; Sarachnis is in the southern-most part of the dungeon."
+    }
+  ]
+}

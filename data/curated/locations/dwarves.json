@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "taskId": 57,
+  "page": "Slayer task/Dwarves",
+  "locations": [
+    {
+      "id": "ice-mountain",
+      "row": "[[Ice Mountain]]",
+      "name": "Ice Mountain",
+      "monsterKeys": [
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-1",
+        "dwarf#mining-guild-2",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-1",
+        "dwarf#worker-2",
+        "dwarf#worker-3",
+        "dwarf#worker-4",
+        "dwarf#worker-5",
+        "dwarf#worker-6",
+        "dwarf#worker-7",
+        "dwarf#worker-8",
+        "dwarf#worker-9",
+        "black-guard#level-25-1",
+        "black-guard#level-25-2",
+        "black-guard#level-25-3",
+        "black-guard#level-25-4"
+      ],
+      "monsterKeysNote": "Dwarf page: Ice Mountain dwarves are 'levels = 7, 10, 11' (no versions named), so every level 7/10/11 Dwarf version is listed; Black Guard page: Ice Mountain guards are level 25.",
+      "routes": [
+        {
+          "methodId": "lassar-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "combat-bracelet-edgeville-monastery",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ice_Mountain",
+      "routesNote": "Ice Mountain page: Lassar Teleport, combat bracelet to the Edgeville Monastery, and 'Players can walk there fairly easily from Falador (go north and north-east) and from the region of Barbarian Village and Edgeville (go west)'."
+    },
+    {
+      "id": "dwarven-mine",
+      "row": "[[Dwarven Mine]]",
+      "name": "Dwarven Mine",
+      "monsterKeys": [
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-5",
+        "dwarf-gang-member#level-44",
+        "dwarf-gang-member#level-48",
+        "dwarf-gang-member#level-49"
+      ],
+      "monsterKeysNote": "Dwarf page: Dwarven Mine dwarves are level 10 (no version named; three level-10 versions listed); task page: dwarf gang members level 44, 48, 49 in the Dwarven Mine.",
+      "routes": [
+        {
+          "methodId": "lassar-teleport",
+          "path": [
+            "dwarven-mine-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "combat-bracelet-edgeville-monastery",
+          "path": [
+            "dwarven-mine-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [
+            "dwarven-mine-falador-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dwarven_Mine",
+      "routesNote": "Dwarven Mine page names Lassar Teleport (then run south to the main entrance) and the combat bracelet to the Edgeville Monastery for the main entrance. Walk from Falador: 'A building in the far north-east of Falador has stairs down to the south end of the mine.'"
+    },
+    {
+      "id": "deep-wilderness-dungeon",
+      "row": "[[Deep Wilderness Dungeon]]",
+      "name": "Deep Wilderness Dungeon",
+      "monsterKeys": [
+        "chaos-dwarf"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Deep Wilderness Dungeon page: entrance in level 51 Wilderness; the dungeon 'covers level 49 to 56 Wilderness'.",
+      "routes": [
+        {
+          "methodId": "ice-plateau-teleport",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Deep_Wilderness_Dungeon",
+      "routesNote": "Ice Plateau Teleport and run east (~90 tiles, page). The Wilderness lever and obelisk routes are not curated methods."
+    },
+    {
+      "id": "dwarven-mine-entrance-ice-mountain",
+      "row": "[[Dwarven Mine]] entrance (Ice Mountain)",
+      "name": "Dwarven Mine entrance (Ice Mountain)",
+      "monsterKeys": [
+        "guard-dwarf#1",
+        "guard-dwarf#2"
+      ],
+      "monsterKeysNote": "Guard (dwarf) page LocLine 'Dwarven Mine Entrance (Ice Mountain)' names no version; both listed.",
+      "routes": [
+        {
+          "methodId": "lassar-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "combat-bracelet-edgeville-monastery",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dwarven_Mine",
+      "routesNote": "Dwarven Mine page: Lassar Teleport then run south to the main entrance; combat bracelet to the Edgeville Monastery. Ice Mountain page: walk from Falador or from Edgeville."
+    },
+    {
+      "id": "falador-mining-guild-first-floor",
+      "row": "[[Falador]] Mining Guild ({{FloorNumber|uk=1}})",
+      "name": "Falador, Mining Guild building (1st floor)",
+      "monsterKeys": [
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-5",
+        "dwarf#mining-guild-1",
+        "dwarf#mining-guild-2",
+        "dwarf#worker-1",
+        "dwarf#worker-2",
+        "dwarf#worker-3",
+        "dwarf#worker-4",
+        "dwarf#worker-6",
+        "dwarf#worker-7",
+        "dwarf#worker-9"
+      ],
+      "monsterKeysNote": "Dwarf page LocLine 'Falador Mining Guild (1st floor)': levels 10, 11 (all versions of those levels).",
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "The Mining Guild needs 60 Mining (boostable), its entrances guarded by dwarves; whether this floor is past the guarded entrance is not stated."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Mining_Guild",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mining_Guild",
+      "routesNote": "Mining Guild page: 'Falador Teleport will transport a player to the Falador town square, just north-west of the guild entrance.'"
+    },
+    {
+      "id": "falador-near-mining-guild-ladders",
+      "row": "[[Falador]] near the Mining Guild ladders",
+      "name": "Falador, near the Mining Guild ladders",
+      "monsterKeys": [
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-5",
+        "dwarf#mining-guild-1",
+        "dwarf#mining-guild-2",
+        "dwarf#worker-1",
+        "dwarf#worker-2",
+        "dwarf#worker-3",
+        "dwarf#worker-4",
+        "dwarf#worker-6",
+        "dwarf#worker-7",
+        "dwarf#worker-9"
+      ],
+      "monsterKeysNote": "Dwarf page LocLine 'Surface of Mining Guild': levels 10, 11 (all versions of those levels).",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mining_Guild",
+      "routesNote": "Mining Guild page: Falador Teleport lands just north-west of the guild entrance."
+    },
+    {
+      "id": "keldagrim-west-of-bank-upstairs",
+      "row": "[[Keldagrim]] (upstairs in the building west of the bank)",
+      "name": "Keldagrim (upstairs, building west of the bank)",
+      "monsterKeys": [
+        "black-guard-berserker#red",
+        "black-guard-berserker#blue",
+        "black-guard-berserker#green"
+      ],
+      "monsterKeysNote": "Black Guard Berserker page LocLine 'Keldagrim (Upstairs in the building west of the bank)' names no colour; all three listed.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Giant Dwarf",
+          "questId": "THE_GIANT_DWARF",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Keldagrim",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dks",
+          "path": [
+            "keldagrim-entrance-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "keldagrim-entrance-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Keldagrim",
+      "routesNote": "Keldagrim page: fairy ring DKS 'right next to the cave entrance to Keldagrim'; Fremennik sea boots then walk north-east around Rellekka. The Grand Exchange minecart is not a curated method. Entering means the dwarven boatman's ferry, so the routes are untimed."
+    },
+    {
+      "id": "keldagrim",
+      "row": "[[Keldagrim]]",
+      "name": "Keldagrim",
+      "monsterKeys": [
+        "dwarf#standard-level-20",
+        "black-guard#level-48-1",
+        "black-guard#level-48-2",
+        "black-guard#level-48-3",
+        "black-guard#level-48-4",
+        "black-guard-berserker#red",
+        "black-guard-berserker#blue",
+        "black-guard-berserker#green"
+      ],
+      "monsterKeysNote": "Dwarf LocLine 'Keldagrim': level 20; Black Guard LocLine: level 48 (all four); Black Guard Berserker LocLine: all three colours.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Giant Dwarf",
+          "questId": "THE_GIANT_DWARF",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Keldagrim",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dks",
+          "path": [
+            "keldagrim-entrance-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "keldagrim-entrance-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Keldagrim",
+      "routesNote": "Keldagrim page: fairy ring DKS 'right next to the cave entrance to Keldagrim'; Fremennik sea boots then walk north-east around Rellekka. The Grand Exchange minecart is not a curated method. Entering means the dwarven boatman's ferry, so the routes are untimed."
+    },
+    {
+      "id": "lovakengj",
+      "row": "[[Lovakengj]]",
+      "name": "Lovakengj",
+      "monsterKeys": [
+        "dwarf#worker-8",
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-5",
+        "dwarf#mining-guild-1",
+        "dwarf#mining-guild-2",
+        "dwarf#worker-1",
+        "dwarf#worker-2",
+        "dwarf#worker-3",
+        "dwarf#worker-4",
+        "dwarf#worker-6",
+        "dwarf#worker-7",
+        "dwarf#worker-9"
+      ],
+      "monsterKeysNote": "Dwarf page LocLine 'Lovakengj': levels 7, 10, 11 (all versions of those levels).",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-inferno",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lovakengj",
+      "routesNote": "Lovakengj page: Xeric's talisman Xeric's Inferno teleport; fairy ring DJR and run north."
+    },
+    {
+      "id": "lovakengj-first-floor",
+      "row": "[[Lovakengj]] ({{FloorNumber|uk=1}} Buildings)",
+      "name": "Lovakengj (1st floor buildings)",
+      "monsterKeys": [
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-5",
+        "dwarf#mining-guild-1",
+        "dwarf#mining-guild-2",
+        "dwarf#worker-1",
+        "dwarf#worker-2",
+        "dwarf#worker-3",
+        "dwarf#worker-4",
+        "dwarf#worker-6",
+        "dwarf#worker-7",
+        "dwarf#worker-9"
+      ],
+      "monsterKeysNote": "Dwarf page LocLine 'Lovakengj (1st floor buildings)': levels 10, 11 (all versions of those levels).",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-inferno",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lovakengj"
+    },
+    {
+      "id": "north-of-wilderness-bandit-camp",
+      "row": "North of [[Wilderness Bandit Camp]]",
+      "name": "Wilderness, north of the Bandit Camp",
+      "monsterKeys": [
+        "chaos-dwarf"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Bandit Camp page: the camp is 'within levels 17-24 Wilderness'; the dwarves are north of it (level not stated).",
+      "routes": [
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "cemetery-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Bandit_Camp",
+      "routesNote": "Bandit Camp page transportation: burning amulet (southern entrance), Dareeyak Teleport (ruins west), Cemetery Teleport (north-west), ring of dueling (Ferox Enclave, south-east)."
+    },
+    {
+      "id": "south-east-of-lava-dragon-isle",
+      "row": "South-east of [[Lava Dragon Isle]]",
+      "name": "Wilderness, south-east of Lava Dragon Isle",
+      "monsterKeys": [
+        "chaos-dwarf"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Lava Dragon Isle page: the isle 'stretches from level 36 to level 42'; the dwarves are south-east of it (level not stated).",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Dragon_Isle",
+      "routesNote": "Lava Dragon Isle page: Annakarl Teleport to the Demonic Ruins and head south-west. The revenant cave teleport has no fixed arrival."
+    },
+    {
+      "id": "south-of-yanille",
+      "row": "South of [[Yanille]]",
+      "name": "South of Yanille",
+      "monsterKeys": [
+        "dwarf#standard-level-10",
+        "dwarf#mining-guild-3",
+        "dwarf#worker-5"
+      ],
+      "monsterKeysNote": "Dwarf page LocLine 'South of Yanille': level 10 (all versions of that level).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ciq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-yanille",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Yanille",
+      "routesNote": "Yanille page: fairy ring CIQ just outside the western entrance. Watchtower Teleport is not a curated method. Walk from Yanille: the row places the dwarves just south of the town."
+    },
+    {
+      "id": "south-of-coal-trucks",
+      "row": "South of [[Coal Trucks]]",
+      "name": "South of the Coal Trucks",
+      "monsterKeys": [
+        "guard-dwarf#1",
+        "guard-dwarf#2"
+      ],
+      "monsterKeysNote": "Guard (dwarf) page LocLine 'South of Coal Trucks' names no version; both listed.",
+      "routes": [],
+      "routesNote": "Not routed: the Coal Trucks page lists no transport, and no page found names a route to this spot."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon",
+      "monsterKeys": [
+        "chaos-dwarf"
+      ],
+      "monsterKeysNote": "The row's two level 10 dwarves are in the Black Knights' Base jail ('jail key required', Dwarf page), so only the chaos dwarves are listed.",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "white-wolf-mountain-tunnels",
+      "row": "[[White Wolf Mountain]] tunnels",
+      "name": "White Wolf Tunnel",
+      "monsterKeys": [
+        "dwarf#standard-level-20"
+      ],
+      "monsterKeysNote": "Dwarf page LocLine 'White Wolf Mountain Tunnels': level 20.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Fishing Contest",
+          "questId": "FISHING_CONTEST",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/White_Wolf_Tunnel",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "white-wolf-tunnel-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "white-wolf-tunnel-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley",
+      "routesNote": "The tunnel's east entrance is in Taverley (White Wolf Tunnel page map); Taverley page: Falador Teleport then run north-west, games necklace to Burthorpe then run south."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 11,
+  "page": null,
+  "locations": [
+    {
+      "id": "vetions-rest",
+      "name": "Vet'ion's Rest",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Vet'ion's_Rest",
+      "tableNote": "The boss page's location pin is on the surface map (the lair's position), not the boss's spawn inside the lair, so no pins.",
+      "monsterKeys": [
+        "vetion#enraged",
+        "vetion#normal"
+      ],
+      "requirementsNote": "Entry needs the medium Wilderness Diary OR a Slayer task for this boss (met while on this task), and a 50,000-coin fee (can be taken from the bank; reduced by kills; repaid only after a PvP death).",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [
+            "vetions-rest-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vet'ion/Strategies"
+    }
+  ]
+}

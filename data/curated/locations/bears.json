@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "taskId": 13,
+  "page": null,
+  "locations": [
+    {
+      "id": "north-east-of-ardougne",
+      "name": "North-east of Ardougne",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2691,
+            3341
+          ],
+          [
+            2692,
+            3333
+          ],
+          [
+            2694,
+            3344
+          ],
+          [
+            2698,
+            3331
+          ],
+          [
+            2702,
+            3344
+          ],
+          [
+            2706,
+            3330
+          ],
+          [
+            2708,
+            3336
+          ],
+          [
+            2716,
+            3336
+          ],
+          [
+            2718,
+            3330
+          ]
+        ],
+        "amount": 9,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Bears",
+      "tableNote": "Row 'North-east of [[Ardougne]]' of the task page's Location Comparison table (the parser cannot read the table: its header row follows a '|-' line).",
+      "monsterKeys": [
+        "grizzly-bear#level-21"
+      ],
+      "routes": [
+        {
+          "methodId": "ardougne-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ardougne-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-east-ardougne",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ardougne"
+    },
+    {
+      "id": "outside-the-mind-altar",
+      "name": "Outside the Mind Altar",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2966,
+            3456
+          ],
+          [
+            2967,
+            3480
+          ],
+          [
+            2973,
+            3482
+          ],
+          [
+            2979,
+            3501
+          ]
+        ],
+        "amount": 4,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Bears",
+      "tableNote": "Row 'Outside of the [[Mind Altar]]' of the task page's Location Comparison table.",
+      "monsterKeys": [
+        "black-bear"
+      ],
+      "routes": [
+        {
+          "methodId": "mind-altar-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mind_Altar"
+    },
+    {
+      "id": "west-of-graveyard-of-shadows",
+      "name": "West of the Graveyard of Shadows (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3125,
+            3693
+          ],
+          [
+            3120,
+            3653
+          ],
+          [
+            3098,
+            3652
+          ],
+          [
+            3098,
+            3673
+          ],
+          [
+            3100,
+            3648
+          ],
+          [
+            3103,
+            3660
+          ],
+          [
+            3103,
+            3677
+          ],
+          [
+            3106,
+            3651
+          ],
+          [
+            3108,
+            3662
+          ],
+          [
+            3111,
+            3650
+          ]
+        ],
+        "amount": 10,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Bears",
+      "tableNote": "Row 'West of the [[Graveyard of Shadows]]' of the task page's Location Comparison table (same pins as the Grizzly bear page's 'North-west of the Ferox Enclave' line).",
+      "monsterKeys": [
+        "grizzly-bear#level-21"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Task page row note: 'This location is in the Wilderness.' Krystilia's task list: level 18-22.",
+      "routes": [
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Graveyard_of_Shadows",
+      "routesNote": "Graveyard of Shadows page: Carrallanger Teleport (or tablet) to the graveyard, or run north from the Ferox Enclave; the bears are west of the graveyard."
+    },
+    {
+      "id": "north-west-of-dark-warriors-fortress",
+      "name": "North-west of the Dark Warriors' Fortress (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2988,
+            3671
+          ],
+          [
+            3001,
+            3674
+          ]
+        ],
+        "amount": 2,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Bears",
+      "tableNote": "Row 'North-west of [[Dark Warriors' Fortress]]' of the task page's Location Comparison table.",
+      "monsterKeys": [
+        "grizzly-bear#level-21"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Task page row note: 'This location is in the Wilderness.' (Krystilia: 'south of the Western Ruins').",
+      "routes": [
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dark_Warriors%27_Fortress",
+      "routesNote": "Dark Warriors' Fortress page: burning amulet to the Bandit Camp and run south-west, Dareeyak Teleport and run south-east, or run west from the Ferox Enclave; the bears are north-west of the fortress."
+    },
+    {
+      "id": "south-east-of-dark-warriors-fortress",
+      "name": "South-east of the Dark Warriors' Fortress (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3075,
+            3608
+          ],
+          [
+            3078,
+            3601
+          ],
+          [
+            3083,
+            3597
+          ]
+        ],
+        "amount": 3,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Bears",
+      "tableNote": "Row 'South-east of [[Dark Warriors' Fortress]]' of the task page's Location Comparison table.",
+      "monsterKeys": [
+        "grizzly-bear#level-21"
+      ],
+      "monsterKeysNote": "The task page's pins are titled 'Grizzly bear'; the Grizzly bear page has no line for this spot, so the level 21 version (the only one outside Tirannwn per the task page) is assumed.",
+      "wilderness": true,
+      "wildernessNote": "Task page row note: 'This location is in the Wilderness.'",
+      "routes": [
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dark_Warriors%27_Fortress",
+      "routesNote": "Dark Warriors' Fortress page: burning amulet to the Bandit Camp, Dareeyak Teleport, or run west from the Ferox Enclave; the bears are south-east of the fortress."
+    },
+    {
+      "id": "callistos-den",
+      "name": "Callisto's Den (south of the Demonic Ruins)",
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": 1,
+        "multiCombat": "yes",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Bears",
+      "tableNote": "Row 'South of the [[Demonic Ruins]] ([[Callisto's Den]])' of the task page's table; its only pin is the den entrance, so no monster pins.",
+      "monsterKeys": [
+        "callisto"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Task page: Callisto and Artio 'reside in the Wilderness'; Krystilia's task list counts Callisto for bears.",
+      "requirementsNote": "Same entry as boss-callisto.json: the medium Wilderness Diary or a Slayer task for the boss, and a 50,000-coin fee.",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [
+            "callistos-den-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [
+            "callistos-den-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Callisto/Strategies"
+    }
+  ]
+}

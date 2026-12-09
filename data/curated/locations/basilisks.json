@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taskId": 43,
+  "page": "Slayer task/Basilisks",
+  "locations": [
+    {
+      "id": "fremennik-slayer-dungeon",
+      "row": "[[Fremennik Slayer Dungeon]]",
+      "name": "Fremennik Slayer Dungeon",
+      "monsterKeys": [
+        "basilisk"
+      ],
+      "konarAreaId": 26,
+      "routes": [
+        {
+          "methodId": "slayer-ring-fremennik-slayer-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajr",
+          "path": [
+            "fremennik-slayer-dungeon-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "fremennik-slayer-dungeon-inside"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon"
+    },
+    {
+      "id": "jormungands-prison-eastern-rooms",
+      "row": "[[Jormungand's Prison]] eastern rooms",
+      "name": "Jormungand's Prison, eastern rooms (basilisks)",
+      "monsterKeys": [
+        "basilisk"
+      ],
+      "konarAreaId": 43,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Fremennik Exiles",
+          "questId": "THE_FREMENNIK_EXILES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Basilisks",
+      "requirementsNote": "'Only accessible after completion of The Fremennik Exiles.'",
+      "routes": [
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "haskell-rellekka"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "rellekka-teleport-tablet",
+          "path": [
+            "haskell-rellekka"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Jormungand%27s_Prison",
+      "routesNote": "Talk to Haskell on the western-most dock of Rellekka to sail to the Island of Stone, then enter the prison at the centre of the island (transitions: boat + entrance)."
+    },
+    {
+      "id": "jormungands-prison-southern-rooms",
+      "row": "[[Jormungand's Prison]] southern rooms",
+      "name": "Jormungand's Prison, southern rooms (basilisk knights)",
+      "monsterKeys": [
+        "basilisk-knight"
+      ],
+      "konarAreaId": 43,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Fremennik Exiles",
+          "questId": "THE_FREMENNIK_EXILES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Basilisks",
+      "requirementsNote": "'Only accessible after completion of The Fremennik Exiles.' Basilisk knights need 60 Slayer (Basilisk Knight page).",
+      "routes": [
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "haskell-rellekka"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "rellekka-teleport-tablet",
+          "path": [
+            "haskell-rellekka"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Jormungand%27s_Prison",
+      "routesNote": "Talk to Haskell on the western-most dock of Rellekka to sail to the Island of Stone, then enter the prison at the centre of the island (transitions: boat + entrance)."
+    }
+  ]
+}

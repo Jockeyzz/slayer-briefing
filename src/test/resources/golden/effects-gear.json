@@ -1,0 +1,2053 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 8839,
+    "hands": 8842,
+    "head": 11665,
+    "legs": 8840,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6489059144465726,
+    "attackRoll": 17228,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.6597521067745697,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "void-melee-whip",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 8839,
+    "hands": 8842,
+    "head": 11665,
+    "legs": 8840,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.549691059331497,
+    "attackRoll": 13432,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 2.415309200092941,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "void-melee-whip-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 8839,
+    "hands": 8842,
+    "head": 11664,
+    "legs": 8840,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.2202910286492,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "void-melee-no-helm",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 8839,
+    "hands": 8842,
+    "head": 11665,
+    "legs": 8840,
+    "neck": 4081,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8900995024875622,
+    "attackRoll": 20099,
+    "attackSpeed": 4,
+    "defenceRoll": 4416,
+    "dps": 5.760149124170813,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "gear",
+   "monster": "ankou#level-75",
+   "name": "void-melee-salve",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "body": 8839,
+    "hands": 8842,
+    "head": 11664,
+    "legs": 8840,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6642987957156334,
+    "attackRoll": 18018,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.660156109727315,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "void-ranged-rcb",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "body": 13072,
+    "hands": 8842,
+    "head": 11664,
+    "legs": 13073,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6642987957156334,
+    "attackRoll": 18018,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.770686497585881,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "elite-void-ranged-rcb",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "body": 13072,
+    "hands": 8842,
+    "head": 11664,
+    "legs": 13073,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.5683910096325366,
+    "attackRoll": 14014,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 2.470044881366085,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "elite-void-ranged-rcb-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 8839,
+    "hands": 8842,
+    "head": 11663,
+    "legs": 8840,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9721957557384149,
+    "attackRoll": 11544,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.9017456330301714,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "void-mage-fire-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 13072,
+    "hands": 8842,
+    "head": 11663,
+    "legs": 13073,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9721957557384149,
+    "attackRoll": 11544,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.063279697060555,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "elite-void-mage-fire-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 13072,
+    "hands": 8842,
+    "head": 11663,
+    "legs": 13073,
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9744467441490209,
+    "attackRoll": 12561,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 5.900816395124625,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "elite-void-mage-trident",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.23704224187815162,
+    "attackRoll": 5735,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 0.4801624899583072,
+    "maxHit": 12,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "tbow-abyssal-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.8170424750917672,
+    "attackRoll": 19069,
+    "attackSpeed": 5,
+    "defenceRoll": 6976,
+    "dps": 6.405839960962537,
+    "maxHit": 47,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "hydra",
+   "name": "tbow-hydra",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.6862293571945522,
+    "attackRoll": 15198,
+    "attackSpeed": 5,
+    "defenceRoll": 9536,
+    "dps": 4.123558389628526,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "lizardman-shaman#standard",
+   "name": "tbow-lizardman-shaman",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.09202985594689016,
+    "attackRoll": 20073,
+    "attackSpeed": 5,
+    "defenceRoll": 109056,
+    "dps": 0.7828437105225847,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "duke-sucellus#post-quest-awake",
+   "name": "tbow-duke-sucellus",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.22749733662760388,
+    "attackRoll": 20073,
+    "attackSpeed": 5,
+    "defenceRoll": 44116,
+    "dps": 1.9351856775950653,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "tzkal-zuk#normal",
+   "name": "tbow-tzkal-zuk",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.22680632749038052,
+    "attackRoll": 15915,
+    "attackSpeed": 5,
+    "defenceRoll": 35084,
+    "dps": 1.4006285487125256,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "skeletal-mystic#normal",
+   "name": "tbow-skeletal-mystic",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.4071795127298092,
+    "attackRoll": 16345,
+    "attackSpeed": 5,
+    "defenceRoll": 20070,
+    "dps": 2.6500599953498423,
+    "maxHit": 39,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "vorkath#post-quest",
+   "name": "tbow-vorkath",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.6932228421398097,
+    "attackRoll": 12187,
+    "attackSpeed": 5,
+    "defenceRoll": 7476,
+    "dps": 3.0119337279177945,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "wyrm#idle",
+   "name": "tbow-wyrm",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 11212,
+    "head": 11774,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.8409028727770178,
+    "attackRoll": 21929,
+    "attackSpeed": 5,
+    "defenceRoll": 6976,
+    "dps": 7.433166134670923,
+    "maxHit": 53,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "hydra",
+   "name": "tbow-hydra-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11212,
+    "neck": 12018,
+    "weapon": 20997
+   },
+   "expected": {
+    "accuracy": 0.48859050371182305,
+    "attackRoll": 19613,
+    "attackSpeed": 5,
+    "defenceRoll": 20070,
+    "dps": 3.6679692887351356,
+    "maxHit": 45,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "vorkath#post-quest",
+   "name": "tbow-vorkath-salve-ei",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 25865
+   },
+   "expected": {
+    "accuracy": 0.7055731321489414,
+    "attackRoll": 20544,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.125980815870965,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "bowfa-no-crystal",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 23971,
+    "weapon": 25865
+   },
+   "expected": {
+    "accuracy": 0.7321436478767214,
+    "attackRoll": 22582,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.281357251233127,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "bowfa-crystal-helm",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 23975,
+    "legs": 23979,
+    "weapon": 25865
+   },
+   "expected": {
+    "accuracy": 0.8123410063907675,
+    "attackRoll": 32233,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 5.256946356461086,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "bowfa-crystal-body-legs",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 23975,
+    "head": 23971,
+    "legs": 23979,
+    "weapon": 25865
+   },
+   "expected": {
+    "accuracy": 0.826058201058201,
+    "attackRoll": 34775,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 5.51748470151248,
+    "maxHit": 32,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "bowfa-crystal-full",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 23975,
+    "head": 23971,
+    "legs": 23979,
+    "weapon": 25865
+   },
+   "expected": {
+    "accuracy": 0.7757636417556346,
+    "attackRoll": 26975,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.0528677437874485,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "bowfa-crystal-full-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "body": 23975,
+    "head": 11774,
+    "legs": 23979,
+    "weapon": 25865
+   },
+   "expected": {
+    "accuracy": 0.8368134239775548,
+    "attackRoll": 37067,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 6.111449890391633,
+    "maxHit": 35,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "bowfa-crystal-body-legs-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 23975,
+    "head": 23971,
+    "legs": 23979,
+    "weapon": 23983
+   },
+   "expected": {
+    "accuracy": 0.8041190375959328,
+    "attackRoll": 30880,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.535135643584206,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "crystal-bow-crystal-full",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "body": 23975,
+    "head": 23971,
+    "legs": 23979,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.7333480273308354,
+    "attackRoll": 22684,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.674625599313648,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "rcb-crystal-full",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 24420,
+    "head": 24419,
+    "legs": 24421,
+    "weapon": 21003
+   },
+   "expected": {
+    "accuracy": 0.7736322131576978,
+    "attackRoll": 26721,
+    "attackSpeed": 6,
+    "defenceRoll": 12096,
+    "dps": 3.981265190519147,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "inquisitor-full-maul",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 24419,
+    "weapon": 21003
+   },
+   "expected": {
+    "accuracy": 0.7381951958450552,
+    "attackRoll": 23104,
+    "attackSpeed": 6,
+    "defenceRoll": 12096,
+    "dps": 3.696517985200089,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "inquisitor-helm-maul",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 24420,
+    "legs": 24421,
+    "weapon": 21003
+   },
+   "expected": {
+    "accuracy": 0.7625049077345897,
+    "attackRoll": 25469,
+    "attackSpeed": 6,
+    "defenceRoll": 12096,
+    "dps": 3.818249049992277,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "inquisitor-body-legs-maul",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 24420,
+    "head": 24419,
+    "legs": 24421,
+    "weapon": 21003
+   },
+   "expected": {
+    "accuracy": 0.8942657476546046,
+    "attackRoll": 20891,
+    "attackSpeed": 6,
+    "defenceRoll": 4416,
+    "dps": 3.6101839442352563,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "ankou#level-75",
+   "name": "inquisitor-full-maul-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 24420,
+    "head": 24419,
+    "legs": 24421,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.4764184702354526,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "inquisitor-full-whip-slash",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "body": 24420,
+    "head": 8901,
+    "legs": 24421,
+    "weapon": 21003
+   },
+   "expected": {
+    "accuracy": 0.7964259271723766,
+    "attackRoll": 29713,
+    "attackSpeed": 6,
+    "defenceRoll": 12096,
+    "dps": 4.650962778836101,
+    "maxHit": 42,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Accurate",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "inquisitor-full-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 21301,
+    "head": 21298,
+    "legs": 21304,
+    "weapon": 6528
+   },
+   "expected": {
+    "accuracy": 0.6431057879520916,
+    "attackRoll": 16948,
+    "attackSpeed": 7,
+    "defenceRoll": 12096,
+    "dps": 2.2253501868818413,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "obsidian-set-ketom",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 11128,
+    "weapon": 6528
+   },
+   "expected": {
+    "accuracy": 0.5781435246530442,
+    "attackRoll": 14338,
+    "attackSpeed": 7,
+    "defenceRoll": 12096,
+    "dps": 2.182786776751289,
+    "maxHit": 32,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "berserker-ketom",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 21301,
+    "head": 21298,
+    "legs": 21304,
+    "neck": 11128,
+    "weapon": 6528
+   },
+   "expected": {
+    "accuracy": 0.6164722292670555,
+    "attackRoll": 15771,
+    "attackSpeed": 7,
+    "defenceRoll": 12096,
+    "dps": 2.5899409324814084,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "obsidian-set-berserker-ketom",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 21301,
+    "head": 21298,
+    "legs": 21304,
+    "neck": 11128,
+    "weapon": 6523
+   },
+   "expected": {
+    "accuracy": 0.3811275522856907,
+    "attackRoll": 9221,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 1.6632540110713254,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "obsidian-set-berserker-xilak-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 21301,
+    "head": 21298,
+    "legs": 21304,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6163992643794787,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.3483416830490196,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "obsidian-set-whip",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "body": 21301,
+    "head": 8901,
+    "legs": 21304,
+    "neck": 11128,
+    "weapon": 6528
+   },
+   "expected": {
+    "accuracy": 0.6383907221425156,
+    "attackRoll": 16727,
+    "attackSpeed": 7,
+    "defenceRoll": 12096,
+    "dps": 2.864928060408692,
+    "maxHit": 38,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "obsidian-berserker-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 10581
+   },
+   "expected": {
+    "accuracy": 0.6840237218078893,
+    "attackRoll": 11128,
+    "attackSpeed": 4,
+    "defenceRoll": 7031,
+    "dps": 3.122915788735216,
+    "maxHit": 63,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "gear",
+   "monster": "kalphite-soldier#kalphite-lair",
+   "name": "keris-kalphite",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 10581
+   },
+   "expected": {
+    "accuracy": 0.883991659909649,
+    "attackRoll": 8632,
+    "attackSpeed": 4,
+    "defenceRoll": 2001,
+    "dps": 3.274043184850552,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "gear",
+   "monster": "kalphite-worker",
+   "name": "keris-kalphite-worker-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 10581
+   },
+   "expected": {
+    "accuracy": 0.4599487476233777,
+    "attackRoll": 11128,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 1.5444357456961455,
+    "maxHit": 16,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "gear",
+   "monster": "abyssal-demon#standard",
+   "name": "keris-not-kalphite",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 10581
+   },
+   "expected": {
+    "accuracy": 0.7291458060540708,
+    "attackRoll": 12982,
+    "attackSpeed": 4,
+    "defenceRoll": 7031,
+    "dps": 3.6434951276782757,
+    "maxHit": 69,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Aggressive",
+     "type": "stab"
+    }
+   },
+   "group": "gear",
+   "monster": "kalphite-soldier#kalphite-lair",
+   "name": "keris-kalphite-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 10581
+   },
+   "expected": {
+    "accuracy": 0.6926405034524954,
+    "attackRoll": 11440,
+    "attackSpeed": 4,
+    "defenceRoll": 7031,
+    "dps": 3.1622557744522344,
+    "maxHit": 63,
+    "oracleStyle": {
+     "name": "Stab",
+     "stance": "Accurate",
+     "type": "stab"
+    }
+   },
+   "group": "gear",
+   "monster": "kalphite-soldier#kalphite-cave-task-only",
+   "name": "keris-kalphite-stab",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Stab"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22545
+   },
+   "expected": {
+    "accuracy": 0.4058898476863381,
+    "attackRoll": 14017,
+    "attackSpeed": 4,
+    "defenceRoll": 17266,
+    "dps": 1.8676815455132227,
+    "maxHit": 22,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "viggora-notwild",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22550
+   },
+   "expected": {
+    "accuracy": 0.5391959123302407,
+    "attackRoll": 14873,
+    "attackSpeed": 3,
+    "defenceRoll": 13706,
+    "dps": 3.1589255469852477,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "craws-notwild",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 27665
+   },
+   "expected": {
+    "accuracy": 0.24607220892727083,
+    "attackRoll": 9460,
+    "attackSpeed": 4,
+    "defenceRoll": 19221,
+    "dps": 1.3878179640392208,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "accursed-notwild",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22545
+   },
+   "expected": {
+    "accuracy": 0.589365547417483,
+    "attackRoll": 21025,
+    "attackSpeed": 4,
+    "defenceRoll": 17266,
+    "dps": 4.05911075549786,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "viggora-wild",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22550
+   },
+   "expected": {
+    "accuracy": 0.6927835051546392,
+    "attackRoll": 22309,
+    "attackSpeed": 3,
+    "defenceRoll": 13706,
+    "dps": 5.97766323024055,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "craws-wild",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 27665
+   },
+   "expected": {
+    "accuracy": 0.3691083133909063,
+    "attackRoll": 14190,
+    "attackSpeed": 4,
+    "defenceRoll": 19221,
+    "dps": 3.079653712336728,
+    "maxHit": 40,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "accursed-wild",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 22550
+   },
+   "expected": {
+    "accuracy": 0.7328396024166829,
+    "attackRoll": 25654,
+    "attackSpeed": 3,
+    "defenceRoll": 13706,
+    "dps": 6.932895286354651,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "craws-wild-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 22545
+   },
+   "expected": {
+    "accuracy": 0.657801910348381,
+    "attackRoll": 25230,
+    "attackSpeed": 4,
+    "defenceRoll": 17266,
+    "dps": 5.351492624813391,
+    "maxHit": 39,
+    "oracleStyle": {
+     "name": "Pummel",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "viggora-wild-salve-ei",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pummel"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 27665
+   },
+   "expected": {
+    "accuracy": 0.42446155446883777,
+    "attackRoll": 16318,
+    "attackSpeed": 4,
+    "defenceRoll": 19221,
+    "dps": 4.071519520702859,
+    "maxHit": 46,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "accursed-wild-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": true,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 27655
+   },
+   "expected": {
+    "accuracy": 0.6305320467899305,
+    "attackRoll": 18550,
+    "attackSpeed": 3,
+    "defenceRoll": 13706,
+    "dps": 4.392167676357208,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "gear",
+   "monster": "revenant-demon",
+   "name": "webweaver-wild-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

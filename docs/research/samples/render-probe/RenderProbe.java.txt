@@ -1,0 +1,110 @@
+import java.awt.*;
+import java.awt.image.BufferedImage;
+import java.io.File;
+import javax.imageio.ImageIO;
+import javax.swing.*;
+import net.runelite.api.Skill;
+import net.runelite.client.game.AlternateSprites;
+import net.runelite.client.game.SkillIconManager;
+import net.runelite.client.ui.ColorScheme;
+import net.runelite.client.ui.FontManager;
+import net.runelite.client.ui.PluginPanel;
+import net.runelite.client.ui.overlay.components.*;
+import net.runelite.client.util.ImageUtil;
+
+public class RenderProbe
+{
+	public static void main(String[] args) throws Exception
+	{
+		File out = new File(args[0]);
+		out.mkdirs();
+		System.out.println("headless=" + GraphicsEnvironment.isHeadless() + " user.home=" + System.getProperty("user.home"));
+		Font small = FontManager.getRunescapeSmallFont();
+		System.out.println("small font family=" + small.getFamily() + " name=" + small.getFontName() + " size=" + small.getSize());
+		System.out.println("regular font family=" + FontManager.getRunescapeFont().getFamily());
+
+		BufferedImage prayerIcon = new SkillIconManager().getSkillImage(Skill.PRAYER, true);
+		BufferedImage poison = ImageUtil.loadImageResource(AlternateSprites.class, AlternateSprites.POISON_HEART);
+		System.out.println("prayer icon " + prayerIcon.getWidth() + "x" + prayerIcon.getHeight() + ", poison " + poison.getWidth() + "x" + poison.getHeight());
+
+		PanelComponent panel = new PanelComponent();
+		panel.setPreferredSize(new Dimension(180, 0));
+		BufferedImage canvas = new BufferedImage(260, 160, BufferedImage.TYPE_INT_ARGB);
+		for (int pass = 0; pass < 2; pass++)
+		{
+			panel.getChildren().clear();
+			panel.getChildren().add(TitleComponent.builder().text("Abyssal demons").color(Color.ORANGE).build());
+			panel.getChildren().add(LineComponent.builder().left("Remaining").right("117").build());
+			panel.getChildren().add(LineComponent.builder().left("Weakness").right("Demonbane").rightColor(Color.GREEN).build());
+			panel.getChildren().add(SplitComponent.builder()
+				.first(new ImageComponent(ImageUtil.resizeImage(poison, 16, 16)))
+				.second(LineComponent.builder().left("Poisons: unknown").build())
+				.orientation(net.runelite.client.ui.overlay.components.ComponentOrientation.HORIZONTAL).gap(new Point(4, 0)).build());
+			panel.getChildren().add(SplitComponent.builder()
+				.first(new ImageComponent(prayerIcon))
+				.second(LineComponent.builder().left("Attacks: melee").build())
+				.orientation(net.runelite.client.ui.overlay.components.ComponentOrientation.HORIZONTAL).gap(new Point(4, 0)).build());
+			Graphics2D g = canvas.createGraphics();
+			g.setComposite(AlphaComposite.Clear);
+			g.fillRect(0, 0, canvas.getWidth(), canvas.getHeight());
+			g.setComposite(AlphaComposite.SrcOver);
+			g.setColor(new Color(60, 90, 60)); // stand-in for game scene
+			g.fillRect(0, 0, canvas.getWidth(), canvas.getHeight());
+			g.setFont(small);
+			g.translate(8, 8);
+			Dimension d = panel.render(g);
+			System.out.println("pass " + pass + " panel dimension=" + d);
+			g.dispose();
+		}
+		ImageIO.write(canvas, "png", new File(out, "overlay.png"));
+
+		// PluginPanel: build on EDT, size + layout, then printAll into an image.
+		if (args.length > 1 && args[1].equals("laf"))
+		{
+			SwingUtilities.invokeAndWait(() -> System.out.println("RuneLiteLAF.setup()=" + net.runelite.client.ui.laf.RuneLiteLAF.setup() + " laf=" + UIManager.getLookAndFeel().getName()));
+		}
+		BufferedImage[] holder = new BufferedImage[1];
+		SwingUtilities.invokeAndWait(() ->
+		{
+			PluginPanel pp = new PluginPanel() {};
+			JLabel title = new JLabel("Slayer Briefing");
+			title.setForeground(Color.WHITE);
+			title.setFont(FontManager.getRunescapeBoldFont());
+			pp.add(title);
+			JLabel line = new JLabel("Best location: unknown");
+			line.setForeground(ColorScheme.LIGHT_GRAY_COLOR);
+			line.setFont(FontManager.getRunescapeSmallFont());
+			pp.add(line);
+			JLabel icon = new JLabel("Prayer icon from SkillIconManager", new ImageIcon(prayerIcon), SwingConstants.LEFT);
+			icon.setForeground(ColorScheme.TEXT_COLOR);
+			icon.setFont(FontManager.getRunescapeSmallFont());
+			pp.add(icon);
+			JButton b = new JButton("A button");
+			pp.add(b);
+			JPanel root = pp.getWrappedPanel();
+			Dimension pref = root.getPreferredSize();
+			root.setSize(pref.width, 200);
+			layoutRecursively(root);
+			System.out.println("plugin panel wrapped size=" + root.getSize() + " inner=" + pp.getSize());
+			BufferedImage img = new BufferedImage(root.getWidth(), root.getHeight(), BufferedImage.TYPE_INT_ARGB);
+			Graphics2D g = img.createGraphics();
+			root.printAll(g);
+			g.dispose();
+			holder[0] = img;
+		});
+		ImageIO.write(holder[0], "png", new File(out, "panel.png"));
+		System.out.println("wrote " + out.getAbsolutePath());
+	}
+
+	private static void layoutRecursively(Component c)
+	{
+		c.doLayout();
+		if (c instanceof Container)
+		{
+			for (Component child : ((Container) c).getComponents())
+			{
+				layoutRecursively(child);
+			}
+		}
+	}
+}

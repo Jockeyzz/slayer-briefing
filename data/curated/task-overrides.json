@@ -1,0 +1,590 @@
+{
+  "_about": "Hand-curated inputs to tools/datagen (tasks.json). Every entry has a reason and a source.",
+  "masterAliases": [
+    {
+      "master": "STEVE",
+      "display": "Steve",
+      "sharesListOf": "NIEVE",
+      "reason": "No SlayerMasterTask rows exist for Steve; his wiki page transcludes Nieve's assignment table.",
+      "source": "https://oldschool.runescape.wiki/w/Steve"
+    },
+    {
+      "master": "KURADAL",
+      "display": "Kuradal",
+      "sharesListOf": "DURADEL",
+      "reason": "No SlayerMasterTask rows exist for Kuradal; her wiki page transcludes Duradel's assignment table.",
+      "source": "https://oldschool.runescape.wiki/w/Kuradal"
+    }
+  ],
+  "extraMonsters": [
+    {
+      "taskId": 97,
+      "bossSublistId": null,
+      "pages": [
+        "TzTok-Jad"
+      ],
+      "reason": "The cache task name names this monster, but no NPC carries param 50 = 97 and the wiki slayer_category does not name the task; no master assigns it directly (legacy or sub-choice task id), kept so a varp value can still be explained.",
+      "source": "https://oldschool.runescape.wiki/w/TzTok-Jad"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 1,
+      "pages": [
+        "Kree'arra"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Kree'arra"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 2,
+      "pages": [
+        "Commander Zilyana"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Commander_Zilyana"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 3,
+      "pages": [
+        "General Graardor"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/General_Graardor"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 4,
+      "pages": [
+        "K'ril Tsutsaroth"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/K'ril_Tsutsaroth"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 5,
+      "pages": [
+        "Dagannoth Rex",
+        "Dagannoth Prime",
+        "Dagannoth Supreme"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Dagannoth_Rex; https://oldschool.runescape.wiki/w/Dagannoth_Prime; https://oldschool.runescape.wiki/w/Dagannoth_Supreme"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 6,
+      "pages": [
+        "Giant Mole"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Giant_Mole"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 7,
+      "pages": [
+        "Kalphite Queen"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Kalphite_Queen"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 8,
+      "pages": [
+        "King Black Dragon"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/King_Black_Dragon"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 9,
+      "pages": [
+        "Callisto"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Callisto"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 10,
+      "pages": [
+        "Venenatis"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Venenatis"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 11,
+      "pages": [
+        "Vet'ion"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Vet'ion"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 12,
+      "pages": [
+        "Chaos Elemental"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Chaos_Elemental"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 13,
+      "pages": [
+        "Chaos Fanatic"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Chaos_Fanatic"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 14,
+      "pages": [
+        "Crazy archaeologist"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Crazy_archaeologist"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 15,
+      "pages": [
+        "Scorpia"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Scorpia"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 16,
+      "pages": [
+        "Zulrah"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Zulrah"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 17,
+      "pages": [
+        "Ahrim the Blighted",
+        "Dharok the Wretched",
+        "Guthan the Infested",
+        "Karil the Tainted",
+        "Torag the Corrupted",
+        "Verac the Defiled"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Ahrim_the_Blighted; https://oldschool.runescape.wiki/w/Dharok_the_Wretched; https://oldschool.runescape.wiki/w/Guthan_the_Infested; https://oldschool.runescape.wiki/w/Karil_the_Tainted; https://oldschool.runescape.wiki/w/Torag_the_Corrupted; https://oldschool.runescape.wiki/w/Verac_the_Defiled"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 18,
+      "pages": [
+        "Kraken"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Kraken"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 19,
+      "pages": [
+        "Thermonuclear smoke devil"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Thermonuclear_smoke_devil"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 20,
+      "pages": [
+        "Cerberus"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Cerberus"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 21,
+      "pages": [
+        "Abyssal Sire"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Abyssal_Sire"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 22,
+      "pages": [
+        "Dusk",
+        "Dawn"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Dusk; https://oldschool.runescape.wiki/w/Dawn"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 23,
+      "pages": [
+        "Vorkath"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Vorkath"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 24,
+      "pages": [
+        "Alchemical Hydra"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Alchemical_Hydra"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 25,
+      "pages": [
+        "Sarachnis"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Sarachnis"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 26,
+      "pages": [
+        "Phantom Muspah"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Phantom_Muspah"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 27,
+      "pages": [
+        "Vardorvis"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Vardorvis"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 28,
+      "pages": [
+        "Duke Sucellus"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Duke_Sucellus"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 29,
+      "pages": [
+        "The Whisperer"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/The_Whisperer"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 30,
+      "pages": [
+        "The Leviathan"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/The_Leviathan"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 31,
+      "pages": [
+        "Araxxor"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Araxxor"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 32,
+      "pages": [
+        "Shellbane gryphon"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Shellbane_gryphon"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 33,
+      "pages": [
+        "Maggot King"
+      ],
+      "reason": "Boss sub-task: the cache SlayerTaskSublist row names this boss; no NPC param marks boss sub-tasks, so the wiki monster page(s) for that boss are listed here (main-game pages only, not Deadman/Echo/PvM Arena copies).",
+      "source": "https://oldschool.runescape.wiki/w/Maggot_King"
+    },
+    {
+      "taskId": 105,
+      "bossSublistId": null,
+      "pages": [
+        "TzKal-Zuk"
+      ],
+      "reason": "The cache task name names this monster, but no NPC carries param 50 = 105 and the wiki slayer_category does not name the task; no master assigns it directly (legacy or sub-choice task id), kept so a varp value can still be explained.",
+      "source": "https://oldschool.runescape.wiki/w/TzKal-Zuk"
+    },
+    {
+      "taskId": 114,
+      "bossSublistId": null,
+      "pages": [
+        "Temple Spider"
+      ],
+      "reason": "The cache task name names this monster, but no NPC carries param 50 = 114 and the wiki slayer_category does not name the task; no master assigns it directly (legacy or sub-choice task id), kept so a varp value can still be explained.",
+      "source": "https://oldschool.runescape.wiki/w/Temple_Spider"
+    },
+    {
+      "taskId": 116,
+      "bossSublistId": null,
+      "pages": [
+        "Sulphur Lizard"
+      ],
+      "reason": "The cache task name names this monster, but no NPC carries param 50 = 116 and the wiki slayer_category does not name the task; no master assigns it directly (legacy or sub-choice task id), kept so a varp value can still be explained.",
+      "source": "https://oldschool.runescape.wiki/w/Sulphur_Lizard"
+    },
+    {
+      "taskId": 117,
+      "bossSublistId": null,
+      "pages": [
+        "Brutal black dragon"
+      ],
+      "reason": "The cache task name names this monster, but no NPC carries param 50 = 117 and the wiki slayer_category does not name the task; no master assigns it directly (legacy or sub-choice task id), kept so a varp value can still be explained.",
+      "source": "https://oldschool.runescape.wiki/w/Brutal_black_dragon"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 9,
+      "pages": [
+        "Artio"
+      ],
+      "reason": "Artio page: 'Killing Artio counts as a Callisto alternative for a slayer Boss task'.",
+      "source": "https://oldschool.runescape.wiki/w/Artio"
+    }
+  ],
+  "representatives": [
+    {
+      "taskId": 1,
+      "bossSublistId": null,
+      "monsterKey": "monkey-monster#common",
+      "reason": "Wiki: regular monkeys are most commonly killed to complete this task.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Monkeys"
+    },
+    {
+      "taskId": 9,
+      "bossSublistId": null,
+      "monsterKey": "wolf#level-11",
+      "reason": "Wiki names no usual variant; first row (Wolves, first listed level 11) of the task page's monster table.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Wolves"
+    },
+    {
+      "taskId": 13,
+      "bossSublistId": null,
+      "monsterKey": "bear-cub",
+      "reason": "Wiki names no usual variant; first row of the task page's monster table.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Bears"
+    },
+    {
+      "taskId": 18,
+      "bossSublistId": null,
+      "monsterKey": "thrower-troll",
+      "reason": "Wiki names no usual variant; first row of the task page's table that is not discouraged (river trolls are 'highly recommended to not slay').",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Trolls"
+    },
+    {
+      "taskId": 22,
+      "bossSublistId": null,
+      "monsterKey": "jackal",
+      "reason": "Wiki: easiest dog to reach; first row of the task page's monster table.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Dogs"
+    },
+    {
+      "taskId": 33,
+      "bossSublistId": null,
+      "monsterKey": "werewolf#alexis",
+      "reason": "All Canifis werewolf versions share stats (only the God Wars Dungeon versions differ); first Canifis version by key.",
+      "source": "https://oldschool.runescape.wiki/w/Werewolf"
+    },
+    {
+      "taskId": 34,
+      "bossSublistId": null,
+      "monsterKey": "feral-vampyre#level-61",
+      "reason": "Wiki names no usual variant; first row of the task page's table, and the only vampyre killable with any weapon.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Vampyres"
+    },
+    {
+      "taskId": 50,
+      "bossSublistId": null,
+      "monsterKey": "warped-jelly",
+      "reason": "Wiki: warped jellies are popular for barrage tasks; normal jellies are not recommended.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Jellies"
+    },
+    {
+      "taskId": 53,
+      "bossSublistId": null,
+      "monsterKey": "kalphite-soldier#kalphite-lair",
+      "reason": "The task page's icon is the Kalphite Soldier.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Kalphites"
+    },
+    {
+      "taskId": 56,
+      "bossSublistId": null,
+      "monsterKey": "iorwerth-warrior#iorwerth-camp",
+      "reason": "The task page's icon is the Iorwerth Warrior.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Elves"
+    },
+    {
+      "taskId": 57,
+      "bossSublistId": null,
+      "monsterKey": "dwarf#standard-level-10",
+      "reason": "Wiki names no usual variant; the wiki's 'Standard' Dwarf version, listed at the most locations on the task page.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Dwarves"
+    },
+    {
+      "taskId": 71,
+      "bossSublistId": null,
+      "monsterKey": "sea-snake-hatchling",
+      "reason": "Wiki names no usual variant; first of the two variants the task page describes.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Sea_snakes"
+    },
+    {
+      "taskId": 74,
+      "bossSublistId": null,
+      "monsterKey": "zygomite#level-74",
+      "reason": "The task page's icon is the mutated zygomite; lowest-level version.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Zygomites"
+    },
+    {
+      "taskId": 85,
+      "bossSublistId": null,
+      "monsterKey": "small-scarab",
+      "reason": "Wiki: the safest and fastest way to complete a scabarite task is to kill small scarabs.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Scabarites"
+    },
+    {
+      "taskId": 89,
+      "bossSublistId": null,
+      "monsterKey": "spiritual-mage#armadyl",
+      "reason": "The task page's icon is the spiritual mage; Armadyl's Eyrie is the first place the page suggests for mages.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Spiritual_creatures"
+    },
+    {
+      "taskId": 90,
+      "bossSublistId": null,
+      "monsterKey": "lizardman-shaman#standard",
+      "reason": "Wiki: lizardman shamans are more commonly killed.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Lizardmen"
+    },
+    {
+      "taskId": 96,
+      "bossSublistId": null,
+      "monsterKey": "tzhaar-ket#level-149",
+      "reason": "Wiki: players killing TzHaar are recommended to kill the Ket.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/TzHaar"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 5,
+      "monsterKey": "dagannoth-prime",
+      "reason": "Several bosses count and none is singled out; alphabetically first.",
+      "source": "https://oldschool.runescape.wiki/w/Dagannoth_Rex"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 17,
+      "monsterKey": "ahrim-the-blighted",
+      "reason": "Several bosses count and none is singled out; alphabetically first.",
+      "source": "https://oldschool.runescape.wiki/w/Ahrim_the_Blighted"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 18,
+      "monsterKey": "kraken#kraken",
+      "reason": "The Cave Kraken boss is the Kraken; its 'Whirlpool' version is the submerged form.",
+      "source": "https://oldschool.runescape.wiki/w/Kraken"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 22,
+      "monsterKey": "dawn",
+      "reason": "Several bosses count and none is singled out; alphabetically first.",
+      "source": "https://oldschool.runescape.wiki/w/Dawn"
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 23,
+      "monsterKey": "vorkath#post-quest",
+      "reason": "The 'Dragon Slayer II' version is the one-time quest fight; slayer tasks fight the post-quest Vorkath.",
+      "source": "https://oldschool.runescape.wiki/w/Vorkath"
+    },
+    {
+      "taskId": 106,
+      "bossSublistId": null,
+      "monsterKey": "spitting-wyvern",
+      "reason": "Wiki: Spitting Wyverns are the best to kill for a quick task.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Fossil_Island_wyverns"
+    },
+    {
+      "taskId": 107,
+      "bossSublistId": null,
+      "monsterKey": "revenant-imp",
+      "reason": "Wiki names no usual revenant; lowest-level revenant chosen as a neutral default.",
+      "source": "https://oldschool.runescape.wiki/w/Revenants"
+    },
+    {
+      "taskId": 122,
+      "bossSublistId": null,
+      "monsterKey": "warped-tortoise",
+      "reason": "The task page's icon is the Warped Tortoise.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Warped_creatures"
+    },
+    {
+      "taskId": 123,
+      "bossSublistId": null,
+      "monsterKey": "sulphur-nagua",
+      "reason": "First of the three options the task page lists (Neypotzli, after Perilous Moons).",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Lesser_Nagua"
+    },
+    {
+      "taskId": 126,
+      "bossSublistId": null,
+      "monsterKey": "juvenile-custodian-stalker",
+      "reason": "The task page's icon is the juvenile custodian stalker.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Custodian_stalker"
+    },
+    {
+      "taskId": 127,
+      "bossSublistId": null,
+      "monsterKey": "bronze-dragon#standard",
+      "reason": "Wiki: for a fast task, kill bronze dragons in Brimhaven Dungeon's slayer-only area.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Metal_dragons"
+    }
+  ],
+  "excludedMonsters": [
+    {
+      "taskId": 85,
+      "bossSublistId": null,
+      "monsterKeys": [
+        "apparition#scabaras",
+        "scarab-swarm-beneath-cursed-sands"
+      ],
+      "reason": "Slayer task/Scabarites: 'only small scarabs, scarab swarms, locust riders, and scarab mages will count, along with the Giant Scarab in Nightmare Zone'. The Apparition (Icthlarin's Little Helper) and the Beneath Cursed Sands scarab swarm are quest monsters; the step 17 audit found them in the task.",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task/Scabarites"
+    }
+  ]
+}

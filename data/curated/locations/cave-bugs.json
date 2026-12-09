@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "taskId": 63,
+  "page": null,
+  "locations": [
+    {
+      "id": "dorgesh-kaan-south-dungeon",
+      "name": "Dorgesh-Kaan South Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2712,
+            5233
+          ],
+          [
+            2713,
+            5237
+          ],
+          [
+            2715,
+            5240
+          ],
+          [
+            2715,
+            5241
+          ],
+          [
+            2716,
+            5227
+          ],
+          [
+            2716,
+            5235
+          ],
+          [
+            2717,
+            5222
+          ],
+          [
+            2745,
+            5220
+          ],
+          [
+            2747,
+            5217
+          ],
+          [
+            2697,
+            5221
+          ],
+          [
+            2711,
+            5231
+          ],
+          [
+            2715,
+            5224
+          ],
+          [
+            2738,
+            5193
+          ],
+          [
+            2738,
+            5206
+          ],
+          [
+            2744,
+            5221
+          ]
+        ],
+        "amount": 15,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Cave_bug",
+      "tableNote": "Pins from the Cave bug page's location map (levels 6 and 96); amount (spawns=15), single-way combat and cannon from the Dorgesh-Kaan South Dungeon page; safespot from the Cave bug page ('level 96 cave bugs can be safespotted').",
+      "monsterKeys": [
+        "cave-bug#level-6",
+        "cave-bug#level-96"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Death to the Dorgeshuun",
+          "questId": "DEATH_TO_THE_DORGESHUUN",
+          "state": "FINISHED"
+        },
+        {
+          "type": "item",
+          "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+          "itemIds": [
+            32,
+            33,
+            594,
+            4524,
+            4531,
+            4534,
+            4539,
+            4550,
+            4702,
+            5013,
+            9065,
+            9804,
+            9805,
+            13137,
+            13138,
+            13139,
+            13140,
+            13280,
+            13342,
+            20720,
+            26824,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            29777,
+            34030
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_South_Dungeon",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ajq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_South_Dungeon",
+      "routesNote": "Fairy ring AJQ is inside the dungeon (same map as the spawns).",
+      "lightSourceNote": "Lit item ids from the Light source page and each item's version list (as cave-horrors.json): https://oldschool.runescape.wiki/w/Light_source"
+    },
+    {
+      "id": "lumbridge-swamp-caves",
+      "name": "Lumbridge Swamp Caves",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3149,
+            9578
+          ],
+          [
+            3150,
+            9571
+          ],
+          [
+            3152,
+            9576
+          ],
+          [
+            3156,
+            9558
+          ],
+          [
+            3164,
+            9542
+          ],
+          [
+            3169,
+            9546
+          ],
+          [
+            3172,
+            9558
+          ],
+          [
+            3178,
+            9558
+          ],
+          [
+            3181,
+            9585
+          ],
+          [
+            3182,
+            9556
+          ],
+          [
+            3184,
+            9550
+          ],
+          [
+            3187,
+            9561
+          ],
+          [
+            3187,
+            9577
+          ],
+          [
+            3189,
+            9550
+          ],
+          [
+            3191,
+            9571
+          ],
+          [
+            3191,
+            9582
+          ],
+          [
+            3207,
+            9589
+          ],
+          [
+            3209,
+            9585
+          ],
+          [
+            3220,
+            9575
+          ],
+          [
+            3227,
+            9583
+          ],
+          [
+            3229,
+            9575
+          ]
+        ],
+        "amount": 21,
+        "multiCombat": "unknown",
+        "cannon": "yes",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Cave_bug",
+      "tableNote": "Pins from the Cave bug page's location map (level 6 only); amount (spawns=21) and cannon ('A Dwarf multicannon can be used in the caves') from the Lumbridge Swamp Caves page.",
+      "monsterKeys": [
+        "cave-bug#level-6"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+              "itemIds": [
+                32,
+                33,
+                594,
+                4524,
+                4531,
+                4534,
+                4539,
+                4550,
+                4702,
+                5013,
+                9065,
+                9804,
+                9805,
+                13137,
+                13138,
+                13139,
+                13140,
+                13280,
+                13342,
+                20720,
+                26824,
+                26826,
+                26828,
+                26830,
+                26832,
+                26834,
+                26836,
+                26838,
+                26840,
+                26842,
+                26844,
+                26846,
+                26848,
+                29777,
+                34030
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "unknown",
+              "note": "A Fire of Eternal Light built near the cave entrance replaces the light source."
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The swamp entrance needs a rope the first time; after one rope has been used further ropes are not required (not readable by the plugin)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lumbridge_Swamp_Caves",
+      "routes": [],
+      "routesNote": "Neither the Lumbridge Swamp Caves nor the Lumbridge Swamp page names a teleport; the rope entrance is in the swamp near the candle seller.",
+      "lightSourceNote": "Lit item ids from the Light source page and each item's version list (as cave-horrors.json): https://oldschool.runescape.wiki/w/Light_source"
+    }
+  ]
+}

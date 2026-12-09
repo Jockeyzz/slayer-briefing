@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "notes": "Points routes walk through (dungeon entrances). x/y/plane from the wiki map on the source page; null when no wiki map gives the point.",
+  "places": [
+    {
+      "id": "catacombs-main-entrance",
+      "name": "Catacombs of Kourend main entrance (statue)",
+      "x": 1639,
+      "y": 3674,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "slayer-tower-entrance",
+      "name": "Slayer Tower entrance (ground floor)",
+      "x": 3421,
+      "y": 3537,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring",
+      "sourceNote": "Slayer ring: 'Ground floor, just inside the entrance.'"
+    },
+    {
+      "id": "stronghold-slayer-cave-entrance",
+      "name": "Stronghold Slayer Cave entrance",
+      "x": 2428,
+      "y": 3425,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Stronghold_Slayer_Cave"
+    },
+    {
+      "id": "kalphite-cave-entrance",
+      "name": "Kalphite Cave entrance",
+      "x": 3320,
+      "y": 3122,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Kalphite_Cave"
+    },
+    {
+      "id": "kalphite-lair-entrance",
+      "name": "Kalphite Lair entrance",
+      "x": 3227,
+      "y": 3108,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Kalphite_Queen/Strategies",
+      "sourceNote": "{{Map|3227,3108|r=3|mtype=square|caption=The entrance to the lair, located west of the Shantay Pass.}} Same tunnel as Kalphite_Lair's 'north-west of fairy ring BIQ' (BIQ arrives at 3251,3095). Adopted in step 17 part 3; step 12 had left it out because the two pages word it differently."
+    },
+    {
+      "id": "kraken-cove-entrance",
+      "name": "Kraken Cove",
+      "x": 2278,
+      "y": 3611,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Kraken_Cove"
+    },
+    {
+      "id": "smoke-devil-dungeon-entrance",
+      "name": "Smoke Devil Dungeon entrance",
+      "x": 2412,
+      "y": 3061,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Smoke_Devil_Dungeon"
+    },
+    {
+      "id": "smoke-dungeon-entrance",
+      "name": "Smoke Dungeon entrance (smokey well, north of Pollnivneach)",
+      "x": 3310,
+      "y": 2962,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Smoke_Dungeon",
+      "sourceNote": "{{Map|caption=The entrance to the dungeon.|x=3310|y=2962|r=4|mtype=square}}"
+    },
+    {
+      "id": "witchaven-dungeon-entrance",
+      "name": "Witchaven Dungeon entrance (old ruin entrance, Pillars of Zanash)",
+      "x": 2696,
+      "y": 3283,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Witchaven_Dungeon",
+      "sourceNote": "Infobox map {{Map|x=2696|y=3283|r=3|mtype=square}}, image 'Witchaven dungeon entrance'."
+    },
+    {
+      "id": "crash-site-fence-opening",
+      "name": "Fence opening north-west of the Grand Tree (path to the Crash Site Cavern)",
+      "x": 2436,
+      "y": 3520,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Crash_Site_Cavern",
+      "sourceNote": "{{Map|caption=The Opening players can Pass-through which leads to the entrance of the Crash Site Cavern|mtype=square|r=3|x=2436|y=3520}}; the cave entrance itself is north-east of it, not mapped."
+    },
+    {
+      "id": "meiyerditch-laboratories-entrance",
+      "name": "Meiyerditch Laboratories entrance (stairs in the house with the slashed tapestry)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Meiyerditch_Laboratories",
+      "sourceNote": "'The entrance to the Meiyerditch Laboratory is in the house with the slashed tapestry'; no map point."
+    },
+    {
+      "id": "fremennik-slayer-dungeon-entrance",
+      "name": "Fremennik Slayer Dungeon entrance",
+      "x": 2797,
+      "y": 3616,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon"
+    },
+    {
+      "id": "fremennik-slayer-dungeon-inside",
+      "name": "Fremennik Slayer Dungeon, just inside the entrance",
+      "x": 2802,
+      "y": 9999,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring",
+      "sourceNote": "Slayer ring teleport table: 'Just inside the entrance.'"
+    },
+    {
+      "id": "asgarnian-ice-dungeon-entrance",
+      "name": "Asgarnian Ice Dungeon trapdoor",
+      "x": 3008,
+      "y": 3150,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Asgarnian_Ice_Dungeon"
+    },
+    {
+      "id": "god-wars-dungeon-entrance",
+      "name": "God Wars Dungeon entrance (hole)",
+      "x": 2918,
+      "y": 3745,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon"
+    },
+    {
+      "id": "karuulm-slayer-dungeon-entrance",
+      "name": "Karuulm Slayer Dungeon entrance (Mount Karuulm summit)",
+      "x": 1311,
+      "y": 3807,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Mount_Karuulm",
+      "sourceNote": "Infobox map {{Map|name=Mount Karuulm|x=1311|y=3807}}; the page: 'In the centre of the summit lies the entrance to the Karuulm Slayer Dungeon'. Adopted in step 17 part 3c (judgement: the infobox map centre is the summit centre). Shortest Path's collision map has that tile blocked with a walkable tile beside it, as for an entrance object."
+    },
+    {
+      "id": "wyvern-cave-south-entrance",
+      "name": "Wyvern Cave (regular), south of the Museum Camp",
+      "x": 3746,
+      "y": 3779,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Wyvern_Cave"
+    },
+    {
+      "id": "wyvern-cave-task-only-trapdoor",
+      "name": "Wyvern Cave (task only), trapdoor in the Mushroom Forest",
+      "x": 3678,
+      "y": 3854,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Wyvern_Cave",
+      "sourceNote": "{{Map|3678,3854,title:Northern Cave (task only),icon:redPin|type=maplink|mtype=pin}}"
+    },
+    {
+      "id": "gryphon-caves-west-entrance",
+      "name": "Gryphon Caves, north-western (regular) entrance",
+      "x": 3120,
+      "y": 2489,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Gryphon_Caves"
+    },
+    {
+      "id": "gryphon-caves-east-entrance",
+      "name": "Gryphon Caves, south-eastern (task-only) entrance",
+      "x": 3235,
+      "y": 2417,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Gryphon_Caves"
+    },
+    {
+      "id": "poison-waste-dungeon-entrance",
+      "name": "Poison Waste Dungeon entrance",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Poison_Waste_Dungeon",
+      "sourceNote": "The page says the entrance is west of the spirit tree, along the edge of the poison waste; no map point."
+    },
+    {
+      "id": "wilderness-slayer-cave-south-entrance",
+      "name": "Wilderness Slayer Cave southern entrance (level 18)",
+      "x": 3260,
+      "y": 3664,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave"
+    },
+    {
+      "id": "wilderness-slayer-cave-north-entrance",
+      "name": "Wilderness Slayer Cave northern entrance (level 29)",
+      "x": 3293,
+      "y": 3748,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "sourceNote": "Transportation map pin '3293:3748,title:Northern entrance'; 'Level 29 Wilderness — south-west of the Silk Chasm'."
+    },
+    {
+      "id": "wilderness-god-wars-dungeon-entrance",
+      "name": "Wilderness God Wars Dungeon entrance (level 28)",
+      "x": 3016,
+      "y": 3739,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "sourceNote": "Map captioned 'The entrance to the dungeon': {{Map|x=3016.5|y=3739.5|mtype=square|r=5}}; the half-tile centre is stored rounded down."
+    },
+    {
+      "id": "ancient-cavern-whirlpool",
+      "name": "Ancient Cavern whirlpool (Baxtorian Falls)",
+      "x": 2511,
+      "y": 3508,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Ancient_Cavern",
+      "sourceNote": "Transportation: '{{Map||mapID=0|x=2511|y=3510|...|caption=Location of the whirlpool entrance to the Ancient Cavern|mtype=pin|2511,3508|icon=redPin}}'"
+    },
+    {
+      "id": "ape-atoll-dungeon-entrance",
+      "name": "Ape Atoll Dungeon entrance",
+      "x": 2763,
+      "y": 2703,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Ape_Atoll_Dungeon",
+      "sourceNote": "Infobox map: {{Map|caption=The entrance to the dungeon.|x=2763|y=2703|...}}"
+    },
+    {
+      "id": "brimhaven-dungeon-entrance",
+      "name": "Brimhaven Dungeon main entrance (Saniboch)",
+      "x": 2744,
+      "y": 3155,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "sourceNote": "First pin of the 'Brimhaven Dungeon entrances' map; Saniboch's own map (x=2744, y=3152) marks this as the main, paid entrance."
+    },
+    {
+      "id": "brine-rat-cavern-entrance",
+      "name": "Brine Rat Cavern entrance (dig spot)",
+      "x": 2748,
+      "y": 3732,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Brine_Rat_Cavern",
+      "sourceNote": "'mtype:media,2748,3732,img:Spade.png,size:30px,title:Dig spot,desc:Dig here'"
+    },
+    {
+      "id": "callistos-den-entrance",
+      "name": "Callisto's Den entrance",
+      "x": 3292,
+      "y": 3849,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Callisto/Strategies",
+      "sourceNote": "{{Map|3292,3849,desc:Entrance to Callisto's Den|mtype=pin}}"
+    },
+    {
+      "id": "corporeal-beast-lair-wilderness-entrance",
+      "name": "Corporeal Beast's Lair, Wilderness cave entrance",
+      "x": 3201,
+      "y": 3679,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Corporeal_Beast%27s_Lair",
+      "sourceNote": "{{Map|x=3201|y=3679|mtype=pin|caption=The location of the Corporeal Beast's Lair in the Wilderness.}}"
+    },
+    {
+      "id": "deep-wilderness-dungeon-entrance",
+      "name": "Deep Wilderness Dungeon entrance (stairs west of the Mage Arena)",
+      "x": 3045,
+      "y": 3925,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Deep_Wilderness_Dungeon",
+      "sourceNote": "{{Map|3045,3925|r=4|mtype=square|caption=The entrance to the Deep Wilderness Dungeon on the map.}} (centre of the square)"
+    },
+    {
+      "id": "scorpion-pit-cave-entrance",
+      "name": "Scorpion Pit cave entrances",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Scorpion_Pit",
+      "sourceNote": "The page says 'Multiple cave entrances lead the player into an underground cavern' but maps none."
+    },
+    {
+      "id": "giants-den-entrance",
+      "name": "Giants' Den cave entrance (south of the Shayzien dock)",
+      "x": 1420,
+      "y": 3588,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Giants%27_Den",
+      "sourceNote": "{{Map|1420,3588|mtype=pin|caption=Giants' Den cave entrance}}"
+    },
+    {
+      "id": "camdozaal-entrance",
+      "name": "Ruins of Camdozaal entrance (west side of Ice Mountain)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Ruins_of_Camdozaal",
+      "sourceNote": "the page describes the entrance on the western side of Ice Mountain but gives no map pin"
+    },
+    {
+      "id": "castle-drakan-vampyrium-portal",
+      "name": "Portal to Vampyrium, Castle Drakan lobby",
+      "x": 3161,
+      "y": 7711,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Portal_(Castle_Drakan)",
+      "sourceNote": "map = {{Map|3161,7711|mapID=-1|mtype=pin}}"
+    },
+    {
+      "id": "chasm-of-fire-entrance",
+      "name": "Chasm of Fire entrance",
+      "x": 1435,
+      "y": 3668,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Chasm_of_Fire",
+      "sourceNote": "Map template centred on x=1435, y=3668 with caption 'Location of the entrance.'"
+    },
+    {
+      "id": "draynor-manor-portal-machine",
+      "name": "Portal machine to the Killerwatt plane (Draynor Manor top floor)",
+      "x": 3109,
+      "y": 3362,
+      "plane": 2,
+      "source": "https://oldschool.runescape.wiki/w/Portal_machine",
+      "sourceNote": "Infobox map1 'plane=2|3109,3362|3112,3362' (the two devices); the first pin is used."
+    },
+    {
+      "id": "dwarven-mine-falador-entrance",
+      "name": "Dwarven Mine Falador entrance (stairs, north-east Falador)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Dwarven_Mine",
+      "sourceNote": "One map captioned 'The Falador entrances to the Dwarven Mine' has two pins (3060,3377 and 3019,3340) without saying which is the north-east Falador stairs, so no coordinate is taken"
+    },
+    {
+      "id": "dwarven-mine-main-entrance",
+      "name": "Dwarven Mine main entrance (Ice Mountain)",
+      "x": 3018,
+      "y": 3450,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Dwarven_Mine",
+      "sourceNote": "Map captioned 'The main entrance to the Dwarven Mine'"
+    },
+    {
+      "id": "edgeville-dungeon-entrance",
+      "name": "Edgeville Dungeon trapdoor (Edgeville)",
+      "x": 3097,
+      "y": 3469,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "sourceNote": "Transportation: trapdoor in the ruined house south of the bank ({{Map|type=maplink|mtype=pin|3097,3469}})"
+    },
+    {
+      "id": "falador-park-mole-hills",
+      "name": "Mole hills in Falador Park (entrance to the Mole Hole)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Mole_hill",
+      "sourceNote": "Six mole hills, no single entrance: {{Map|x:2984,y:3387|x:2987,y:3387|x:2999,y:3375|x:2996,y:3377|x:3005,y:3376|x:2989,y:3378|plane=0|mapID=-1|mtype=pin}}"
+    },
+    {
+      "id": "forthos-dungeon-east-entrance",
+      "name": "Forthos Dungeon eastern entrance",
+      "x": 1702,
+      "y": 3574,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Forthos_Dungeon",
+      "sourceNote": "Eastern of the two pins on 'The two aboveground entrances to the Forthos Dungeon' map; the page says Xeric's Glade lands just east of the eastern entrance."
+    },
+    {
+      "id": "kurask-lair-entrance",
+      "name": "Cave entrance to the Kurask Lair, Laguna Aurorae",
+      "x": 1190,
+      "y": 2785,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Cave_entrance_(Kurask_Lair)",
+      "sourceNote": "Infobox map {{Map|1190,2785|plane=0|mtype=pin|mapID=-1}}"
+    },
+    {
+      "id": "heroes-guild",
+      "name": "Heroes' Guild, south of Burthorpe (ladder to the basement inside)",
+      "x": 2893,
+      "y": 3510,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Heroes%27_Guild",
+      "sourceNote": "Infobox map {{Map|name=Heroes' Guild|2893,3510}} (the building; the basement ladder on the ground floor is not mapped)."
+    },
+    {
+      "id": "haskell-rellekka",
+      "name": "Haskell, western dock of Rellekka (boat to the Island of Stone)",
+      "x": 2621,
+      "y": 3691,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Jormungand%27s_Prison",
+      "sourceNote": "Transportation: talk to Haskell ({{Map|type=maplink|x=2621|y=3691|r=3|mtype=square}}) on the western-most dock of Rellekka; the prison entrance is at the centre of the Island of Stone (not mapped)."
+    },
+    {
+      "id": "isle-of-souls-dungeon-entrance",
+      "name": "Isle of Souls Dungeon entrance (east side of the isle)",
+      "x": 2309,
+      "y": 2919,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Isle_of_Souls_Dungeon",
+      "sourceNote": "{{Map|2309,2919|mtype=square|caption=The entrance to the dungeon.|r=4}}"
+    },
+    {
+      "id": "keldagrim-entrance-cave",
+      "name": "Keldagrim entrance cave, north-east of Rellekka",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Keldagrim",
+      "sourceNote": "No map pin for the surface cave entrance; the page says fairy ring DKS is 'right next to the cave entrance to Keldagrim'."
+    },
+    {
+      "id": "lighthouse",
+      "name": "Lighthouse (ladder to the Lighthouse Dungeon)",
+      "x": 2509,
+      "y": 3641,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Lighthouse",
+      "sourceNote": "Infobox map {{Map|name=Lighthouse|x=2509|y=3641}} (the building; the ladder inside is not mapped)."
+    },
+    {
+      "id": "mord-gunnars-jatizso",
+      "name": "Mord Gunnars, Jatizso dock",
+      "x": 2421,
+      "y": 3781,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Mord_Gunnars",
+      "sourceNote": "map2 = {{Map|name=Mord Gunnars|x=2421|y=3781|r=2|mtype=square}}"
+    },
+    {
+      "id": "mord-gunnars-rellekka",
+      "name": "Mord Gunnars, northernmost dock of Rellekka (boat to Jatizso)",
+      "x": 2644,
+      "y": 3709,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Mord_Gunnars",
+      "sourceNote": "map1 = {{Map|name=Mord Gunnars|x=2644|y=3709|r=2|mtype=square}}"
+    },
+    {
+      "id": "ogre-enclave-entrance",
+      "name": "Ogre Enclave entrance (cave in the Gu'Tanoth market)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Ogre_Enclave",
+      "sourceNote": "No map pin for the cave entrance on the Ogre Enclave or Gu'Tanoth page."
+    },
+    {
+      "id": "iorwerth-dungeon-entrance",
+      "name": "Iorwerth Dungeon entrance (Prifddinas, Iorwerth district)",
+      "x": 3225,
+      "y": 6045,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "sourceNote": "maplink pin mapID 29 (Prifddinas) in the page intro"
+    },
+    {
+      "id": "lava-maze-dungeon-west-entrance",
+      "name": "Lava Maze Dungeon western entrance (ladder to the King Black Dragon lever)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Lava_Maze_Dungeon",
+      "sourceNote": "\"The dungeon's western entrance is west of the Lava Maze, level 42 Wilderness in a metal fenced area containing lesser demons.\" No map point."
+    },
+    {
+      "id": "lumbridge-swamp-caves-entrance",
+      "name": "Lumbridge Swamp Caves entrance (rope)",
+      "x": 3169,
+      "y": 3172,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Lumbridge_Swamp_Caves",
+      "sourceNote": "Map captioned 'The entrance to the caves.'"
+    },
+    {
+      "id": "miscellania-dungeon-entrance",
+      "name": "Miscellania and Etceteria Dungeon, Miscellania entrance",
+      "x": 2509,
+      "y": 3846,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Ladder_(Miscellania)",
+      "sourceNote": "Ladder (Miscellania): {{Map|name=Ladder (Miscellania)|x=2509|y=3846|plane=0|...}}"
+    },
+    {
+      "id": "morytania-spider-cave-entrance",
+      "name": "Morytania Spider Cave entrance",
+      "x": 3657,
+      "y": 3407,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Morytania_Spider_Cave",
+      "sourceNote": "{{Map|name=Morytania Spider Nest|3657,3407|plane=0|mapID=0|mtype=pin|...|caption=The entrance to the nest}}"
+    },
+    {
+      "id": "mos-le-harmless-cave-entrance",
+      "name": "Mos Le'Harmless Cave entrance (south beach)",
+      "x": 3748,
+      "y": 2974,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Mos_Le%27Harmless_Cave",
+      "sourceNote": "'The primary entrance is found on the beach on south side of the island ({{Map|type=maplink|mtype=pin|3748,2974}})'"
+    },
+    {
+      "id": "neypotzli-entrance",
+      "name": "Neypotzli entrance (north end of Cam Torum)",
+      "x": 1440,
+      "y": 9602,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Neypotzli",
+      "sourceNote": "Transportation: {{Map|align=left|caption=Location of the entrance to Neypotzli|mtype=pin|1440,9602|mapID=44}} (no plane given)"
+    },
+    {
+      "id": "pirate-pete-port-phasmatys",
+      "name": "Pirate Pete, dock north-east of Port Phasmatys (boat to Braindeath Island)",
+      "x": 3679,
+      "y": 3537,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Braindeath_Island",
+      "sourceNote": "Transportation map pin captioned 'Location of Pirate Pete to go to Braindeath Island'."
+    },
+    {
+      "id": "prifddinas-north-exit",
+      "name": "Prifddinas, north exit towards Gwenith",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Ynysdail",
+      "sourceNote": "Ynysdail: 'Teleport to Prifddinas, exit north towards Gwenith, and take the rowboat if built'. Prifddinas uses its own map (mapID 29), so no walkable surface point is given."
+    },
+    {
+      "id": "revenant-caves-level-17-entrance",
+      "name": "Revenant Caves cavern (level 17 Wilderness)",
+      "x": 3073,
+      "y": 3654,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Cavern_(Revenant_Caves)",
+      "sourceNote": "map1 = {{Map|name=Cavern (Revenant Caves, level 17)|x=3073|y=3654|plane=0...}}"
+    },
+    {
+      "id": "revenant-caves-level-40-entrance",
+      "name": "Revenant Caves cavern (level 40 Wilderness)",
+      "x": 3124,
+      "y": 3831,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Cavern_(Revenant_Caves)",
+      "sourceNote": "map2 = {{Map|name=Cavern (Revenant Caves, level 40)|x=3124|y=3831|plane=0...}}"
+    },
+    {
+      "id": "shellbane-gryphon-cave-entrance",
+      "name": "Shellbane Gryphon Cave entrance",
+      "x": 3176,
+      "y": 2477,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Shellbane_Gryphon_Cave",
+      "sourceNote": "{{Map|...|mtype=pin|x=3176|y=2477|caption=The entrance to the dungeon.|icon=redPin}}"
+    },
+    {
+      "id": "silk-chasm-entrance",
+      "name": "Silk Chasm entrance",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Silk_Chasm",
+      "sourceNote": "No map point for the entrance; the Venenatis page's location pin (x:3319,y:3798, surface map) is probably the lair's entrance but is not labelled as such."
+    },
+    {
+      "id": "sophanem-dungeon-entrance",
+      "name": "Sophanem Dungeon entrance (Temple of the Lesser Gods, Sophanem bank below it)",
+      "x": 3315,
+      "y": 2797,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Sophanem_bank",
+      "sourceNote": "Sophanem Dungeon: 'accessed through the underground floor of the Sophanem church'. Sophanem bank: 'located in Sophanem, underneath the Temple of the Lesser Gods', infobox map {{Map|name=Sophanem|3315,2797|mtype=pin}}."
+    },
+    {
+      "id": "lava-maze-dungeon-east-entrance",
+      "name": "Lava Maze Dungeon eastern entrance (ladder in the centre of the Lava Maze)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Lava_Maze_Dungeon",
+      "sourceNote": "\"The dungeon's eastern entrance is in the centre of the Lava Maze, level 42 to 43 Wilderness in a metal fenced area.\" No map point."
+    },
+    {
+      "id": "chicken-shrine-zanaris",
+      "name": "Chicken Shrine, Zanaris (entrance to the Evil Chicken's Lair)",
+      "x": 2454,
+      "y": 4477,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Chicken_Shrine",
+      "sourceNote": "{{Map|zoom=3|mapID=28|p=0|x=2454|y=4477|mtype=pin}}"
+    },
+    {
+      "id": "mythic-statue-myths-guild",
+      "name": "Mythic Statue, Myths' Guild (cave entrance to the guild basement)",
+      "x": 2458,
+      "y": 2848,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Mythic_Statue",
+      "sourceNote": "Centre of the infobox map polygon 2456-2459, 2846-2849, rounded. 'There is a cave entrance in its base, leading to the western side of the Corsair Cove Dungeon.'"
+    },
+    {
+      "id": "sourhog-cave-entrance",
+      "name": "Sourhog Cave entrance (strange hole)",
+      "x": 3150,
+      "y": 3347,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Strange_hole_(Sourhog_Cave)",
+      "sourceNote": "map = {{Map|name=Strange hole (Sourhog Cave)|x=3150|y=3347|mtype=pin}}"
+    },
+    {
+      "id": "stalker-den-south-entrance",
+      "name": "Stalker Den southern entrance",
+      "x": 1325,
+      "y": 3364,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "sourceNote": "Southern entrance requiring 59 Agility ({{Map|x=1325|y=3364|text=Show map|type=maplink|mtype=pin|title=Southern entrance|zoom=3}})"
+    },
+    {
+      "id": "stranglewood-rowboat-kebos",
+      "name": "Rowboat to the Stranglewood (Kebos Lowlands)",
+      "x": 1228,
+      "y": 3469,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Rowboat_(Great_Kourend)",
+      "sourceNote": "map1 (Kebos Lowlands): {{Map|1228,3469|plane=0|mapID=-1|mtype=pin}}"
+    },
+    {
+      "id": "stranglewood-rowboat-stranglewood",
+      "name": "Rowboat landing, the Stranglewood",
+      "x": 1193,
+      "y": 3453,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Rowboat_(Great_Kourend)",
+      "sourceNote": "map2 (The Stranglewood): {{Map|1193,3453|plane=0|mapID=-1|mtype=pin}}"
+    },
+    {
+      "id": "stronghold-of-security-entrance",
+      "name": "Stronghold of Security entrance (Barbarian Village)",
+      "x": 3081,
+      "y": 3421,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Skull_sceptre",
+      "sourceNote": "Skull sceptre map pin {{Map|x=3081|y=3421|mtype=pin}} next to 'Invoke: Teleports the player to Stronghold of Security entrance'"
+    },
+    {
+      "id": "tapoyauik-lift-platform-bottom",
+      "name": "Lift Platform, Ruins of Tapoyauik (ice platform)",
+      "x": 1633,
+      "y": 9631,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Lift_Platform_(Ruins_of_Tapoyauik)",
+      "sourceNote": "map2 = {{Map|name=Lift Platform|1633,9631|mapID=-1|mtype=pin}}"
+    },
+    {
+      "id": "tapoyauik-lift-platform-top",
+      "name": "Lift Platform, Tower of Ascension (to the Ruins of Tapoyauik)",
+      "x": 1641,
+      "y": 3221,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Lift_Platform_(Ruins_of_Tapoyauik)",
+      "sourceNote": "map1 = {{Map|name=Lift Platform|1641,3221|mtype=pin}}"
+    },
+    {
+      "id": "taverley-dungeon-entrance",
+      "name": "Taverley Dungeon entrance",
+      "x": 2884,
+      "y": 3398,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "sourceNote": "Map pin captioned 'Entrance to Taverley Dungeon'."
+    },
+    {
+      "id": "temple-of-the-eye-catalytic-guardian",
+      "name": "Catalytic Guardian, Temple of the Eye",
+      "x": 3611,
+      "y": 9472,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Catalytic_Guardian",
+      "sourceNote": "{{Map|3611,9472|mapID=-1|zoom=2|mtype=pin}}; plane not given, the temple map is plane 0"
+    },
+    {
+      "id": "torfinn-rellekka",
+      "name": "Torfinn's boat, Rellekka",
+      "x": 2641,
+      "y": 3697,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Torfinn",
+      "sourceNote": "map2 (Post-Ungael, Rellekka): {{Map|name=Torfinn|x=2641|y=3697|plane=0|r=4|mtype=square}}"
+    },
+    {
+      "id": "torfinn-ungael",
+      "name": "Torfinn's boat, Ungael",
+      "x": 2278,
+      "y": 4034,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Torfinn",
+      "sourceNote": "map3 (Post-Ungael, Ungael): {{Map|name=Torfinn|x=2278|y=4034|plane=0|r=4|mtype=square}}"
+    },
+    {
+      "id": "uzer-mastaba-entrance",
+      "name": "Uzer Mastaba",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Uzer_Mastaba",
+      "sourceNote": "Only the infobox map centre of the building is given, not the entrance."
+    },
+    {
+      "id": "vetions-rest-entrance",
+      "name": "Vet'ion's Rest entrance",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Vet'ion/Strategies",
+      "sourceNote": "\"the entrance of which is located just north of the Bone Yard\"; no map point. The Vet'ion page's location pin (x:3219,y:3788, surface map) is probably the entrance but is not labelled as such."
+    },
+    {
+      "id": "waterbirth-island-dungeon-entrance",
+      "name": "Waterbirth Island Dungeon entrance",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Waterbirth_Island_Dungeon",
+      "sourceNote": "No map point on the dungeon or island page."
+    },
+    {
+      "id": "weiss-salt-mine-entrance",
+      "name": "Salt Mine entrance, Weiss",
+      "x": 2867,
+      "y": 3941,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Salt_Mine",
+      "sourceNote": "{{Map|x=2867|y=3941|r=4|mtype=square|...|caption=The entrance to the mine.}}"
+    },
+    {
+      "id": "woodcutting-guild-ent-cave",
+      "name": "Cave to the ent cavern (Woodcutting Guild)",
+      "x": 1601,
+      "y": 3506,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Cave_(Woodcutting_Guild)",
+      "sourceNote": "'{{Map|name=Cave (Woodcutting Guild)|x=1601|y=3506|plane=0|mapID=-1|mtype=pin}}'"
+    },
+    {
+      "id": "charred-island-mooring",
+      "name": "Charred Island, reached by boat (sea crossing)",
+      "x": null,
+      "y": null,
+      "plane": null,
+      "source": "https://oldschool.runescape.wiki/w/Charred_Island",
+      "sourceNote": "'The island can only be reached using Sailing.' No wiki map gives the mooring point; null keeps the sea leg untimed."
+    },
+    {
+      "id": "charred-dungeon-entrance",
+      "name": "Charred Dungeon entrance (dark hole, north-west Charred Island)",
+      "x": 2637,
+      "y": 2416,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Charred_Dungeon",
+      "sourceNote": "'{{Map|x=2647|y=2404|mtype=pin|2637,2416|...|caption=The entrance to the dungeon}}' (the Dark hole (Charred Island) page pins 2636,2415)"
+    },
+    {
+      "id": "wyrmscraig-cavern-land-entrance",
+      "name": "Wyrmscraig Cavern land entrance (unlocked during Fallen From Grace)",
+      "x": 2540,
+      "y": 2213,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "sourceNote": "Entrances map: green pins 2530,2205 and 2540,2213 are the 'Land entrances unlocked during the quest'; the one nearer the necklace of passage arrival (2591,2221) is used."
+    },
+    {
+      "id": "boaty-battlefront",
+      "name": "Boaty dock, Battlefront (Lake Molch)",
+      "x": 1383,
+      "y": 3662,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Boaty",
+      "sourceNote": "map = {{Map|name=Boaty|1343,3645,title:Molch|1368,3640,title:Molch Island|1383,3662,title:Battlefront|1405,3611,title:Shayzien|mtype=pin}}"
+    },
+    {
+      "id": "boaty-molch",
+      "name": "Boaty dock, Molch (Lake Molch)",
+      "x": 1343,
+      "y": 3645,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Boaty",
+      "sourceNote": "map = {{Map|name=Boaty|1343,3645,title:Molch|...|mtype=pin}}"
+    },
+    {
+      "id": "tonali-cavern-north-entrance",
+      "name": "Tonali Cavern entrance (northern of the two mapped)",
+      "x": 1309,
+      "y": 3104,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "sourceNote": "'{{Map|1309,3104|1305,3033|caption=Entrances to Tonali Cavern|...}}' (same pins on the Crypt of Tonali page)"
+    },
+    {
+      "id": "ynysdail-cavern-entrance",
+      "name": "Ynysdail Cavern entrance",
+      "x": 2218,
+      "y": 3478,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Cave_entrance_(Ynysdail_Cavern)",
+      "sourceNote": "map = {{Map|2218,3478|plane=0|mtype=pin|mapID=-1}} (the Ynysdail Cavern page's own pin is 2218,3477)"
+    },
+    {
+      "id": "digsite-dungeon-west-winch",
+      "name": "Digsite Dungeon west winch (needs a rope)",
+      "x": 3353,
+      "y": 3417,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Digsite_Dungeon",
+      "sourceNote": "{{Map|3370,3428|3353,3417|mtype=pin|caption=Digsite Dungeon entrances}}: the more westerly pin; the page names a west and a north-east winch."
+    },
+    {
+      "id": "draynor-sewers-entrance",
+      "name": "Draynor Sewers entrance (trapdoor)",
+      "x": 3084,
+      "y": 3272,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Draynor_Sewers",
+      "sourceNote": "{{Map|3084,3272|mtype=pin|caption=The entrance to Draynor Sewers.}}"
+    },
+    {
+      "id": "varrock-sewers-manhole",
+      "name": "Varrock Sewers manhole (east of Varrock Palace)",
+      "x": 3237,
+      "y": 3458,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Manhole",
+      "sourceNote": "ObjectLocLine 'Varrock': 3237,3458"
+    },
+    {
+      "id": "waterfall-dungeon-entrance",
+      "name": "Waterfall Dungeon entrance (Baxtorian Falls ledge)",
+      "x": 2512,
+      "y": 3464,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Waterfall_Dungeon",
+      "sourceNote": "{{Map|2512,3464|r=4|mtype=square|caption=The entrance to the dungeon.}} (centre of the square)"
+    },
+    {
+      "id": "white-wolf-tunnel-east-entrance",
+      "name": "White Wolf Tunnel east entrance (Taverley)",
+      "x": 2877,
+      "y": 3482,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/White_Wolf_Tunnel",
+      "sourceNote": "{{Map|2821:3486,title:West entrance|2877,3482,title:East entrance|mtype=pin}}"
+    },
+    {
+      "id": "shayzien-crypts-entrance",
+      "name": "Shayzien Crypts entrance (Graveyard of Heroes)",
+      "x": 1483,
+      "y": 3550,
+      "plane": 0,
+      "source": "https://oldschool.runescape.wiki/w/Shayzien_Crypts",
+      "sourceNote": "{{Map|name=Shayzien Crypts|1483,3550|mtype=pin|caption=The entrance to the dungeon on the map.}}"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taskId": 20,
+  "page": "Slayer task/Ogres",
+  "locations": [
+    {
+      "id": "west-of-yanille",
+      "name": "West of Yanille",
+      "row": "West of [[Yanille]]",
+      "monsterKeys": [
+        "ogre#level-53"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-ciq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-yanille",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fairy_ring",
+      "routesNote": "Fairy ring CIQ is north-west of Yanille (fairy ring page); the Ogre row of the task page calls west of Yanille the best place to kill ogres."
+    },
+    {
+      "id": "god-wars-dungeon",
+      "name": "God Wars Dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "monsterKeys": [
+        "ogre#gwd"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "routesNote": "From Trollheim go down the mountain and north to the entrance; Ghommal's hilt teleports to the entrance itself."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "name": "fresh-ironman",
+  "description": "New ironman: low levels, starter gear, a few runes, a nearly empty bank.",
+  "accountType": "IRONMAN",
+  "members": true,
+  "spellbook": "STANDARD",
+  "levels": {
+    "ATTACK": 20,
+    "DEFENCE": 10,
+    "STRENGTH": 20,
+    "HITPOINTS": 20,
+    "RANGED": 15,
+    "PRAYER": 10,
+    "MAGIC": 25,
+    "COOKING": 15,
+    "WOODCUTTING": 15,
+    "FLETCHING": 5,
+    "FISHING": 20,
+    "FIREMAKING": 10,
+    "CRAFTING": 5,
+    "SMITHING": 5,
+    "MINING": 5,
+    "HERBLORE": 5,
+    "AGILITY": 5,
+    "THIEVING": 5,
+    "SLAYER": 10,
+    "FARMING": 5,
+    "RUNECRAFT": 5,
+    "HUNTER": 1,
+    "CONSTRUCTION": 1,
+    "SAILING": 1
+  },
+  "quests": {
+    "FINISHED": [
+      "Cook's Assistant",
+      "Sheep Shearer",
+      "Rune Mysteries",
+      "Ernest the Chicken"
+    ],
+    "IN_PROGRESS": [
+      "Priest in Peril"
+    ]
+  },
+  "diaries": [],
+  "slayerUnlocks": [],
+  "varbits": {},
+  "bankCapturedAt": "2026-12-01T18:00:00Z",
+  "items": {
+    "WORN": [
+      {
+        "id": 1323,
+        "name": "Iron scimitar",
+        "qty": 1
+      },
+      {
+        "id": 1153,
+        "name": "Iron full helm",
+        "qty": 1
+      },
+      {
+        "id": 1129,
+        "name": "Leather body",
+        "qty": 1
+      },
+      {
+        "id": 1095,
+        "name": "Leather chaps",
+        "qty": 1
+      },
+      {
+        "id": 1061,
+        "name": "Leather boots",
+        "qty": 1
+      },
+      {
+        "id": 1059,
+        "name": "Leather gloves",
+        "qty": 1
+      },
+      {
+        "id": 1725,
+        "name": "Amulet of strength",
+        "qty": 1
+      }
+    ],
+    "INVENTORY": [
+      {
+        "id": 1381,
+        "name": "Staff of air",
+        "qty": 1
+      },
+      {
+        "id": 558,
+        "gameval": "MINDRUNE",
+        "qty": 120
+      },
+      {
+        "id": 379,
+        "gameval": "LOBSTER",
+        "qty": 8
+      },
+      {
+        "id": 4155,
+        "gameval": "SLAYER_GEM",
+        "qty": 1
+      }
+    ],
+    "BANK": [
+      {
+        "id": 841,
+        "name": "Shortbow",
+        "qty": 1
+      },
+      {
+        "id": 884,
+        "name": "Iron arrow",
+        "version": "Unpoisoned",
+        "qty": 250
+      },
+      {
+        "id": 556,
+        "gameval": "AIRRUNE",
+        "qty": 300
+      },
+      {
+        "id": 554,
+        "gameval": "FIRERUNE",
+        "qty": 80
+      },
+      {
+        "id": 995,
+        "gameval": "COINS",
+        "qty": 2400
+      }
+    ]
+  },
+  "combatLevel": 21
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "taskId": 99,
+  "page": null,
+  "locations": [
+    {
+      "id": "south-east-of-ferox-enclave",
+      "name": "South-east of the Ferox Enclave (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3159,
+            3593
+          ],
+          [
+            3161,
+            3598
+          ],
+          [
+            3163,
+            3587
+          ],
+          [
+            3168,
+            3598
+          ],
+          [
+            3169,
+            3588
+          ],
+          [
+            3171,
+            3594
+          ],
+          [
+            3173,
+            3590
+          ],
+          [
+            3173,
+            3599
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Mammoth",
+      "monsterKeys": [
+        "mammoth#normal"
+      ],
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ferox_Enclave"
+    }
+  ]
+}

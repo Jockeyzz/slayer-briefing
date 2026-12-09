@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "taskId": 90,
+  "page": "Slayer task/Lizardmen",
+  "locations": [
+    {
+      "id": "lizardman-canyon-east",
+      "row": "[[Lizardman Canyon]], east side",
+      "name": "Lizardman Canyon (east side)",
+      "konarAreaId": 16,
+      "monsterKeys": [
+        "lizardman#level-53",
+        "lizardman#level-62"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lizardman_Canyon"
+    },
+    {
+      "id": "battlefront",
+      "row": "[[Battlefront]]",
+      "name": "Battlefront",
+      "konarAreaId": 40,
+      "monsterKeys": [
+        "lizardman#level-62"
+      ],
+      "rowNote": "The page has a second Battlefront row (lizardman brutes); the parser matches the first (level 62 lizardmen).",
+      "routes": [
+        {
+          "methodId": "battlefront-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Battlefront"
+    },
+    {
+      "id": "shayziens-wall",
+      "row": "[[Shayziens' Wall]]",
+      "name": "Shayziens' Wall",
+      "monsterKeys": [
+        "lizardman#level-53",
+        "lizardman#level-62"
+      ],
+      "routes": [
+        {
+          "methodId": "kharedsts-memoirs-history-and-hearsay",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Shayzien",
+      "routesNote": "Shayziens' Wall is immediately west of Shayzien (Shayziens' Wall page) and lists no transport of its own; these are teleports the Shayzien page names (memoirs History and Hearsay arrives north of the city; fairy ring DJR then run south)."
+    },
+    {
+      "id": "lizardman-canyon-west",
+      "row": "[[Lizardman Canyon]], west side",
+      "name": "Lizardman Canyon (west side)",
+      "konarAreaId": 16,
+      "monsterKeys": [
+        "lizardman#level-53",
+        "lizardman#level-62"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lizardman_Canyon",
+      "routesNote": "'The easiest way to get there is by using the fairy ring with the code DJR'; the western canyon is entered by the handholds."
+    },
+    {
+      "id": "lizardman-settlement",
+      "row": "[[Lizardman Settlement]]",
+      "name": "Lizardman Settlement",
+      "konarAreaId": 18,
+      "monsterKeys": [
+        "lizardman#level-53",
+        "lizardman#level-62"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-bls",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "skills-necklace-farming-guild",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lizardman_Settlement",
+      "routesNote": "Fairy ring BLS and run north-east over the bridge; or skills necklace to the Farming Guild and run south through the River Molch past Xeric's Shrine."
+    },
+    {
+      "id": "kebos-swamp",
+      "row": "[[Kebos Swamp]]",
+      "name": "Kebos Swamp",
+      "konarAreaId": 39,
+      "monsterKeys": [
+        "lizardman#level-53",
+        "lizardman#level-62"
+      ],
+      "routes": [
+        {
+          "methodId": "skills-necklace-farming-guild",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lizardman_Settlement",
+      "routesNote": "The Kebos Swamp page lists no transport ('teleport = None'). Konar's area is the swamp around Xeric's Shrine; the Lizardman Settlement page routes the Farming Guild skills necklace teleport 'south through the River Molch towards Xeric's Shrine'."
+    },
+    {
+      "id": "molch",
+      "row": "[[Molch]]",
+      "name": "Molch",
+      "konarAreaId": 17,
+      "monsterKeys": [
+        "lizardman#level-62"
+      ],
+      "routes": [
+        {
+          "methodId": "skills-necklace-farming-guild",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [
+            "boaty-battlefront"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "boaty-molch"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Molch",
+      "routesNote": "Skills necklace to the Farming Guild and run south across the bridge; or fairy ring DJR, run south-west and take Boaty to Molch. The Boaty ride is modelled with enterAt (a transition without walking) from its Battlefront dock to its Molch dock (Boaty page map)."
+    }
+  ]
+}

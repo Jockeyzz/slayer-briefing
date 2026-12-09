@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 31,
+  "page": null,
+  "locations": [
+    {
+      "id": "morytania-spider-cave",
+      "name": "Morytania Spider Cave (Araxxor's lair)",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3630,
+            9813
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Araxxor",
+      "tableNote": "Pin from the boss page's location table (x:3630,y:9813, plane 0).",
+      "monsterKeys": [
+        "araxxor"
+      ],
+      "routes": [
+        {
+          "methodId": "spider-cave-teleport",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [
+            "morytania-spider-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Araxxor/Strategies",
+      "routesNote": "The lair is entered through a web tunnel just north-west of the cave entrance. From fairy ring ALQ run south past the small bridge."
+    }
+  ]
+}

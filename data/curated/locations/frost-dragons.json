@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taskId": 130,
+  "page": null,
+  "locations": [
+    {
+      "id": "grimstone-dungeon",
+      "name": "Grimstone Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2851,
+            10455
+          ],
+          [
+            2851,
+            10471
+          ],
+          [
+            2853,
+            10462
+          ],
+          [
+            2860,
+            10466
+          ],
+          [
+            2862,
+            10449
+          ],
+          [
+            2862,
+            10458
+          ],
+          [
+            2864,
+            10473
+          ],
+          [
+            2873,
+            10451
+          ],
+          [
+            2872,
+            10463
+          ],
+          [
+            2874,
+            10471
+          ],
+          [
+            2889,
+            10466
+          ],
+          [
+            2890,
+            10454
+          ],
+          [
+            2894,
+            10461
+          ],
+          [
+            2895,
+            10467
+          ],
+          [
+            2898,
+            10456
+          ],
+          [
+            2898,
+            10473
+          ],
+          [
+            2900,
+            10465
+          ],
+          [
+            2905,
+            10459
+          ],
+          [
+            2911,
+            10458
+          ],
+          [
+            2913,
+            10465
+          ]
+        ],
+        "amount": 20,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Frost_dragon",
+      "tableNote": "Pins (20) from the Frost dragon page's location line; 'frost dragons can be safespotted' (Frost dragon page); 'It's far too cold for you to set up a cannon here' (Grimstone Dungeon page).",
+      "taskOnlyNote": "Grimstone Dungeon page: the central area is open to all; 'To the west of this area is another cave with frost dragons, though these can only be killed on a slayer task.' The pins are not split by area.",
+      "monsterKeys": [
+        "frost-dragon"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 87,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Grimstone",
+      "requirementsNote": "Grimstone requires 87 Sailing (not boostable) to moor on, and an eternal brazier in the icy seas; the dragons are reached by climbing the rock face from the north, or from the south with 83 Agility (boostable).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dlp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Grimstone_Dungeon",
+      "routesNote": "Fairy ring DLP is inside the dungeon (only after mooring on Grimstone once). Sailing to the island and Teleport to Boat are not curated."
+    }
+  ]
+}

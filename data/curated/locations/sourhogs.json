@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "taskId": 121,
+  "page": null,
+  "locations": [
+    {
+      "id": "sourhog-cave",
+      "name": "Sourhog Cave",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3157,
+            9698
+          ],
+          [
+            3163,
+            9699
+          ],
+          [
+            3165,
+            9678
+          ],
+          [
+            3167,
+            9673
+          ],
+          [
+            3168,
+            9692
+          ],
+          [
+            3171,
+            9679
+          ],
+          [
+            3173,
+            9688
+          ],
+          [
+            3177,
+            9683
+          ]
+        ],
+        "amount": 8,
+        "multiCombat": "unknown",
+        "cannon": "yes",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Sourhog_Cave",
+      "tableNote": "Pins (8) from the Sourhog page's location line (mapID 12); 'A Dwarf multicannon can be used here.' from the Sourhog Cave page.",
+      "monsterKeys": [
+        "sourhog"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "A Porcine of Interest",
+          "questId": "A_PORCINE_OF_INTEREST",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/A_Porcine_of_Interest",
+      "requirementsNote": "During the quest a rope is used on the strange hole to enter the cave. Sourhogs need reinforced goggles or a Slayer helmet (after the quest) to fight safely.",
+      "routes": [
+        {
+          "methodId": "draynor-manor-teleport",
+          "path": [
+            "sourhog-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Draynor_Manor",
+      "routesNote": "The Sourhog Cave page names no teleport; the cave is just east of Draynor Manor, whose page lists Draynor Manor Teleport (also amulet of glory to Draynor Village and the Chronicle, not curated)."
+    }
+  ]
+}

@@ -1,0 +1,1906 @@
+{
+  "schemaVersion": 1,
+  "spells": [
+    {
+      "baseMaxHit": 29,
+      "element": null,
+      "magicLevel": 92,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Blood Barrage",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 4
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Blood_Barrage",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 25,
+      "element": null,
+      "magicLevel": 80,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Blood Blitz",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Blood_Blitz",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 21,
+      "element": null,
+      "magicLevel": 68,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Blood Burst",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Blood_Burst",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 15,
+      "element": null,
+      "magicLevel": 56,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Blood Rush",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 1
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Blood_Rush",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 20,
+      "element": null,
+      "magicLevel": 60,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Claws of Guthix",
+      "requiredWeaponIds": [
+        2416,
+        8841,
+        24144,
+        24181
+      ],
+      "requirements": [
+        {
+          "quest": "Mage Arena I",
+          "questId": "MAGE_ARENA_I",
+          "state": "FINISHED",
+          "type": "quest"
+        },
+        {
+          "note": "usable outside the Mage Arena only after 100 casts inside it",
+          "type": "unknown"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 4
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 1
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Claws_of_Guthix"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 15,
+      "element": null,
+      "magicLevel": 39,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Crumble Undead",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 2
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Crumble_Undead"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 30,
+      "element": null,
+      "magicLevel": 82,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Dark Demonbane",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "A Kingdom Divided",
+          "questId": "A_KINGDOM_DIVIDED",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 7
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Dark_Demonbane",
+        "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+      ],
+      "spellbook": "ARCEUUS",
+      "targetAttribute": "demon"
+    },
+    {
+      "baseMaxHit": 15,
+      "element": "EARTH",
+      "magicLevel": 53,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Earth Blast",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 3
+        },
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Earth_Blast"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 11,
+      "element": "EARTH",
+      "magicLevel": 29,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Earth Bolt",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 3
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Earth_Bolt"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 6,
+      "element": "EARTH",
+      "magicLevel": 9,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Earth Strike",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 2
+        },
+        {
+          "itemId": 558,
+          "name": "Mind rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Earth_Strike"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 23,
+      "element": "EARTH",
+      "magicLevel": 90,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Earth Surge",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 7
+        },
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 10
+        },
+        {
+          "itemId": 21880,
+          "name": "Wrath rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Earth_Surge"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 19,
+      "element": "EARTH",
+      "magicLevel": 70,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Earth Wave",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 5
+        },
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 7
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Earth_Wave"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 5,
+      "element": null,
+      "magicLevel": 79,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Entangle",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 5
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 5
+        },
+        {
+          "itemId": 561,
+          "name": "Nature rune",
+          "qty": 4
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Entangle"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 16,
+      "element": "FIRE",
+      "magicLevel": 59,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Fire Blast",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 4
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 5
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Fire_Blast"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 12,
+      "element": "FIRE",
+      "magicLevel": 35,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Fire Bolt",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 3
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 4
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Fire_Bolt"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 8,
+      "element": "FIRE",
+      "magicLevel": 13,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Fire Strike",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 3
+        },
+        {
+          "itemId": 558,
+          "name": "Mind rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Fire_Strike"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 24,
+      "element": "FIRE",
+      "magicLevel": 95,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Fire Surge",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 7
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 10
+        },
+        {
+          "itemId": 21880,
+          "name": "Wrath rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Fire_Surge"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 20,
+      "element": "FIRE",
+      "magicLevel": 75,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Fire Wave",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 5
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 7
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Fire_Wave"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 20,
+      "element": null,
+      "magicLevel": 60,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Flames of Zamorak",
+      "requiredWeaponIds": [
+        2417,
+        11791,
+        12902,
+        12904,
+        27676,
+        27679,
+        27785,
+        27788
+      ],
+      "requirements": [
+        {
+          "quest": "Mage Arena I",
+          "questId": "MAGE_ARENA_I",
+          "state": "FINISHED",
+          "type": "quest"
+        },
+        {
+          "note": "usable outside the Mage Arena only after 100 casts inside it",
+          "type": "unknown"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 4
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Flames_of_Zamorak"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 12,
+      "element": null,
+      "magicLevel": 35,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Ghostly Grasp",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 4
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Ghostly_Grasp"
+      ],
+      "spellbook": "ARCEUUS",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 25,
+      "element": null,
+      "magicLevel": 50,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Iban Blast",
+      "requiredWeaponIds": [
+        1409,
+        12658,
+        33330,
+        33332
+      ],
+      "requirements": [
+        {
+          "quest": "Underground Pass",
+          "questId": "UNDERGROUND_PASS",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 5
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Iban_Blast"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 30,
+      "element": null,
+      "magicLevel": 94,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Ice Barrage",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 6
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 4
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Ice_Barrage",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 26,
+      "element": null,
+      "magicLevel": 82,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Ice Blitz",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 3
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Ice_Blitz",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 22,
+      "element": null,
+      "magicLevel": 70,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Ice Burst",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 4
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Ice_Burst",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 16,
+      "element": null,
+      "magicLevel": 58,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Ice Rush",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 2
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Ice_Rush",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 16,
+      "element": null,
+      "magicLevel": 44,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Inferior Demonbane",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 3
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Inferior_Demonbane",
+        "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+      ],
+      "spellbook": "ARCEUUS",
+      "targetAttribute": "demon"
+    },
+    {
+      "baseMaxHit": null,
+      "element": null,
+      "magicLevel": 50,
+      "maxHitFormula": "MAGIC_DART",
+      "multiTarget": false,
+      "name": "Magic Dart",
+      "requiredWeaponIds": [
+        4170,
+        11791,
+        12902,
+        12904,
+        21255,
+        22296,
+        24144
+      ],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        },
+        {
+          "itemId": 558,
+          "name": "Mind rune",
+          "qty": 4
+        }
+      ],
+      "slayerLevel": 55,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Magic_Dart"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 20,
+      "element": null,
+      "magicLevel": 60,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Saradomin Strike",
+      "requiredWeaponIds": [
+        2415,
+        22296
+      ],
+      "requirements": [
+        {
+          "quest": "Mage Arena I",
+          "questId": "MAGE_ARENA_I",
+          "state": "FINISHED",
+          "type": "quest"
+        },
+        {
+          "note": "usable outside the Mage Arena only after 100 casts inside it",
+          "type": "unknown"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 4
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 2
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Saradomin_Strike"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 28,
+      "element": null,
+      "magicLevel": 88,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Shadow Barrage",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 4
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 4
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 3
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Shadow_Barrage",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 24,
+      "element": null,
+      "magicLevel": 76,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Shadow Blitz",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Shadow_Blitz",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 18,
+      "element": null,
+      "magicLevel": 64,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Shadow Burst",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Shadow_Burst",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 14,
+      "element": null,
+      "magicLevel": 52,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Shadow Rush",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Shadow_Rush",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 17,
+      "element": null,
+      "magicLevel": 56,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Skeletal Grasp",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "A Kingdom Divided",
+          "questId": "A_KINGDOM_DIVIDED",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 8
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Skeletal_Grasp",
+        "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+      ],
+      "spellbook": "ARCEUUS",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 27,
+      "element": null,
+      "magicLevel": 86,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Smoke Barrage",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 4
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 4
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 4
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Smoke_Barrage",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 23,
+      "element": null,
+      "magicLevel": 74,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Smoke Blitz",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 2
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Smoke_Blitz",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 17,
+      "element": null,
+      "magicLevel": 62,
+      "maxHitFormula": null,
+      "multiTarget": true,
+      "name": "Smoke Burst",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 2
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 4
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Smoke_Burst",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 13,
+      "element": null,
+      "magicLevel": 50,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Smoke Rush",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 1
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 2
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 2
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Smoke_Rush",
+        "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+      ],
+      "spellbook": "ANCIENT",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 3,
+      "element": null,
+      "magicLevel": 50,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Snare",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 557,
+          "name": "Earth rune",
+          "qty": 4
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 4
+        },
+        {
+          "itemId": 561,
+          "name": "Nature rune",
+          "qty": 3
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Snare"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 23,
+      "element": null,
+      "magicLevel": 62,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Superior Demonbane",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "A Kingdom Divided",
+          "questId": "A_KINGDOM_DIVIDED",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 5
+        },
+        {
+          "itemId": 566,
+          "name": "Soul rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Superior_Demonbane",
+        "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+      ],
+      "spellbook": "ARCEUUS",
+      "targetAttribute": "demon"
+    },
+    {
+      "baseMaxHit": 24,
+      "element": null,
+      "magicLevel": 79,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Undead Grasp",
+      "requiredWeaponIds": [],
+      "requirements": [
+        {
+          "quest": "A Kingdom Divided",
+          "questId": "A_KINGDOM_DIVIDED",
+          "state": "FINISHED",
+          "type": "quest"
+        }
+      ],
+      "runes": [
+        {
+          "itemId": 554,
+          "name": "Fire rune",
+          "qty": 12
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Undead_Grasp",
+        "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+      ],
+      "spellbook": "ARCEUUS",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 14,
+      "element": "WATER",
+      "magicLevel": 47,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Water Blast",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 3
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 3
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Water_Blast"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 10,
+      "element": "WATER",
+      "magicLevel": 23,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Water Bolt",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 2
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Water_Bolt"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 4,
+      "element": "WATER",
+      "magicLevel": 5,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Water Strike",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 1
+        },
+        {
+          "itemId": 558,
+          "name": "Mind rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Water_Strike"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 22,
+      "element": "WATER",
+      "magicLevel": 85,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Water Surge",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 7
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 10
+        },
+        {
+          "itemId": 21880,
+          "name": "Wrath rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Water_Surge"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 18,
+      "element": "WATER",
+      "magicLevel": 65,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Water Wave",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 5
+        },
+        {
+          "itemId": 555,
+          "name": "Water rune",
+          "qty": 7
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Water_Wave"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 13,
+      "element": "AIR",
+      "magicLevel": 41,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Wind Blast",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 3
+        },
+        {
+          "itemId": 560,
+          "name": "Death rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Wind_Blast"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 9,
+      "element": "AIR",
+      "magicLevel": 17,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Wind Bolt",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 2
+        },
+        {
+          "itemId": 562,
+          "name": "Chaos rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Wind_Bolt"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 2,
+      "element": "AIR",
+      "magicLevel": 1,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Wind Strike",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 1
+        },
+        {
+          "itemId": 558,
+          "name": "Mind rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Wind_Strike"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 21,
+      "element": "AIR",
+      "magicLevel": 81,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Wind Surge",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 7
+        },
+        {
+          "itemId": 21880,
+          "name": "Wrath rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Wind_Surge"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    },
+    {
+      "baseMaxHit": 17,
+      "element": "AIR",
+      "magicLevel": 62,
+      "maxHitFormula": null,
+      "multiTarget": false,
+      "name": "Wind Wave",
+      "requiredWeaponIds": [],
+      "requirements": [],
+      "runes": [
+        {
+          "itemId": 556,
+          "name": "Air rune",
+          "qty": 5
+        },
+        {
+          "itemId": 565,
+          "name": "Blood rune",
+          "qty": 1
+        }
+      ],
+      "slayerLevel": null,
+      "sources": [
+        "calc:880ab3f324ebea2644681d835448ab9d45c04f5c",
+        "https://oldschool.runescape.wiki/w/Wind_Wave"
+      ],
+      "spellbook": "STANDARD",
+      "targetAttribute": null
+    }
+  ]
+}

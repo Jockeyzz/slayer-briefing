@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "taskId": 64,
+  "page": "Slayer task/Shades",
+  "locations": [
+    {
+      "id": "mortton",
+      "row": "[[Mort'ton]]",
+      "name": "Mort'ton (Loar Shades)",
+      "monsterKeys": [
+        "loar-shade#shade",
+        "loar-shade#shadow"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Shades",
+      "requirementsNote": "Task page: 'Priest in Peril is required to access Mort'ton.'",
+      "routes": [
+        {
+          "methodId": "mortton-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "barrows-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mort%27ton",
+      "routesNote": "Mort'ton page Transportation lists the Mort'ton teleport (centre of town) and Barrows Teleport; fairy rings BIP/BKR need an Agility shortcut or the swamp boaty, so they are not timed."
+    },
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "shade#catacombs-of-kourend"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    }
+  ]
+}

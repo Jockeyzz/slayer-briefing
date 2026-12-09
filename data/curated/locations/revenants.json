@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "taskId": 107,
+  "page": null,
+  "locations": [
+    {
+      "id": "revenant-caves",
+      "name": "Revenant Caves",
+      "wilderness": true,
+      "wildernessNote": "Revenant Caves page: 'ranges from level 17 to 40 Wilderness'.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3212,
+            10196
+          ],
+          [
+            3218,
+            10188
+          ],
+          [
+            3197,
+            10070
+          ],
+          [
+            3203,
+            10075
+          ],
+          [
+            3221,
+            10065
+          ],
+          [
+            3226,
+            10074
+          ],
+          [
+            3169,
+            10158
+          ],
+          [
+            3184,
+            10151
+          ],
+          [
+            3248,
+            10152
+          ],
+          [
+            3254,
+            10141
+          ],
+          [
+            3240,
+            10096
+          ],
+          [
+            3246,
+            10104
+          ],
+          [
+            3167,
+            10195
+          ],
+          [
+            3175,
+            10183
+          ],
+          [
+            3240,
+            10160
+          ],
+          [
+            3249,
+            10175
+          ],
+          [
+            3152,
+            10112
+          ],
+          [
+            3169,
+            10115
+          ],
+          [
+            3179,
+            10201
+          ],
+          [
+            3186,
+            10191
+          ],
+          [
+            3216,
+            10128
+          ],
+          [
+            3230,
+            10133
+          ],
+          [
+            3207,
+            10093
+          ],
+          [
+            3221,
+            10095
+          ],
+          [
+            3200,
+            10166
+          ],
+          [
+            3214,
+            10164
+          ],
+          [
+            3209,
+            10216
+          ],
+          [
+            3228,
+            10221
+          ],
+          [
+            3230,
+            10201
+          ],
+          [
+            3244,
+            10198
+          ]
+        ],
+        "amount": 30,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Revenant_Caves",
+      "tableNote": "Pins from each revenant's own page (Revenant imp ... Revenant dragon, mapID 26); amount = sum of the Revenant Caves page quantities; 'A dwarf multicannon cannot be placed in the caves'. The caves are 'singles-plus combat', so multicombat is left unknown.",
+      "monsterKeys": [
+        "revenant-cyclops",
+        "revenant-dark-beast",
+        "revenant-demon",
+        "revenant-dragon",
+        "revenant-goblin",
+        "revenant-hellhound",
+        "revenant-hobgoblin",
+        "revenant-imp",
+        "revenant-knight",
+        "revenant-maledictus",
+        "revenant-ork",
+        "revenant-pyrefiend"
+      ],
+      "requirementsNote": "Entering costs a one-time 100,000 coin fee (can be taken from the bank), repaid after dying in the caves or to a player in the Wilderness (Cavern (Revenant Caves) page). Deaths in the caves follow PvP death rules.",
+      "routes": [
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [
+            "revenant-caves-level-17-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [
+            "revenant-caves-level-40-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Revenant_Caves",
+      "routesNote": "Revenant cave teleport goes to an entrance of your choice; burning amulet Bandit Camp then east to the level 17 entrance, or Lava Maze then east to the level 40 entrance."
+    }
+  ]
+}

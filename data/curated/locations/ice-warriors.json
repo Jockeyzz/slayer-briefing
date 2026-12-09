@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "taskId": 19,
+  "page": null,
+  "locations": [
+    {
+      "id": "asgarnian-ice-dungeon",
+      "name": "Asgarnian Ice Dungeon",
+      "monsterKeys": [
+        "ice-warrior#asgarnia-ice-dungeon"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3044,
+            9581
+          ],
+          [
+            3046,
+            9575
+          ],
+          [
+            3048,
+            9583
+          ],
+          [
+            3049,
+            9590
+          ],
+          [
+            3053,
+            9576
+          ],
+          [
+            3056,
+            9572
+          ],
+          [
+            3056,
+            9583
+          ],
+          [
+            3056,
+            9587
+          ],
+          [
+            3060,
+            9572
+          ],
+          [
+            3062,
+            9576
+          ],
+          [
+            3062,
+            9581
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ice_warrior",
+      "tableNote": "Pins from the Ice warrior page's Asgarnian Ice Dungeon location line; no Slayer task page exists.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-aiq",
+          "path": [
+            "asgarnian-ice-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Asgarnian_Ice_Dungeon"
+    },
+    {
+      "id": "frozen-waste-plateau-south",
+      "name": "Southern Frozen Waste Plateau",
+      "monsterKeys": [
+        "ice-warrior#normal"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2945,
+            3866
+          ],
+          [
+            2946,
+            3857
+          ],
+          [
+            2948,
+            3878
+          ],
+          [
+            2948,
+            3886
+          ],
+          [
+            2952,
+            3874
+          ],
+          [
+            2953,
+            3858
+          ],
+          [
+            2954,
+            3877
+          ],
+          [
+            2954,
+            3883
+          ],
+          [
+            2957,
+            3887
+          ],
+          [
+            2958,
+            3866
+          ],
+          [
+            2959,
+            3876
+          ],
+          [
+            2962,
+            3883
+          ],
+          [
+            2963,
+            3874
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ice_warrior",
+      "tableNote": "Pins from the Ice warrior page's 'Southern Frozen Waste Plateau' location line.",
+      "monsterKeysNote": "The plateau is not a named version; 'Normal' (id 2841) is the version not tied to the Asgarnia Ice Dungeon, Ice Queen's Lair or Varlamore.",
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Frozen_Waste_Plateau"
+    }
+  ]
+}

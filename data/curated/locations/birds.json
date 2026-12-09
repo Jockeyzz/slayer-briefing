@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "taskId": 5,
+  "page": "Slayer task/Birds",
+  "locations": [
+    {
+      "id": "farmer-freds-chicken-pen",
+      "row": "[[Farmer Fred]]'s chicken pen",
+      "name": "Farmer Fred's chicken pen",
+      "monsterKeys": [
+        "chicken#normal"
+      ],
+      "rowNote": "The row's map is a square (x=3178, y=3298, r=10), read as one point.",
+      "routes": [
+        {
+          "methodId": "lumbridge-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lumbridge-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-lumbridge",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fred%27s_farm"
+    },
+    {
+      "id": "river-lum-north-of-lumbridge",
+      "row": "Along the [[River Lum]] north of [[Lumbridge]]",
+      "name": "River Lum, north of Lumbridge",
+      "monsterKeys": [
+        "duck#female",
+        "duck#male"
+      ],
+      "routes": [
+        {
+          "methodId": "lumbridge-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lumbridge-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-lumbridge",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lumbridge"
+    }
+  ]
+}

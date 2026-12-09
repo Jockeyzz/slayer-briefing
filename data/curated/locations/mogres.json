@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "taskId": 67,
+  "page": null,
+  "locations": [
+    {
+      "id": "mudskipper-point",
+      "name": "Mudskipper Point",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2982,
+            3113
+          ],
+          [
+            2996,
+            3106
+          ],
+          [
+            3005,
+            3117
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Mogre",
+      "tableNote": "Pins from the Mogre page's location map; 'Mogres can be safespotted', and a strategy image shows a 'safespot for fighting Mogres using a Halberd and/or Cannon'. No amount is given.",
+      "monsterKeys": [
+        "mogre"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Skippy and the Mogres",
+          "questId": "SKIPPY_AND_THE_MOGRES",
+          "state": "FINISHED"
+        },
+        {
+          "type": "item",
+          "name": "Fishing explosive",
+          "itemIds": [
+            6664
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Fishing_explosive",
+      "requirementsNote": "Fishing explosive: 'Attempting to throw a fishing explosive at an ominous fishing spot prior to completing Skippy and the Mogres' fails. Sea mogres (Sailing) are not curated.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-aiq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mogre"
+    }
+  ]
+}

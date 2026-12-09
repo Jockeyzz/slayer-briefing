@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 28,
+  "page": null,
+  "locations": [
+    {
+      "id": "ghorrock-prison-asylum",
+      "name": "Ghorrock Prison (Asylum)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3039,
+            6454
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Duke_Sucellus",
+      "tableNote": "Pin from the boss page's location table (3039,6454, plane 0).",
+      "monsterKeys": [
+        "duke-sucellus#post-quest-awake",
+        "duke-sucellus#awakened-awake"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Duke_Sucellus/Strategies",
+      "routes": [
+        {
+          "methodId": "ring-of-shadows-ghorrock-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "icy-basalt-weiss",
+          "path": [
+            "weiss-salt-mine-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Duke_Sucellus/Strategies",
+      "routesNote": "From Ghorrock Dungeon head north-east to the heavy door into Ghorrock Prison; after the quest it leads straight to the asylum."
+    }
+  ]
+}

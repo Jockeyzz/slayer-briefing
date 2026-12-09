@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "taskId": 102,
+  "page": "Slayer task/Bandits",
+  "locations": [
+    {
+      "id": "bandit-camp",
+      "row": "[[Bandit Camp (Wilderness)]]",
+      "name": "Bandit Camp (Wilderness)",
+      "wilderness": true,
+      "wildernessNote": "Bandit Camp page: 'located within levels 17-24 Wilderness'.",
+      "monsterKeys": [
+        "bandit#level-22",
+        "bandit#level-130",
+        "guard-bandit",
+        "speedy-keith",
+        "donny-the-lad",
+        "black-heather"
+      ],
+      "goodForBursting": "yes",
+      "burstingNote": "Task page: 'able to barrage up to 7 or 8 high level bandits'",
+      "routes": [
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Bandit_Camp_(Wilderness)",
+      "routesNote": "Burning amulet lands at the southern camp entrance; Dareeyak Teleport at the ruins just west; Ferox Enclave is south-east of the camp."
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "monsterKeys": [
+        "bandit#level-130"
+      ],
+      "rowNote": "Task page: one level 130 bandit, 'Not recommended.'",
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave to the level 18 entrance."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "about": "Spell facts the calc spells.json and the wiki infobox_spell bucket do not carry: quest unlocks, required weapons, area of effect, target restrictions. Selected by exact spell name or full-match name pattern. Item names resolve against calc equipment records like equipment-effects.json selectors.",
+  "rules": [
+    {
+      "spells": {"spellbook": "ANCIENT"},
+      "requirements": [{"type": "quest", "quest": "Desert Treasure I", "questId": "DESERT_TREASURE_I", "state": "FINISHED"}],
+      "reason": "Ancient Magicks are unlocked upon completion of Desert Treasure I.",
+      "source": "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+    },
+    {
+      "spells": {"namePattern": ".* (?:Burst|Barrage)"},
+      "multiTarget": true,
+      "reason": "Burst and Barrage spells are a 3x3 AoE around the targeted monster.",
+      "source": "https://oldschool.runescape.wiki/w/Ancient_Magicks"
+    },
+    {
+      "spells": {"spellbook": "ARCEUUS", "exclude": ["Ghostly Grasp", "Inferior Demonbane"]},
+      "requirements": [{"type": "quest", "quest": "A Kingdom Divided", "questId": "A_KINGDOM_DIVIDED", "state": "FINISHED"}],
+      "reason": "With the exception of Ghostly Grasp and Inferior Demonbane, all Arceuus combat spells require completion of A Kingdom Divided.",
+      "source": "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+    },
+    {
+      "spells": {"namePattern": "(?:Inferior|Superior|Dark) Demonbane"},
+      "targetAttribute": "demon",
+      "reason": "Demonbane spells can only be cast on demonic creatures.",
+      "source": "https://oldschool.runescape.wiki/w/Arceuus_spellbook"
+    },
+    {
+      "spells": {"name": "Magic Dart"},
+      "maxHitFormula": "MAGIC_DART",
+      "requiredWeapons": [
+        {"name": "Slayer's staff"}, {"name": "Slayer's staff (e)"}, {"name": "Staff of the Dead"},
+        {"name": "Toxic Staff of the Dead"}, {"name": "Staff of Light"}, {"name": "Staff of Balance"}
+      ],
+      "reason": "Requires a slayer's staff, slayer's staff (e), staff of the dead, toxic staff of the dead, staff of light or staff of balance to be wielded. Max hit floor(M/10)+10 scales with Magic (calc lists 0).",
+      "source": "https://oldschool.runescape.wiki/w/Magic_Dart"
+    },
+    {
+      "spells": {"name": "Iban Blast"},
+      "requiredWeapons": [
+        {"namePattern": "Iban's staff(?: \\([uo]\\))?(?: \\(o\\))?", "excludeVersions": ["Broken"]}
+      ],
+      "requirements": [{"type": "quest", "quest": "Underground Pass", "questId": "UNDERGROUND_PASS", "state": "FINISHED"}],
+      "reason": "The player must be wielding Iban's staff, so must have completed Underground Pass. Each cast consumes a staff charge, so broken (uncharged) staves are excluded.",
+      "source": "https://oldschool.runescape.wiki/w/Iban_Blast"
+    },
+    {
+      "spells": {"name": "Saradomin Strike"},
+      "requiredWeapons": [{"name": "Saradomin staff"}, {"name": "Staff of Light"}],
+      "requirements": [
+        {"type": "quest", "quest": "Mage Arena I", "questId": "MAGE_ARENA_I", "state": "FINISHED"},
+        {"type": "unknown", "note": "usable outside the Mage Arena only after 100 casts inside it"}
+      ],
+      "reason": "Requires Mage Arena I and a Saradomin staff or staff of light; first usable only in the arena until cast 100 times.",
+      "source": "https://oldschool.runescape.wiki/w/Saradomin_Strike"
+    },
+    {
+      "spells": {"name": "Claws of Guthix"},
+      "requiredWeapons": [{"name": "Guthix staff"}, {"name": "Void knight mace", "excludeVersions": ["Broken"]}, {"name": "Staff of Balance"}],
+      "requirements": [
+        {"type": "quest", "quest": "Mage Arena I", "questId": "MAGE_ARENA_I", "state": "FINISHED"},
+        {"type": "unknown", "note": "usable outside the Mage Arena only after 100 casts inside it"}
+      ],
+      "reason": "Requires Mage Arena I and a Guthix staff, void knight mace or staff of balance; first usable only in the arena until cast 100 times.",
+      "source": "https://oldschool.runescape.wiki/w/Claws_of_Guthix"
+    },
+    {
+      "spells": {"name": "Flames of Zamorak"},
+      "requiredWeapons": [
+        {"name": "Zamorak staff"}, {"name": "Staff of the Dead"}, {"name": "Thammaron's sceptre (a)"},
+        {"name": "Accursed sceptre (a)"}, {"name": "Toxic Staff of the Dead"}
+      ],
+      "requirements": [
+        {"type": "quest", "quest": "Mage Arena I", "questId": "MAGE_ARENA_I", "state": "FINISHED"},
+        {"type": "unknown", "note": "usable outside the Mage Arena only after 100 casts inside it"}
+      ],
+      "reason": "Requires Mage Arena I and one of the listed staves; first usable only in the arena until cast 100 times.",
+      "source": "https://oldschool.runescape.wiki/w/Flames_of_Zamorak"
+    }
+  ]
+}

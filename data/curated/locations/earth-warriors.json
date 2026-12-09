@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "taskId": 54,
+  "page": "Slayer task/Earth warriors",
+  "locations": [
+    {
+      "id": "edgeville-dungeon-wilderness",
+      "row": "[[Edgeville Dungeon]] (Wilderness)",
+      "name": "Edgeville Dungeon (Wilderness)",
+      "monsterKeys": [
+        "earth-warrior"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Earth warrior page: 'The chamber in which they are located stretches from level 7 to level 10 Wilderness.'",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "AGILITY",
+          "level": 15,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Monkeybars_(Edgeville_Dungeon)",
+      "requirementsNote": "Task page: 'This area can only be accessed via the monkey bars, requiring level 15 Agility.' The wiki does not say whether the level is boostable; stored as not boostable.",
+      "routes": [
+        {
+          "methodId": "paddewwa-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "routesNote": "Paddewwa Teleport lands inside the dungeon; the monkey bars are on the way to the earth warrior chamber."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 15,
+  "page": null,
+  "locations": [
+    {
+      "id": "scorpion-pit-cave",
+      "name": "Scorpia's cave (Scorpion Pit)",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3233,
+            10341
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Scorpia",
+      "monsterKeys": [
+        "scorpia"
+      ],
+      "routes": [
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [
+            "scorpion-pit-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [
+            "scorpion-pit-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Scorpion_Pit",
+      "routesNote": "Scorpion Pit page: a Wilderness Obelisk to level 50 (modelled as the house obelisk, which needs the hard Wilderness Diary to pick the destination), run west past the Rogues' Castle and the Chaos Elemental; or the Ardougne/Edgeville lever to the Deserted Keep, north through the web (knife or slash weapon), then east. The pit's cave entrances are not mapped, so the routes are not timed."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taskId": 8,
+  "page": "Slayer task/Bats",
+  "locations": [
+    {
+      "id": "slayer-tower-entrance",
+      "row": "[[Slayer Tower]] entrance",
+      "name": "Slayer Tower entrance",
+      "monsterKeys": [
+        "bat"
+      ],
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower"
+    },
+    {
+      "id": "haunted-woods",
+      "row": "[[Haunted Woods]]",
+      "name": "Haunted Woods",
+      "monsterKeys": [
+        "bat"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Haunted_Woods"
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon",
+      "monsterKeys": [
+        "giant-bat#normal"
+      ],
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    }
+  ]
+}

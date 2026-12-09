@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 27,
+  "page": null,
+  "locations": [
+    {
+      "id": "stranglewood-ritual-site",
+      "name": "The Stranglewood (Ritual Site)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1128,
+            3417
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Vardorvis",
+      "tableNote": "Pin from the boss page's location table (1128,3417, plane 0).",
+      "monsterKeys": [
+        "vardorvis#post-quest",
+        "vardorvis#awakened"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Vardorvis/Strategies",
+      "routes": [
+        {
+          "methodId": "ring-of-shadows-the-stranglewood",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-bls",
+          "path": [
+            "stranglewood-rowboat-kebos"
+          ],
+          "then": "walk",
+          "transitions": 2,
+          "enterAt": "stranglewood-rowboat-stranglewood"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vardorvis/Strategies",
+      "routesNote": "The Ritual Site is reached by climbing over rocks (one transition); a shortcut north-west of the temple is unlocked after reaching the site once. The walk runs past Strangled monsters."
+    }
+  ]
+}

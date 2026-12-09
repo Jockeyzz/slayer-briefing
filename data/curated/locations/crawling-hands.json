@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "taskId": 39,
+  "page": "Slayer task/Crawling Hands",
+  "locations": [
+    {
+      "id": "slayer-tower-floor-0",
+      "row": "[[Slayer Tower]] ({{FloorNumber|uk=0}})",
+      "name": "Slayer Tower, ground floor",
+      "monsterKeys": [
+        "crawling-hand#level-8-1",
+        "crawling-hand#level-8-2",
+        "crawling-hand#level-8-3",
+        "crawling-hand#level-8-4",
+        "crawling-hand#level-12-1",
+        "crawling-hand#level-12-2"
+      ],
+      "monsterKeysNote": "Matched by the map's 'levels = 8, 12'; the wiki does not say which level-8 versions spawn here.",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower"
+    }
+  ]
+}

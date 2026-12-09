@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 14,
+  "page": null,
+  "locations": [
+    {
+      "id": "ruins-west",
+      "name": "Ruins (west)",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2977,
+            3702
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Crazy_archaeologist",
+      "monsterKeys": [
+        "crazy-archaeologist"
+      ],
+      "routes": [
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "cemetery-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Crazy_archaeologist",
+      "flags": {
+        "multiCombat": {
+          "value": "no",
+          "source": "https://oldschool.runescape.wiki/w/Crazy_archaeologist",
+          "quote": "The crazy archaeologist is located in single-way combat"
+        }
+      }
+    }
+  ]
+}

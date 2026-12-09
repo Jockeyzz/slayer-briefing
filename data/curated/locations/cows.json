@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "taskId": 6,
+  "page": "Slayer task/Cows",
+  "locations": [
+    {
+      "id": "lumbridge-cow-field",
+      "row": "[[Lumbridge cow field]]",
+      "name": "Lumbridge cow field",
+      "monsterKeys": [
+        "cow#1",
+        "cow#2",
+        "cow#3"
+      ],
+      "routes": [
+        {
+          "methodId": "lumbridge-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lumbridge-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-lumbridge",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lumbridge",
+      "routesNote": "The cow field page names only the cowbell amulet (not modelled); the Lumbridge page lists Lumbridge Teleport to the castle courtyard."
+    },
+    {
+      "id": "crafting-guild",
+      "row": "[[Crafting Guild]]",
+      "name": "Crafting Guild cow pen",
+      "monsterKeys": [
+        "cow#1",
+        "cow#2",
+        "cow#3"
+      ],
+      "rowNote": "Crafting Guild page: the pen borders the guild's west side and 'Entry to the guild is not required to access it.'",
+      "routes": [
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Crafting_Guild"
+    }
+  ]
+}

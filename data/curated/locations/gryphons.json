@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "taskId": 128,
+  "page": "Slayer task/Gryphons",
+  "locations": [
+    {
+      "id": "gryphon-caves-west",
+      "row": "[[Gryphon Caves|Western gryphon dungeon]]",
+      "name": "Gryphon Caves (north-west)",
+      "monsterKeys": [
+        "gryphon"
+      ],
+      "taskOnly": false,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Troubled Tortugans",
+          "questId": "TROUBLED_TORTUGANS",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/The_Great_Conch",
+      "requirementsNote": "Starting Troubled Tortugans is required to access the Great Conch.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-cjq",
+          "path": [
+            "gryphon-caves-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Gryphon_Caves"
+    },
+    {
+      "id": "gryphon-caves-east",
+      "row": "[[Gryphon Caves#Task-only|Eastern gryphon dungeon]]",
+      "name": "Gryphon Caves (south-east, task-only)",
+      "monsterKeys": [
+        "gryphon"
+      ],
+      "taskOnly": true,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Troubled Tortugans",
+          "questId": "TROUBLED_TORTUGANS",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/The_Great_Conch",
+      "requirementsNote": "Starting Troubled Tortugans is required to access the Great Conch.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-cjq",
+          "path": [
+            "gryphon-caves-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Gryphon_Caves"
+    }
+  ]
+}

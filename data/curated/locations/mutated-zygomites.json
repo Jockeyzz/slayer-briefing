@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "taskId": 74,
+  "page": "Slayer task/Zygomites",
+  "locations": [
+    {
+      "id": "zanaris-cosmic-altar",
+      "row": "[[Zanaris]] near the [[Cosmic Altar]]",
+      "name": "Zanaris, near the Cosmic Altar",
+      "konarAreaId": 36,
+      "monsterKeys": [
+        "zygomite#level-74",
+        "zygomite#level-86"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Lost City",
+          "questId": "LOST_CITY",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Zanaris",
+      "requirementsNote": "A fungicide spray must deliver the final blow (task page).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-bks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Zanaris"
+    },
+    {
+      "id": "zanaris-furnace",
+      "row": "East of the furnace in [[Zanaris]]",
+      "name": "Zanaris, east of the furnace",
+      "konarAreaId": 36,
+      "monsterKeys": [
+        "zygomite#level-74",
+        "zygomite#level-86"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Lost City",
+          "questId": "LOST_CITY",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Zanaris",
+      "routes": [
+        {
+          "methodId": "fairy-ring-bks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Zanaris"
+    },
+    {
+      "id": "mushroom-forest",
+      "row": "[[Mushroom Forest]] on [[Fossil Island]]",
+      "name": "Mushroom Forest, Fossil Island",
+      "konarAreaId": 32,
+      "monsterKeys": [
+        "ancient-zygomite"
+      ],
+      "routes": [
+        {
+          "methodId": "digsite-pendant-fossil-island",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mushroom_Forest",
+      "routesNote": "Mushroom Forest page: digsite pendant to the House on the Hill, then the magic mushtree (needs the forest mushtree unlocked); the estimate walks instead and counts leaving the house's upper floor as one transition."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "taskId": 89,
+  "page": "Slayer task/Spiritual creatures",
+  "locations": [
+    {
+      "id": "god-wars-dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "name": "God Wars Dungeon",
+      "monsterKeys": [
+        "spiritual-mage#armadyl",
+        "spiritual-mage#bandos",
+        "spiritual-mage#saradomin",
+        "spiritual-mage#zamorak",
+        "spiritual-ranger#armadyl",
+        "spiritual-ranger#bandos",
+        "spiritual-ranger#saradomin",
+        "spiritual-ranger#zamorak",
+        "spiritual-warrior#armadyl",
+        "spiritual-warrior#bandos",
+        "spiritual-warrior#saradomin",
+        "spiritual-warrior#zamorak"
+      ],
+      "rowNote": "The page has a second God Wars Dungeon row (Ancient Prison, Zaros variants); the parser matches the first, the main dungeon.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "routesNote": "From Trollheim go down the mountain and north to the entrance; Ghommal's hilt teleports to the entrance itself."
+    },
+    {
+      "id": "wilderness-god-wars-dungeon",
+      "row": "[[Wilderness God Wars Dungeon]]",
+      "name": "Wilderness God Wars Dungeon",
+      "wilderness": true,
+      "wildernessNote": "Level 28 Wilderness (the whole dungeon counts as the Wilderness)",
+      "monsterKeys": [
+        "spiritual-mage#armadyl",
+        "spiritual-mage#bandos",
+        "spiritual-mage#saradomin",
+        "spiritual-mage#zamorak",
+        "spiritual-ranger#armadyl",
+        "spiritual-ranger#bandos",
+        "spiritual-ranger#saradomin",
+        "spiritual-ranger#zamorak",
+        "spiritual-warrior#armadyl",
+        "spiritual-warrior#bandos",
+        "spiritual-warrior#saradomin",
+        "spiritual-warrior#zamorak"
+      ],
+      "monsterKeysNote": "Task page rows: 'Main (Armadyl, Bandos, Saradomin, Zamorak) variants'; the Zaros variants are only in the Ancient Prison.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "STRENGTH",
+              "level": 60,
+              "boostable": true
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 60,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "requirementsNote": "Past the entrance cavern, a boulder (60 Strength) or a jutting wall (60 Agility) leads to the main cavern; temporary boosts can be used. Monsters are aggressive unless an item of their god is worn.",
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "cemetery-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "routesNote": "Cemetery Teleport: run east; Dareeyak Teleport: Ruins (west), level 23; burning amulet: Bandit Camp, run west then north; or run from the Ferox Enclave. Transitions: the cave entrance and the crevice behind the boulder/jutting wall. The Trollheim Agility shortcut (64 Agility), Wilderness obelisks and the Revenant cave teleport are not modelled."
+    }
+  ]
+}

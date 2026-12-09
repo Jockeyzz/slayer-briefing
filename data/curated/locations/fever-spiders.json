@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taskId": 69,
+  "page": null,
+  "locations": [
+    {
+      "id": "braindeath-island",
+      "name": "Braindeath Island brewery basement",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2140,
+            5093
+          ],
+          [
+            2142,
+            5097
+          ],
+          [
+            2142,
+            5103
+          ],
+          [
+            2143,
+            5094
+          ],
+          [
+            2146,
+            5098
+          ],
+          [
+            2148,
+            5103
+          ],
+          [
+            2151,
+            5094
+          ],
+          [
+            2154,
+            5101
+          ],
+          [
+            2157,
+            5098
+          ],
+          [
+            2159,
+            5104
+          ],
+          [
+            2160,
+            5094
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Fever_spider",
+      "tableNote": "Pins from the Fever spider page's location map; 'many suitable safespots exist'. No amount is given.",
+      "monsterKeys": [
+        "fever-spider"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Rum Deal",
+          "questId": "RUM_DEAL",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Braindeath_Island",
+      "requirementsNote": "The island 'can only be accessed after starting Rum Deal'. Slayer gloves are needed when being hit (Fever spider page).",
+      "routes": [
+        {
+          "methodId": "ectophial-ectofuntus",
+          "path": [
+            "pirate-pete-port-phasmatys"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Braindeath_Island",
+      "routesNote": "Talk to Pirate Pete on the dock north-east of Port Phasmatys; the ectophial is the quickest way there."
+    }
+  ]
+}

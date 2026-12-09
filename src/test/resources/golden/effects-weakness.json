@@ -1,0 +1,453 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9799186737566469,
+    "attackRoll": 15984,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 7.846015503480093,
+    "maxHit": 48,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "fire-giant#level-86",
+   "name": "water-surge-fire-giant-100",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.852157304307936,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "fire-giant#level-86",
+   "name": "fire-surge-fire-giant-none",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9741816134480817,
+    "attackRoll": 12432,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.9097155419716345,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "fire-giant#level-86",
+   "name": "water-bolt-fire-giant-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Water Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9799186737566469,
+    "attackRoll": 15984,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 7.846015503480093,
+    "maxHit": 48,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "ice-giant#1",
+   "name": "fire-surge-ice-giant-100",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9741816134480817,
+    "attackRoll": 12432,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.616919236125239,
+    "maxHit": 16,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "ice-giant#1",
+   "name": "fire-strike-ice-giant-low",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Fire Strike",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1381
+   },
+   "expected": {
+    "accuracy": 0.9723013202174475,
+    "attackRoll": 11588,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 5.518967493805703,
+    "maxHit": 34,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "aviansie#level-131",
+   "name": "wind-surge-aviansie-45",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Wind Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1385
+   },
+   "expected": {
+    "accuracy": 0.5767787138210025,
+    "attackRoll": 11988,
+    "attackSpeed": 5,
+    "defenceRoll": 10146,
+    "dps": 3.4658684875550336,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "wyrm#idle",
+   "name": "earth-surge-wyrm-50",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Earth Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9757797837161498,
+    "attackRoll": 11188,
+    "attackSpeed": 5,
+    "defenceRoll": 540,
+    "dps": 5.37635527890663,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "greater-demon#level-100",
+   "name": "water-surge-greater-demon-40",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4675
+   },
+   "expected": {
+    "accuracy": 0.9623813430212118,
+    "attackRoll": 8532,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.822254901590158,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "fire-giant#level-86",
+   "name": "ice-barrage-fire-giant-ancient",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Ice Barrage",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 11905
+   },
+   "expected": {
+    "accuracy": 0.9630652399033482,
+    "attackRoll": 8690,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 5.6317177103543505,
+    "maxHit": 28,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "fire-giant#level-86",
+   "name": "trident-fire-giant-powered",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9489677361694522,
+    "attackRoll": 11188,
+    "attackSpeed": 5,
+    "defenceRoll": 1140,
+    "dps": 5.22862615418855,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "kalphite-soldier#kalphite-lair",
+   "name": "fire-surge-kalphite-40",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1385
+   },
+   "expected": {
+    "accuracy": 0.9617492850333651,
+    "attackRoll": 8391,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.3393211789005415,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "weakness",
+   "monster": "skeleton#level-21-1",
+   "name": "earth-wave-skeleton-35-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Earth Wave",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

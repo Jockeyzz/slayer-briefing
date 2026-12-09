@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "taskId": 55,
+  "page": null,
+  "locations": [
+    {
+      "id": "zanaris",
+      "name": "Zanaris",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2381,
+            4425
+          ],
+          [
+            2382,
+            4421
+          ],
+          [
+            2382,
+            4429
+          ],
+          [
+            2386,
+            4419
+          ],
+          [
+            2388,
+            4428
+          ],
+          [
+            2389,
+            4422
+          ]
+        ],
+        "amount": 6,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Otherworldly_being",
+      "monsterKeys": [
+        "otherworldly-being"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Lost City",
+          "questId": "LOST_CITY",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Zanaris",
+      "routes": [
+        {
+          "methodId": "fairy-ring-bks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Zanaris",
+      "routesNote": "Zanaris page: 'The fairy ring code for the main portal in Zanaris is BKS.' The beings are south of the bank."
+    }
+  ]
+}

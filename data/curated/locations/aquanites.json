@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taskId": 129,
+  "page": null,
+  "locations": [
+    {
+      "id": "ynysdail-cavern",
+      "name": "Ynysdail Cavern",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2248,
+            9862
+          ],
+          [
+            2249,
+            9837
+          ],
+          [
+            2251,
+            9852
+          ],
+          [
+            2251,
+            9859
+          ],
+          [
+            2253,
+            9835
+          ],
+          [
+            2253,
+            9841
+          ],
+          [
+            2253,
+            9863
+          ],
+          [
+            2255,
+            9846
+          ],
+          [
+            2261,
+            9845
+          ],
+          [
+            2262,
+            9852
+          ],
+          [
+            2266,
+            9842
+          ],
+          [
+            2268,
+            9848
+          ],
+          [
+            2279,
+            9872
+          ],
+          [
+            2281,
+            9867
+          ],
+          [
+            2283,
+            9861
+          ],
+          [
+            2285,
+            9865
+          ]
+        ],
+        "amount": 16,
+        "multiCombat": "no",
+        "cannon": "no",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ynysdail_Cavern",
+      "tableNote": "Pins (16) from the Aquanite page's location line; 'The entire dungeon is a single-combat zone and Dwarf multicannons cannot be set' (Ynysdail Cavern); 'they can be safespotted with a 9 or 10 tile attack range' (Slayer task/Aquanites).",
+      "monsterKeys": [
+        "aquanite#lure",
+        "aquanite#no-lure"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 73,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "The Ynysdail rowboat must have been built (70 Construction, after first sailing there with an adamant keel or better) to use the Gwenith rowboat; otherwise the island is reached by sailing."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ynysdail",
+      "requirementsNote": "Ynysdail 'requires 73 Sailing (not boostable) to moor onto' and a boat with an adamant keel or better; the rowboat from Gwenith also needs Song of the Elves.",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-prifddinas",
+          "path": [
+            "prifddinas-north-exit",
+            "ynysdail-cavern-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ynysdail",
+      "routesNote": "Teleport to Prifddinas, exit north towards Gwenith and take the rowboat to Ynysdail, then the cave entrance. The sailing routes (Piscatoris, Port Roberts, Port Piscarilius, Civitas) cannot be expressed as routes."
+    }
+  ]
+}

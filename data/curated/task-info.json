@@ -1,0 +1,2808 @@
+{
+  "schemaVersion": 1,
+  "_comment": "Per-task items and tips. Regular tasks: the 'Required Items' column of Slayer task#List of assignments; boss sub-tasks: each boss page. Selectors resolve to cache item ids in datagen (taskinfo.py). See tools/datagen/README.md.",
+  "supplies": [
+    {
+      "id": "antipoison",
+      "label": "Antipoison",
+      "reason": "Cures poison",
+      "items": [
+        {
+          "namePattern": "Antipoison\\(\\d\\)"
+        },
+        {
+          "namePattern": "Antipoison mix\\(\\d\\)"
+        },
+        {
+          "namePattern": "Superantipoison\\(\\d\\)"
+        },
+        {
+          "namePattern": "Sanfew serum\\(\\d\\)"
+        },
+        {
+          "namePattern": "Antidote\\+\\+?\\(\\d\\)"
+        },
+        {
+          "namePattern": "Anti-venom\\+?\\(\\d\\)"
+        },
+        {
+          "namePattern": "Extended anti-venom\\+\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Poison#Curing_poison"
+    },
+    {
+      "id": "antivenom",
+      "label": "Anti-venom",
+      "reason": "Cures venom (an antipoison only turns venom into poison)",
+      "items": [
+        {
+          "namePattern": "Anti-venom\\+?\\(\\d\\)"
+        },
+        {
+          "namePattern": "Extended anti-venom\\+\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Venom"
+    },
+    {
+      "id": "poison-immunity",
+      "label": "Serpentine helm",
+      "reason": "Immune to poison and venom while worn",
+      "items": [
+        {
+          "namePattern": "Serpentine helm"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Serpentine_helm"
+    },
+    {
+      "id": "cannon-base",
+      "label": "Cannon base",
+      "reason": "Dwarf multicannon part",
+      "items": [
+        {
+          "name": "Cannon base"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Dwarf_multicannon"
+    },
+    {
+      "id": "cannon-stand",
+      "label": "Cannon stand",
+      "reason": "Dwarf multicannon part",
+      "items": [
+        {
+          "name": "Cannon stand"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Dwarf_multicannon"
+    },
+    {
+      "id": "cannon-barrels",
+      "label": "Cannon barrels",
+      "reason": "Dwarf multicannon part",
+      "items": [
+        {
+          "name": "Cannon barrels"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Dwarf_multicannon"
+    },
+    {
+      "id": "cannon-furnace",
+      "label": "Cannon furnace",
+      "reason": "Dwarf multicannon part",
+      "items": [
+        {
+          "name": "Cannon furnace"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Dwarf_multicannon"
+    },
+    {
+      "id": "cannonballs",
+      "label": "Cannonballs",
+      "reason": "Cannon ammunition",
+      "items": [
+        {
+          "name": "Steel cannonball"
+        },
+        {
+          "name": "Granite cannonball"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Dwarf_multicannon"
+    },
+    {
+      "id": "cannon-quest",
+      "label": "Dwarf Cannon",
+      "reason": "Needed to set up a cannon",
+      "items": [],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dwarf Cannon",
+          "questId": "DWARF_CANNON",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Dwarf_multicannon"
+    },
+    {
+      "id": "prayer-restore",
+      "label": "Prayer potion",
+      "reason": "Restores prayer points",
+      "items": [
+        {
+          "namePattern": "Prayer potion\\(\\d\\)"
+        },
+        {
+          "namePattern": "Super restore\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Prayer_potion"
+    },
+    {
+      "id": "potion-attack",
+      "label": "Attack potion",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Attack potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Attack_potion"
+    },
+    {
+      "id": "potion-strength",
+      "label": "Strength potion",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Strength potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Strength_potion"
+    },
+    {
+      "id": "potion-super-attack",
+      "label": "Super attack",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Super attack\\(\\d\\)"
+        },
+        {
+          "namePattern": "Divine super attack potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Super_attack"
+    },
+    {
+      "id": "potion-super-strength",
+      "label": "Super strength",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Super strength\\(\\d\\)"
+        },
+        {
+          "namePattern": "Divine super strength potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Super_strength"
+    },
+    {
+      "id": "potion-super-combat",
+      "label": "Super combat potion",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Super combat potion\\(\\d\\)"
+        },
+        {
+          "namePattern": "Divine super combat potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Super_combat_potion"
+    },
+    {
+      "id": "potion-ranging",
+      "label": "Ranging potion",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Ranging potion\\(\\d\\)"
+        },
+        {
+          "namePattern": "Divine ranging potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Ranging_potion"
+    },
+    {
+      "id": "potion-magic",
+      "label": "Magic potion",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "namePattern": "Magic potion\\(\\d\\)"
+        },
+        {
+          "namePattern": "Divine magic potion\\(\\d\\)"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Magic_potion"
+    },
+    {
+      "id": "imbued-heart",
+      "label": "Imbued heart",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "name": "Imbued heart"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Imbued_heart"
+    },
+    {
+      "id": "saturated-heart",
+      "label": "Saturated heart",
+      "reason": "The DPS shown assumes it (Combat assumptions in the config)",
+      "items": [
+        {
+          "name": "Saturated heart"
+        }
+      ],
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Saturated_heart"
+    }
+  ],
+  "tasks": [
+    {
+      "taskId": 1,
+      "bossSublistId": null,
+      "name": "Monkeys",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 2,
+      "bossSublistId": null,
+      "name": "Goblins",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 3,
+      "bossSublistId": null,
+      "name": "Rats",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 4,
+      "bossSublistId": null,
+      "name": "Spiders",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 5,
+      "bossSublistId": null,
+      "name": "Birds",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 6,
+      "bossSublistId": null,
+      "name": "Cows",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 7,
+      "bossSublistId": null,
+      "name": "Scorpions",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 8,
+      "bossSublistId": null,
+      "name": "Bats",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 9,
+      "bossSublistId": null,
+      "name": "Wolves",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 10,
+      "bossSublistId": null,
+      "name": "Zombies",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": [
+        {
+          "text": "Zogres and skogres take a quarter of normal damage; brutal arrows deal full damage and Crumble Undead half.",
+          "source": "https://oldschool.runescape.wiki/w/Zogre"
+        }
+      ]
+    },
+    {
+      "taskId": 11,
+      "bossSublistId": null,
+      "name": "Skeletons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 12,
+      "bossSublistId": null,
+      "name": "Ghosts",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 13,
+      "bossSublistId": null,
+      "name": "Bears",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 14,
+      "bossSublistId": null,
+      "name": "Hill Giants",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 15,
+      "bossSublistId": null,
+      "name": "Ice Giants",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 16,
+      "bossSublistId": null,
+      "name": "Fire Giants",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 17,
+      "bossSublistId": null,
+      "name": "Moss Giants",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 18,
+      "bossSublistId": null,
+      "name": "Trolls",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 19,
+      "bossSublistId": null,
+      "name": "Ice Warriors",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 20,
+      "bossSublistId": null,
+      "name": "Ogres",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": [
+        {
+          "text": "Zogres and skogres take a quarter of normal damage; brutal arrows deal full damage and Crumble Undead half.",
+          "source": "https://oldschool.runescape.wiki/w/Zogre"
+        }
+      ]
+    },
+    {
+      "taskId": 21,
+      "bossSublistId": null,
+      "name": "Hobgoblins",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 22,
+      "bossSublistId": null,
+      "name": "Dogs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 23,
+      "bossSublistId": null,
+      "name": "Ghouls",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 24,
+      "bossSublistId": null,
+      "name": "Green Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection (not needed for baby dragons)",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "monsterKeys": [
+            "brutal-green-dragon",
+            "green-dragon#level-79",
+            "green-dragon#level-88"
+          ]
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 25,
+      "bossSublistId": null,
+      "name": "Blue Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection (not needed for baby dragons)",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "monsterKeys": [
+            "blue-dragon#1",
+            "blue-dragon#2",
+            "blue-dragon#3",
+            "blue-dragon#4",
+            "blue-dragon#5",
+            "blue-dragon#ruins-of-tapoyauik-1",
+            "blue-dragon#ruins-of-tapoyauik-2",
+            "blue-dragon#task-only-1",
+            "blue-dragon#task-only-2",
+            "blue-dragon#task-only-3",
+            "blue-dragon#task-only-4",
+            "blue-dragon#task-only-5",
+            "brutal-blue-dragon#catacombs-of-kourend",
+            "brutal-blue-dragon#ruins-of-tapoyauik",
+            "vorkath#post-quest"
+          ]
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 26,
+      "bossSublistId": null,
+      "name": "Red Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection (not needed for baby dragons)",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "monsterKeys": [
+            "brutal-red-dragon",
+            "red-dragon#1",
+            "red-dragon#2",
+            "red-dragon#3",
+            "red-dragon#4",
+            "red-dragon#5"
+          ]
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 27,
+      "bossSublistId": null,
+      "name": "Black Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection (not needed for baby dragons)",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "monsterKeys": [
+            "black-dragon#level-227",
+            "black-dragon#level-247",
+            "brutal-black-dragon",
+            "king-black-dragon"
+          ]
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 28,
+      "bossSublistId": null,
+      "name": "Lesser Demons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 29,
+      "bossSublistId": null,
+      "name": "Greater Demons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": [
+        {
+          "text": "Tormented demons' fire shield cuts damage from weapons that are not demonbane.",
+          "source": "https://oldschool.runescape.wiki/w/Tormented_Demon"
+        }
+      ]
+    },
+    {
+      "taskId": 30,
+      "bossSublistId": null,
+      "name": "Black Demons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 31,
+      "bossSublistId": null,
+      "name": "Hellhounds",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 32,
+      "bossSublistId": null,
+      "name": "Shadow warriors",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 33,
+      "bossSublistId": null,
+      "name": "Werewolves",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 34,
+      "bossSublistId": null,
+      "name": "Vampyres",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "vampyre-weapons",
+          "role": "WEAPON",
+          "label": "Efaritay's aid, silver weapons or flails",
+          "reason": "Tier 2 vampyres need silver weapons (or Efaritay's aid); tier 3 need an Ivandis flail or better",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Efaritay's aid"
+            },
+            {
+              "name": "Silver sickle"
+            },
+            {
+              "name": "Silver sickle (b)"
+            },
+            {
+              "name": "Blisterwood sickle"
+            },
+            {
+              "name": "Ivandis flail"
+            },
+            {
+              "name": "Blisterwood flail"
+            },
+            {
+              "name": "Hallowed flail"
+            },
+            {
+              "name": "Sunspear"
+            },
+            {
+              "name": "Blisterwood stake"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 35,
+      "bossSublistId": null,
+      "name": "Dagannoth",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 36,
+      "bossSublistId": null,
+      "name": "Turoth",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "leaf-bladed",
+          "role": "WEAPON",
+          "label": "Leaf-bladed weapon, broad ammo or Magic Dart",
+          "reason": "Only these can damage them",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Leaf-bladed spear"
+            },
+            {
+              "name": "Leaf-bladed sword"
+            },
+            {
+              "name": "Leaf-bladed battleaxe"
+            },
+            {
+              "name": "Broad arrows"
+            },
+            {
+              "name": "Broad bolts"
+            },
+            {
+              "name": "Amethyst broad bolts"
+            },
+            {
+              "namePattern": "Slayer's staff( \\(e\\))?"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": [
+        {
+          "text": "A cannon cannot damage them.",
+          "source": "https://oldschool.runescape.wiki/w/Turoth"
+        }
+      ]
+    },
+    {
+      "taskId": 37,
+      "bossSublistId": null,
+      "name": "Cave Crawlers",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 38,
+      "bossSublistId": null,
+      "name": "Banshees",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "earmuffs",
+          "role": "PROTECTION",
+          "label": "Earmuffs or slayer helmet",
+          "reason": "Protects against their screams",
+          "worn": [
+            {
+              "name": "Earmuffs"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 39,
+      "bossSublistId": null,
+      "name": "Crawling Hands",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 40,
+      "bossSublistId": null,
+      "name": "Infernal Mages",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 41,
+      "bossSublistId": null,
+      "name": "Aberrant Spectres",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "nose-peg",
+          "role": "PROTECTION",
+          "label": "Nose peg or slayer helmet",
+          "reason": "Protects against their stench",
+          "worn": [
+            {
+              "name": "Nose peg"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 42,
+      "bossSublistId": null,
+      "name": "Abyssal Demons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 43,
+      "bossSublistId": null,
+      "name": "Basilisks",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "mirror-shield",
+          "role": "PROTECTION",
+          "label": "Mirror shield or V's shield",
+          "reason": "Protects against their gaze",
+          "worn": [
+            {
+              "name": "Mirror shield"
+            },
+            {
+              "name": "V's shield"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 44,
+      "bossSublistId": null,
+      "name": "Cockatrice",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "mirror-shield",
+          "role": "PROTECTION",
+          "label": "Mirror shield or V's shield",
+          "reason": "Protects against their gaze",
+          "worn": [
+            {
+              "name": "Mirror shield"
+            },
+            {
+              "name": "V's shield"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 45,
+      "bossSublistId": null,
+      "name": "Kurask",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "leaf-bladed",
+          "role": "WEAPON",
+          "label": "Leaf-bladed weapon, broad ammo or Magic Dart",
+          "reason": "Only these can damage them",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Leaf-bladed spear"
+            },
+            {
+              "name": "Leaf-bladed sword"
+            },
+            {
+              "name": "Leaf-bladed battleaxe"
+            },
+            {
+              "name": "Broad arrows"
+            },
+            {
+              "name": "Broad bolts"
+            },
+            {
+              "name": "Amethyst broad bolts"
+            },
+            {
+              "namePattern": "Slayer's staff( \\(e\\))?"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": [
+        {
+          "text": "A cannon cannot damage them.",
+          "source": "https://oldschool.runescape.wiki/w/Kurask"
+        }
+      ]
+    },
+    {
+      "taskId": 46,
+      "bossSublistId": null,
+      "name": "Gargoyles",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "rock-hammer",
+          "role": "FINISHING",
+          "label": "Rock hammer",
+          "reason": "Smashes a gargoyle at low health",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Rock hammer"
+            },
+            {
+              "name": "Rock thrownhammer"
+            },
+            {
+              "name": "Granite hammer"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "autoUnlock": "slayer_rewards_autokill_gargoyles"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 47,
+      "bossSublistId": null,
+      "name": "Pyrefiends",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 48,
+      "bossSublistId": null,
+      "name": "Bloodveld",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 49,
+      "bossSublistId": null,
+      "name": "Dust Devils",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "facemask",
+          "role": "PROTECTION",
+          "label": "Facemask or slayer helmet",
+          "reason": "Protects against their dust",
+          "worn": [
+            {
+              "name": "Facemask"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 50,
+      "bossSublistId": null,
+      "name": "Jellies",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 51,
+      "bossSublistId": null,
+      "name": "Rockslugs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "bag-of-salt",
+          "role": "FINISHING",
+          "label": "Bag of salt",
+          "reason": "Finishes off a rockslug at low health (a brine sabre does too)",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Bag of salt"
+            },
+            {
+              "name": "Brine sabre"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "autoUnlock": "slayer_rewards_autokill_rockslugs",
+          "quantity": "1 per kill"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 52,
+      "bossSublistId": null,
+      "name": "Nechryael",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 53,
+      "bossSublistId": null,
+      "name": "Kalphites",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 54,
+      "bossSublistId": null,
+      "name": "Earth Warriors",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 55,
+      "bossSublistId": null,
+      "name": "Otherworldly Beings",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 56,
+      "bossSublistId": null,
+      "name": "Elves",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 57,
+      "bossSublistId": null,
+      "name": "Dwarves",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 61,
+      "bossSublistId": null,
+      "name": "Wall Beasts",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "spiny-helmet",
+          "role": "PROTECTION",
+          "label": "Spiny helmet or slayer helmet",
+          "reason": "Protects against their grab",
+          "worn": [
+            {
+              "name": "Spiny helmet"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 62,
+      "bossSublistId": null,
+      "name": "Cave Slimes",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 63,
+      "bossSublistId": null,
+      "name": "Cave Bugs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 64,
+      "bossSublistId": null,
+      "name": "Shades",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 65,
+      "bossSublistId": null,
+      "name": "Crocodiles",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 66,
+      "bossSublistId": null,
+      "name": "Dark Beasts",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 67,
+      "bossSublistId": null,
+      "name": "Mogres",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "fishing-explosive",
+          "role": "ACCESS",
+          "label": "Fishing explosive",
+          "reason": "Lures mogres out of the water (not needed for swimming mogres)",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Fishing explosive"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "monsterKeys": [
+            "mogre"
+          ],
+          "quantity": "1 per kill"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 68,
+      "bossSublistId": null,
+      "name": "Lizards",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "ice-cooler",
+          "role": "FINISHING",
+          "label": "Ice cooler",
+          "reason": "Finishes off desert lizards at low health",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Ice cooler"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "autoUnlock": "slayer_rewards_autokill_desertlizards",
+          "monsterKeys": [
+            "desert-lizard#green",
+            "desert-lizard#orange",
+            "desert-lizard#yellow",
+            "lizard",
+            "small-lizard#green",
+            "small-lizard#orange"
+          ],
+          "quantity": "1 per kill"
+        },
+        {
+          "id": "karuulm-boots",
+          "role": "PROTECTION",
+          "label": "Boots of stone (or brimstone, granite)",
+          "reason": "Protects from the hot floor where sulphur lizards live",
+          "worn": [
+            {
+              "name": "Boots of stone"
+            },
+            {
+              "name": "Boots of Brimstone"
+            },
+            {
+              "name": "Granite boots"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "exemptBy": {
+            "type": "diary",
+            "region": "KOUREND",
+            "tier": "ELITE"
+          },
+          "monsterKeys": [
+            "sulphur-lizard"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 69,
+      "bossSublistId": null,
+      "name": "Fever Spiders",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "slayer-gloves",
+          "role": "PROTECTION",
+          "label": "Slayer gloves",
+          "reason": "Protects against their disease",
+          "worn": [
+            {
+              "name": "Slayer gloves"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 70,
+      "bossSublistId": null,
+      "name": "Harpie Bug Swarms",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "bug-lantern",
+          "role": "ACCESS",
+          "label": "Lit bug lantern",
+          "reason": "Needed to harm them; wear it in the shield slot",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Lit bug lantern"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 71,
+      "bossSublistId": null,
+      "name": "Sea Snakes",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 72,
+      "bossSublistId": null,
+      "name": "Skeletal Wyverns",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "wyvern-shield",
+          "role": "PROTECTION",
+          "label": "Elemental, mind or dragonfire shield",
+          "reason": "Reduces their icy breath",
+          "worn": [
+            {
+              "name": "Elemental shield"
+            },
+            {
+              "name": "Mind shield"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 73,
+      "bossSublistId": null,
+      "name": "Killerwatts",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "insulated-boots",
+          "role": "PROTECTION",
+          "label": "Insulated boots",
+          "reason": "Protects against their electric attack",
+          "worn": [
+            {
+              "name": "Insulated boots"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 74,
+      "bossSublistId": null,
+      "name": "Mutated Zygomites",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "fungicide-spray",
+          "role": "FINISHING",
+          "label": "Fungicide spray",
+          "reason": "Finishes off a zygomite at low health; refill with fungicide",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Fungicide spray (\\d+)"
+            },
+            {
+              "name": "Fungicide"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "autoUnlock": "slayer_rewards_autokill_zygomites"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 75,
+      "bossSublistId": null,
+      "name": "Icefiends",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 76,
+      "bossSublistId": null,
+      "name": "Minotaurs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 77,
+      "bossSublistId": null,
+      "name": "Fleshcrawlers",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 78,
+      "bossSublistId": null,
+      "name": "Catablepon",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 79,
+      "bossSublistId": null,
+      "name": "Ankou",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 80,
+      "bossSublistId": null,
+      "name": "Cave Horrors",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "witchwood-icon",
+          "role": "RECOMMENDED",
+          "label": "Witchwood icon",
+          "reason": "Protects against their howl",
+          "worn": [
+            {
+              "name": "Witchwood icon"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Cave_horror"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 81,
+      "bossSublistId": null,
+      "name": "Jungle Horrors",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 83,
+      "bossSublistId": null,
+      "name": "Suqahs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 84,
+      "bossSublistId": null,
+      "name": "Brine Rats",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "spade",
+          "role": "ACCESS",
+          "label": "Spade",
+          "reason": "Dig into the cave",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Spade"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 85,
+      "bossSublistId": null,
+      "name": "Scabarites",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 86,
+      "bossSublistId": null,
+      "name": "Terror Dogs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 87,
+      "bossSublistId": null,
+      "name": "Molanisks",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "slayer-bell",
+          "role": "ACCESS",
+          "label": "Slayer bell",
+          "reason": "Lures molanisks",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Slayer bell"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 88,
+      "bossSublistId": null,
+      "name": "Waterfiends",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 89,
+      "bossSublistId": null,
+      "name": "Spiritual Creatures",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 90,
+      "bossSublistId": null,
+      "name": "Lizardmen",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 91,
+      "bossSublistId": null,
+      "name": "Magic Axes",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "lockpick",
+          "role": "ACCESS",
+          "label": "Lockpick",
+          "reason": "Opens the way to them",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Lockpick"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 92,
+      "bossSublistId": null,
+      "name": "Cave Kraken",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 94,
+      "bossSublistId": null,
+      "name": "Aviansies",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "distanced",
+          "role": "WEAPON",
+          "label": "Ranged, Magic or a halberd",
+          "reason": "They fly out of reach of other melee weapons",
+          "worn": [],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 95,
+      "bossSublistId": null,
+      "name": "Smoke Devils",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "facemask",
+          "role": "PROTECTION",
+          "label": "Facemask or slayer helmet",
+          "reason": "Protects against their smoke",
+          "worn": [
+            {
+              "name": "Facemask"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 96,
+      "bossSublistId": null,
+      "name": "Tzhaar",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 1,
+      "name": "Kree'arra",
+      "source": "https://oldschool.runescape.wiki/w/Kree'arra",
+      "items": [
+        {
+          "id": "distanced",
+          "role": "WEAPON",
+          "label": "Ranged, Magic or a halberd",
+          "reason": "Aviansies fly out of reach of other melee weapons",
+          "worn": [],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 2,
+      "name": "Commander Zilyana",
+      "source": "https://oldschool.runescape.wiki/w/Commander_Zilyana",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 3,
+      "name": "General Graardor",
+      "source": "https://oldschool.runescape.wiki/w/General_Graardor",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 4,
+      "name": "K'ril Tsutsaroth",
+      "source": "https://oldschool.runescape.wiki/w/K'ril_Tsutsaroth",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 5,
+      "name": "Dagannoth Kings",
+      "source": "https://oldschool.runescape.wiki/w/Dagannoth_Kings",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 6,
+      "name": "The Giant Mole",
+      "source": "https://oldschool.runescape.wiki/w/Giant_Mole",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 7,
+      "name": "The Kalphite Queen",
+      "source": "https://oldschool.runescape.wiki/w/Kalphite_Queen",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 8,
+      "name": "The King Black Dragon",
+      "source": "https://oldschool.runescape.wiki/w/King_Black_Dragon",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection",
+          "reason": "Shield against dragonfire",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/King_Black_Dragon"
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "Worn with the shield to reduce dragonfire further",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/King_Black_Dragon"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 9,
+      "name": "Callisto",
+      "source": "https://oldschool.runescape.wiki/w/Callisto",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 10,
+      "name": "Venenatis",
+      "source": "https://oldschool.runescape.wiki/w/Venenatis",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 11,
+      "name": "Vet'ion",
+      "source": "https://oldschool.runescape.wiki/w/Vet'ion",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 12,
+      "name": "The Chaos Elemental",
+      "source": "https://oldschool.runescape.wiki/w/Chaos_Elemental",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 13,
+      "name": "The Chaos Fanatic",
+      "source": "https://oldschool.runescape.wiki/w/Chaos_Fanatic",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 14,
+      "name": "Crazy Archaeologists",
+      "source": "https://oldschool.runescape.wiki/w/Crazy_archaeologist",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 15,
+      "name": "Scorpia",
+      "source": "https://oldschool.runescape.wiki/w/Scorpia",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 16,
+      "name": "Zulrah",
+      "source": "https://oldschool.runescape.wiki/w/Zulrah",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 17,
+      "name": "Barrows brothers",
+      "source": "https://oldschool.runescape.wiki/w/Barrows",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 18,
+      "name": "The Cave Kraken boss",
+      "source": "https://oldschool.runescape.wiki/w/Kraken",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 19,
+      "name": "The Thermonuclear Smoke Devil",
+      "source": "https://oldschool.runescape.wiki/w/Thermonuclear_smoke_devil",
+      "items": [
+        {
+          "id": "facemask",
+          "role": "PROTECTION",
+          "label": "Facemask or slayer helmet",
+          "reason": "Protects from the smoke of the Smoke Devil Dungeon",
+          "worn": [
+            {
+              "name": "Facemask"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Smoke_Devil_Dungeon"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 20,
+      "name": "Cerberus",
+      "source": "https://oldschool.runescape.wiki/w/Cerberus",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 21,
+      "name": "The Abyssal Sire",
+      "source": "https://oldschool.runescape.wiki/w/Abyssal_Sire",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 22,
+      "name": "The Grotesque Guardians",
+      "source": "https://oldschool.runescape.wiki/w/Grotesque_Guardians",
+      "items": [
+        {
+          "id": "rock-hammer",
+          "role": "FINISHING",
+          "label": "Rock hammer",
+          "reason": "Finishes them off",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Rock hammer"
+            },
+            {
+              "name": "Rock thrownhammer"
+            },
+            {
+              "name": "Granite hammer"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Grotesque_Guardians"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 23,
+      "name": "Vorkath",
+      "source": "https://oldschool.runescape.wiki/w/Vorkath",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection",
+          "reason": "Shield against dragonfire",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Vorkath"
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "Worn with the shield to reduce dragonfire further",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Vorkath"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 24,
+      "name": "The Alchemical Hydra",
+      "source": "https://oldschool.runescape.wiki/w/Alchemical_Hydra",
+      "items": [
+        {
+          "id": "karuulm-boots",
+          "role": "PROTECTION",
+          "label": "Boots of stone (or brimstone, granite)",
+          "reason": "Protects from the hot floor of the Karuulm Slayer Dungeon",
+          "worn": [
+            {
+              "name": "Boots of stone"
+            },
+            {
+              "name": "Boots of Brimstone"
+            },
+            {
+              "name": "Granite boots"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Alchemical_Hydra",
+          "exemptBy": {
+            "type": "diary",
+            "region": "KOUREND",
+            "tier": "ELITE"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 25,
+      "name": "Sarachnis",
+      "source": "https://oldschool.runescape.wiki/w/Sarachnis",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 26,
+      "name": "The Phantom Muspah",
+      "source": "https://oldschool.runescape.wiki/w/Phantom_Muspah",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 27,
+      "name": "Vardorvis",
+      "source": "https://oldschool.runescape.wiki/w/Vardorvis",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 28,
+      "name": "Duke Sucellus",
+      "source": "https://oldschool.runescape.wiki/w/Duke_Sucellus",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 29,
+      "name": "The Whisperer",
+      "source": "https://oldschool.runescape.wiki/w/The_Whisperer",
+      "items": [
+        {
+          "id": "blackstone-fragment",
+          "role": "ACCESS",
+          "label": "Blackstone fragment",
+          "reason": "Needed to start the fight",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Blackstone fragment"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/The_Whisperer"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 30,
+      "name": "The Leviathan",
+      "source": "https://oldschool.runescape.wiki/w/The_Leviathan",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 31,
+      "name": "Araxxor",
+      "source": "https://oldschool.runescape.wiki/w/Araxxor",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 32,
+      "name": "The Shellbane Gryphon",
+      "source": "https://oldschool.runescape.wiki/w/Shellbane_gryphon",
+      "items": [
+        {
+          "id": "tortugan-shield",
+          "role": "PROTECTION",
+          "label": "Tortugan shield",
+          "reason": "Protects against the shellbane gryphon's attacks",
+          "worn": [
+            {
+              "name": "Tortugan shield"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_equipment"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 98,
+      "bossSublistId": 33,
+      "name": "The Maggot King",
+      "source": "https://oldschool.runescape.wiki/w/Maggot_King",
+      "items": [],
+      "notes": [
+        {
+          "text": "Cannot be hit with melee until it is below about 65% health: bring Magic or Ranged too.",
+          "source": "https://oldschool.runescape.wiki/w/Maggot_King"
+        }
+      ]
+    },
+    {
+      "taskId": 99,
+      "bossSublistId": null,
+      "name": "Mammoths",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 100,
+      "bossSublistId": null,
+      "name": "Rogues",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 101,
+      "bossSublistId": null,
+      "name": "Ents",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 102,
+      "bossSublistId": null,
+      "name": "Bandits",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 103,
+      "bossSublistId": null,
+      "name": "Dark Warriors",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 104,
+      "bossSublistId": null,
+      "name": "Lava Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 106,
+      "bossSublistId": null,
+      "name": "Fossil Island Wyverns",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "wyvern-shield",
+          "role": "PROTECTION",
+          "label": "Elemental, mind or dragonfire shield",
+          "reason": "Reduces their icy breath",
+          "worn": [
+            {
+              "name": "Elemental shield"
+            },
+            {
+              "name": "Mind shield"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 107,
+      "bossSublistId": null,
+      "name": "Revenants",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 110,
+      "bossSublistId": null,
+      "name": "Chaos Druids",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 111,
+      "bossSublistId": null,
+      "name": "Wyrms",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 112,
+      "bossSublistId": null,
+      "name": "Drakes",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "karuulm-boots",
+          "role": "PROTECTION",
+          "label": "Boots of stone (or brimstone, granite)",
+          "reason": "Protects from the hot floor of the Karuulm Slayer Dungeon",
+          "worn": [
+            {
+              "name": "Boots of stone"
+            },
+            {
+              "name": "Boots of Brimstone"
+            },
+            {
+              "name": "Granite boots"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "exemptBy": {
+            "type": "diary",
+            "region": "KOUREND",
+            "tier": "ELITE"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 113,
+      "bossSublistId": null,
+      "name": "Hydras",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "karuulm-boots",
+          "role": "PROTECTION",
+          "label": "Boots of stone (or brimstone, granite)",
+          "reason": "Protects from the hot floor of the Karuulm Slayer Dungeon",
+          "worn": [
+            {
+              "name": "Boots of stone"
+            },
+            {
+              "name": "Boots of Brimstone"
+            },
+            {
+              "name": "Granite boots"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+          "exemptBy": {
+            "type": "diary",
+            "region": "KOUREND",
+            "tier": "ELITE"
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 119,
+      "bossSublistId": null,
+      "name": "Black Knights",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 120,
+      "bossSublistId": null,
+      "name": "Pirates",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 121,
+      "bossSublistId": null,
+      "name": "Sourhogs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "reinforced-goggles",
+          "role": "PROTECTION",
+          "label": "Reinforced goggles or slayer helmet",
+          "reason": "Protects against their attacks",
+          "worn": [
+            {
+              "name": "Reinforced goggles"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 122,
+      "bossSublistId": null,
+      "name": "Warped Creatures",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "crystal-chime",
+          "role": "ACCESS",
+          "label": "Crystal chime",
+          "reason": "Must be in your inventory, or they are immune",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Crystal chime"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        },
+        {
+          "id": "earmuffs",
+          "role": "RECOMMENDED",
+          "label": "Earmuffs or slayer helmet",
+          "reason": "Halves warped terrorbirds' max hit",
+          "worn": [
+            {
+              "name": "Earmuffs"
+            },
+            {
+              "namePattern": "(?i)(\\w+ )?slayer helmet( \\(i\\))?"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Warped_Terrorbird",
+          "monsterKeys": [
+            "warped-terrorbird#level-138",
+            "warped-terrorbird#level-96"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 123,
+      "bossSublistId": null,
+      "name": "Lesser Nagua",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 124,
+      "bossSublistId": null,
+      "name": "Araxytes",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 125,
+      "bossSublistId": null,
+      "name": "Crabs",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 126,
+      "bossSublistId": null,
+      "name": "Custodian Stalkers",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 127,
+      "bossSublistId": null,
+      "name": "Metal Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 128,
+      "bossSublistId": null,
+      "name": "Gryphons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "tortugan-shield",
+          "role": "PROTECTION",
+          "label": "Tortugan shield",
+          "reason": "Protects against dire and shellbane gryphons' attacks",
+          "worn": [
+            {
+              "name": "Tortugan shield"
+            }
+          ],
+          "carried": [],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 129,
+      "bossSublistId": null,
+      "name": "Aquanites",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [],
+      "notes": []
+    },
+    {
+      "taskId": 130,
+      "bossSublistId": null,
+      "name": "Frost Dragons",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "dragonfire",
+          "role": "PROTECTION",
+          "label": "Dragonfire protection",
+          "reason": "Shield against dragonfire, or a super antifire potion, which protects from regular and metal dragons' fire on its own",
+          "worn": [
+            {
+              "namePattern": "Anti-dragon shield.*"
+            },
+            {
+              "name": "Dragonfire shield"
+            },
+            {
+              "name": "Dragonfire ward"
+            },
+            {
+              "name": "Ancient wyvern shield"
+            }
+          ],
+          "carried": [
+            {
+              "namePattern": "Super antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Super antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended super antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        },
+        {
+          "id": "antifire",
+          "role": "RECOMMENDED",
+          "label": "Antifire potion",
+          "reason": "With an anti-dragon shield it gives immunity to regular dragonfire",
+          "worn": [],
+          "carried": [
+            {
+              "namePattern": "Antifire potion\\(\\d\\)"
+            },
+            {
+              "namePattern": "Antifire mix\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire\\(\\d\\)"
+            },
+            {
+              "namePattern": "Extended antifire mix\\(\\d\\)"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "taskId": 131,
+      "bossSublistId": null,
+      "name": "Venators",
+      "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments",
+      "items": [
+        {
+          "id": "vampyre-weapons",
+          "role": "WEAPON",
+          "label": "Ivandis flail or better",
+          "reason": "Only these can damage them",
+          "worn": [],
+          "carried": [
+            {
+              "name": "Ivandis flail"
+            },
+            {
+              "name": "Blisterwood flail"
+            },
+            {
+              "name": "Hallowed flail"
+            },
+            {
+              "name": "Sunspear"
+            },
+            {
+              "name": "Blisterwood stake"
+            }
+          ],
+          "source": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

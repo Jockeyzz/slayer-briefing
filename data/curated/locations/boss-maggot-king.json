@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 33,
+  "page": null,
+  "locations": [
+    {
+      "id": "maggot-king-lair",
+      "name": "Maggot King's lair (Vampyrium)",
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Maggot_King",
+      "tableNote": "No wiki map gives the boss's spawn (instanced lair); the lair entrance is at 2678,7851 on the Maggot King's lair page.",
+      "monsterKeys": [
+        "maggot-king#far",
+        "maggot-king#nearby",
+        "maggot-king#roaring"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Blood Moon Rises",
+          "questId": "THE_BLOOD_MOON_RISES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Maggot_King/Strategies",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-castle-drakan",
+          "path": [],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Maggot_King/Strategies",
+      "routesNote": "Drakan's medallion to Castle Drakan, enter Vampyrium through the portal and run east to the lair east of Sangvesti. Rescuing the aranei scout unlocks quicker travel; two 64 Agility shortcuts cross the woods."
+    }
+  ]
+}

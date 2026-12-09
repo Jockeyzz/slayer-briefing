@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "taskId": 49,
+  "page": "Slayer task/Dust devils",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "dust-devil#catacombs-of-kourend"
+      ],
+      "goodForBursting": "yes",
+      "burstingNote": "Multicombat area",
+      "konarAreaId": 1
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "taskOnly": true,
+      "wildernessNote": "Level 25-28 Wilderness and task only (Wilderness Slayer Cave page)",
+      "monsterKeys": [
+        "dust-devil#wilderness-slayer-cave"
+      ],
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance",
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "wilderness-crabs-teleport",
+          "path": [
+            "wilderness-slayer-cave-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave, the Graveyard of Shadows (Carrallanger) or the level 19 obelisk, north from the Chaos Temple (burning amulet), or east from the Corporeal Beast's lair (games necklace) to the level 18 entrance; the Wilderness crabs teleport lands in level 33 and runs west to the level 29 entrance. The Hunter cape route is not modelled."
+    },
+    {
+      "id": "smoke-dungeon",
+      "row": "[[Smoke Dungeon]]",
+      "name": "Smoke Dungeon",
+      "monsterKeys": [
+        "dust-devil#smoke-dungeon"
+      ],
+      "konarAreaId": 20,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Desert Treasure I",
+              "questId": "DESERT_TREASURE_I",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Progressing Desert Treasure I up to constructing the mystical mirrors is enough to enter."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Smoke_Dungeon",
+      "requirementsNote": "Smoke Dungeon: 'Progressing the quest up until constructing the mystical mirrors is required to be able to enter the dungeon.' A facemask, slayer helmet or gas mask protects from the smoke. The western, multicombat part is task-only (Dusty Aliv; no cannon there).",
+      "routes": [
+        {
+          "methodId": "pollnivneach-teleport",
+          "path": [
+            "smoke-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-dlq",
+          "path": [
+            "smoke-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Smoke_Dungeon",
+      "routesNote": "Pollnivneach house teleport (redirected tablet), or fairy ring DLQ north of Nardah. Magic carpet and Jaldraocht Pyramid routes are not curated."
+    }
+  ]
+}

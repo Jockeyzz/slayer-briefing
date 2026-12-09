@@ -1,0 +1,45 @@
+{
+ "bucketQuery": "bucket('infobox_monster').select('page_name','name','id','version_anchor','combat_level','poisonous','attribute','max_hit','slayer_level','slayer_category','assigned_by','attack_style','attack_speed','elemental_weakness','elemental_weakness_percent','poison_resistance','venom_resistance','cannon_immune','thrall_immune','uses_skill').where('page_name','Abyssal demon').run()",
+ "bucket": [
+  {
+   "slayer_category": [
+    "Abyssal Demons"
+   ],
+   "poisonous": "No",
+   "venom_resistance": "0",
+   "slayer_level": 85,
+   "poison_resistance": 0,
+   "attribute": [
+    "demon"
+   ],
+   "cannon_immune": "Not immune",
+   "page_name": "Abyssal demon",
+   "assigned_by": [
+    "vannaka",
+    "chaeldar",
+    "konar",
+    "nieve",
+    "duradel",
+    "krystilia",
+    "Mortimer"
+   ],
+   "id": [
+    "7241"
+   ],
+   "max_hit": [
+    "8"
+   ],
+   "uses_skill": [
+    "Slayer"
+   ],
+   "attack_speed": 4,
+   "attack_style": [
+    "Stab"
+   ],
+   "version_anchor": "Catacombs of Kourend",
+   "thrall_immune": "Not immune",
+   "combat_level": 124,
+   "name": "Abyssal demon"
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "taskId": 126,
+  "page": null,
+  "locations": [
+    {
+      "id": "stalker-den-multicombat",
+      "name": "Stalker Den, south-western multicombat area",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1257,
+            9738
+          ],
+          [
+            1257,
+            9742
+          ],
+          [
+            1253,
+            9741
+          ],
+          [
+            1252,
+            9743
+          ],
+          [
+            1249,
+            9741
+          ],
+          [
+            1252,
+            9738
+          ],
+          [
+            1255,
+            9780
+          ],
+          [
+            1258,
+            9779
+          ],
+          [
+            1261,
+            9778
+          ],
+          [
+            1257,
+            9776
+          ],
+          [
+            1254,
+            9775
+          ],
+          [
+            1258,
+            9774
+          ],
+          [
+            1251,
+            9764
+          ],
+          [
+            1248,
+            9763
+          ],
+          [
+            1255,
+            9761
+          ],
+          [
+            1248,
+            9760
+          ],
+          [
+            1251,
+            9759
+          ],
+          [
+            1256,
+            9758
+          ],
+          [
+            1253,
+            9756
+          ],
+          [
+            1263,
+            9767
+          ],
+          [
+            1265,
+            9770
+          ],
+          [
+            1266,
+            9764
+          ],
+          [
+            1267,
+            9773
+          ],
+          [
+            1268,
+            9767
+          ],
+          [
+            1270,
+            9770
+          ]
+        ],
+        "amount": 25,
+        "multiCombat": "yes",
+        "cannon": "yes",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "tableNote": "Pins: the '(multicombat)' location lines of the juvenile, mature and elder custodian stalker pages (6+13+6); 'The south-western sections of the dungeon are entirely multicombat, and cannons can be placed' (Stalker Den page).",
+      "monsterKeys": [
+        "juvenile-custodian-stalker",
+        "mature-custodian-stalker",
+        "elder-custodian-stalker"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Shadows of Custodia",
+          "questId": "SHADOWS_OF_CUSTODIA",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 59,
+              "boostable": true
+            },
+            {
+              "type": "unknown",
+              "note": "Northern entrance instead: fairy ring BLS or Xeric's Honour, then the rowboat (Custodia) across the lake."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "requirementsNote": "Stalker Den page: 'full access to the area and monsters requires its full completion' (Shadows of Custodia); the southern entrance requires 59 Agility (boostability not stated), the northern entrance needs none.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ais",
+          "path": [
+            "stalker-den-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "pendant-of-ates-nemus-retreat",
+          "path": [
+            "stalker-den-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "routesNote": "Fairy ring AIS then run north-west, or Pendant of Ates to Nemus Retreat then run north, to the southern entrance. Quetzal (Auburnvale) and the northern-entrance routes are not curated."
+    },
+    {
+      "id": "stalker-den-single-combat",
+      "name": "Stalker Den, single-combat caves (south-east and north)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1324,
+            9735
+          ],
+          [
+            1323,
+            9733
+          ],
+          [
+            1321,
+            9735
+          ],
+          [
+            1323,
+            9737
+          ],
+          [
+            1333,
+            9753
+          ],
+          [
+            1296,
+            9818
+          ],
+          [
+            1297,
+            9821
+          ],
+          [
+            1299,
+            9817
+          ],
+          [
+            1301,
+            9824
+          ],
+          [
+            1303,
+            9818
+          ],
+          [
+            1304,
+            9822
+          ],
+          [
+            1322,
+            9806
+          ],
+          [
+            1323,
+            9808
+          ],
+          [
+            1324,
+            9804
+          ],
+          [
+            1328,
+            9803
+          ],
+          [
+            1328,
+            9809
+          ],
+          [
+            1329,
+            9806
+          ],
+          [
+            1331,
+            9805
+          ],
+          [
+            1332,
+            9810
+          ]
+        ],
+        "amount": 23,
+        "multiCombat": "no",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "tableNote": "Pins: the '(single-combat)' location lines of the three stalker pages (4 juvenile, 1 mature pin with 'spawns = 5', 14 elder = 23 spawns); 'two caves in the south-east and two in the north are single-way combat'.",
+      "monsterKeys": [
+        "juvenile-custodian-stalker",
+        "mature-custodian-stalker",
+        "elder-custodian-stalker"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Shadows of Custodia",
+          "questId": "SHADOWS_OF_CUSTODIA",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 59,
+              "boostable": true
+            },
+            {
+              "type": "unknown",
+              "note": "Northern entrance instead: fairy ring BLS or Xeric's Honour, then the rowboat (Custodia) across the lake."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "requirementsNote": "Stalker Den page: 'full access to the area and monsters requires its full completion' (Shadows of Custodia); the southern entrance requires 59 Agility (boostability not stated), the northern entrance needs none.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ais",
+          "path": [
+            "stalker-den-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "pendant-of-ates-nemus-retreat",
+          "path": [
+            "stalker-den-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stalker_Den",
+      "routesNote": "Fairy ring AIS then run north-west, or Pendant of Ates to Nemus Retreat then run north, to the southern entrance. Quetzal (Auburnvale) and the northern-entrance routes are not curated. The northern elder caves are closer to the northern entrance or the 64 Agility stepping stone."
+    }
+  ]
+}

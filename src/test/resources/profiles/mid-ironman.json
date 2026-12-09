@@ -1,0 +1,320 @@
+{
+  "name": "mid-ironman",
+  "description": "Mid-game ironman around base 70s with self-found gear, broad bolts and a rune pouch; no cannon.",
+  "accountType": "IRONMAN",
+  "members": true,
+  "spellbook": "STANDARD",
+  "levels": {
+    "ATTACK": 72,
+    "DEFENCE": 70,
+    "STRENGTH": 74,
+    "HITPOINTS": 74,
+    "RANGED": 75,
+    "PRAYER": 55,
+    "MAGIC": 72,
+    "COOKING": 55,
+    "WOODCUTTING": 55,
+    "FLETCHING": 70,
+    "FISHING": 55,
+    "FIREMAKING": 55,
+    "CRAFTING": 65,
+    "SMITHING": 55,
+    "MINING": 55,
+    "HERBLORE": 60,
+    "AGILITY": 65,
+    "THIEVING": 55,
+    "SLAYER": 68,
+    "FARMING": 55,
+    "RUNECRAFT": 55,
+    "HUNTER": 55,
+    "CONSTRUCTION": 55,
+    "SAILING": 20
+  },
+  "quests": {
+    "FINISHED": [
+      "Cook's Assistant",
+      "Rune Mysteries",
+      "Priest in Peril",
+      "Lost City",
+      "Dragon Slayer I",
+      "Monkey Madness I",
+      "Animal Magnetism",
+      "The Fremennik Trials",
+      "The Fremennik Isles",
+      "Underground Pass",
+      "Waterfall Quest",
+      "Druidic Ritual",
+      "Tree Gnome Village",
+      "Fairytale I - Growing Pains",
+      "Fairytale II - Cure a Queen",
+      "Horror from the Deep",
+      "Big Chompy Bird Hunting",
+      "Ernest the Chicken",
+      "Death Plateau"
+    ],
+    "IN_PROGRESS": [
+      "Recipe for Disaster"
+    ]
+  },
+  "diaries": [
+    {
+      "region": "VARROCK",
+      "tier": "EASY"
+    },
+    {
+      "region": "ARDOUGNE",
+      "tier": "EASY"
+    },
+    {
+      "region": "ARDOUGNE",
+      "tier": "MEDIUM"
+    },
+    {
+      "region": "FALADOR",
+      "tier": "EASY"
+    },
+    {
+      "region": "KARAMJA",
+      "tier": "EASY"
+    },
+    {
+      "region": "KARAMJA",
+      "tier": "MEDIUM"
+    },
+    {
+      "region": "KARAMJA",
+      "tier": "HARD"
+    },
+    {
+      "region": "MORYTANIA",
+      "tier": "EASY"
+    },
+    {
+      "region": "WESTERN_PROVINCES",
+      "tier": "EASY"
+    }
+  ],
+  "slayerUnlocks": [],
+  "varbits": {},
+  "bankCapturedAt": "2026-12-06T09:15:00Z",
+  "items": {
+    "WORN": [
+      {
+        "id": 4587,
+        "name": "Dragon scimitar",
+        "qty": 1
+      },
+      {
+        "id": 12954,
+        "name": "Dragon defender",
+        "version": "Normal",
+        "qty": 1
+      },
+      {
+        "id": 10828,
+        "name": "Helm of Neitiznot",
+        "qty": 1
+      },
+      {
+        "id": 1127,
+        "name": "Rune platebody",
+        "qty": 1
+      },
+      {
+        "id": 1079,
+        "name": "Rune platelegs",
+        "qty": 1
+      },
+      {
+        "id": 1710,
+        "name": "Amulet of glory",
+        "version": "3",
+        "qty": 1
+      },
+      {
+        "id": 6568,
+        "name": "Obsidian cape",
+        "qty": 1
+      },
+      {
+        "id": 11118,
+        "name": "Combat bracelet",
+        "version": "(4)",
+        "qty": 1
+      },
+      {
+        "id": 3105,
+        "name": "Climbing boots",
+        "qty": 1
+      },
+      {
+        "id": 6735,
+        "name": "Warrior ring",
+        "qty": 1
+      }
+    ],
+    "INVENTORY": [
+      {
+        "id": 9185,
+        "name": "Rune crossbow",
+        "qty": 1
+      },
+      {
+        "id": 11875,
+        "name": "Broad bolts",
+        "qty": 800
+      },
+      {
+        "id": 7946,
+        "gameval": "MONKFISH",
+        "qty": 10
+      },
+      {
+        "id": 4155,
+        "gameval": "SLAYER_GEM",
+        "qty": 1
+      },
+      {
+        "id": 12791,
+        "gameval": "BH_RUNE_POUCH",
+        "qty": 1
+      }
+    ],
+    "RUNE_POUCH": [
+      {
+        "id": 554,
+        "gameval": "FIRERUNE",
+        "qty": 2000
+      },
+      {
+        "id": 556,
+        "gameval": "AIRRUNE",
+        "qty": 2000
+      },
+      {
+        "id": 562,
+        "gameval": "CHAOSRUNE",
+        "qty": 600
+      }
+    ],
+    "BANK": [
+      {
+        "id": 2503,
+        "name": "Black d'hide body",
+        "qty": 1
+      },
+      {
+        "id": 2497,
+        "name": "Black d'hide chaps",
+        "qty": 1
+      },
+      {
+        "id": 2491,
+        "name": "Black d'hide vambraces",
+        "qty": 1
+      },
+      {
+        "id": 6328,
+        "name": "Snakeskin boots",
+        "qty": 1
+      },
+      {
+        "id": 10499,
+        "name": "Ava's accumulator",
+        "qty": 1
+      },
+      {
+        "id": 1409,
+        "name": "Iban's staff",
+        "version": "Regular",
+        "qty": 1
+      },
+      {
+        "id": 4089,
+        "name": "Mystic hat",
+        "qty": 1
+      },
+      {
+        "id": 4091,
+        "name": "Mystic robe top",
+        "qty": 1
+      },
+      {
+        "id": 4093,
+        "name": "Mystic robe bottom",
+        "qty": 1
+      },
+      {
+        "id": 4158,
+        "name": "Leaf-bladed spear",
+        "qty": 1
+      },
+      {
+        "id": 4156,
+        "name": "Mirror shield",
+        "qty": 1
+      },
+      {
+        "id": 4166,
+        "name": "Earmuffs",
+        "qty": 1
+      },
+      {
+        "id": 4168,
+        "name": "Nose peg",
+        "qty": 1
+      },
+      {
+        "id": 4551,
+        "name": "Spiny helmet",
+        "qty": 1
+      },
+      {
+        "id": 7159,
+        "name": "Insulated boots",
+        "qty": 1
+      },
+      {
+        "id": 3122,
+        "name": "Granite shield",
+        "qty": 1
+      },
+      {
+        "id": 4162,
+        "gameval": "SLAYER_ROCK_HAMMER",
+        "qty": 1
+      },
+      {
+        "id": 4161,
+        "gameval": "SLAYER_BAG_OF_SALT",
+        "qty": 120
+      },
+      {
+        "id": 560,
+        "gameval": "DEATHRUNE",
+        "qty": 600
+      },
+      {
+        "id": 565,
+        "gameval": "BLOODRUNE",
+        "qty": 150
+      },
+      {
+        "id": 555,
+        "gameval": "WATERRUNE",
+        "qty": 3000
+      },
+      {
+        "id": 379,
+        "gameval": "LOBSTER",
+        "qty": 300
+      },
+      {
+        "id": 995,
+        "gameval": "COINS",
+        "qty": 850000
+      }
+    ]
+  },
+  "combatLevel": 90
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taskId": 44,
+  "page": null,
+  "locations": [
+    {
+      "id": "fremennik-slayer-dungeon",
+      "name": "Fremennik Slayer Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2785,
+            10035
+          ],
+          [
+            2786,
+            10038
+          ],
+          [
+            2789,
+            10032
+          ],
+          [
+            2791,
+            10036
+          ],
+          [
+            2795,
+            10033
+          ],
+          [
+            2797,
+            10036
+          ],
+          [
+            2799,
+            10031
+          ]
+        ],
+        "amount": 7,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Cockatrice",
+      "monsterKeys": [
+        "cockatrice"
+      ],
+      "routes": [
+        {
+          "methodId": "slayer-ring-fremennik-slayer-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajr",
+          "path": [
+            "fremennik-slayer-dungeon-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "fremennik-slayer-dungeon-inside"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon"
+    }
+  ]
+}

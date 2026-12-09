@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "taskId": 24,
+  "page": "Slayer task/Green dragons",
+  "locations": [
+    {
+      "id": "wilderness-slayer-cave",
+      "name": "Wilderness Slayer Cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "monsterKeys": [
+        "green-dragon#level-88"
+      ],
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave to the level 18 entrance."
+    },
+    {
+      "id": "north-of-graveyard-of-shadows",
+      "name": "Wilderness, north of the Graveyard of Shadows",
+      "row": "[[Wilderness]] (North of [[Graveyard of Shadows]])",
+      "monsterKeys": [
+        "green-dragon#level-79"
+      ],
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Graveyard_of_Shadows",
+      "routesNote": "Graveyard of Shadows page: run north from the Ferox Enclave; the task page notes the spot is close to the Ferox Enclave."
+    }
+  ]
+}

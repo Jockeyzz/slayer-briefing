@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taskId": 23,
+  "page": "Slayer task/Ghouls",
+  "locations": [
+    {
+      "id": "north-of-mort-myre-swamp",
+      "name": "North of Mort Myre Swamp",
+      "row": "North of [[Mort Myre Swamp]]",
+      "monsterKeys": [
+        "ghoul"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Ghouls",
+      "routes": [
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Canifis",
+      "routesNote": "Ghoul page: ghouls are west of fairy ring CKS, north of the swamp; Canifis page: the Salve Graveyard Teleport lands slightly west of the town."
+    },
+    {
+      "id": "south-of-slayer-tower",
+      "name": "South of the Slayer Tower",
+      "row": "South of the [[Slayer Tower]]",
+      "monsterKeys": [
+        "ghoul"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Ghouls",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower"
+    }
+  ]
+}

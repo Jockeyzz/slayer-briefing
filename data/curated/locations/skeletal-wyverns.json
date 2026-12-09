@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "taskId": 72,
+  "page": null,
+  "locations": [
+    {
+      "id": "asgarnian-ice-dungeon",
+      "name": "Asgarnian Ice Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3025,
+            9543
+          ],
+          [
+            3025,
+            9553
+          ],
+          [
+            3033,
+            9554
+          ],
+          [
+            3039,
+            9541
+          ],
+          [
+            3040,
+            9569
+          ],
+          [
+            3042,
+            9562
+          ],
+          [
+            3045,
+            9553
+          ],
+          [
+            3047,
+            9560
+          ],
+          [
+            3057,
+            9539
+          ],
+          [
+            3063,
+            9554
+          ],
+          [
+            3066,
+            9545
+          ],
+          [
+            3066,
+            9562
+          ],
+          [
+            3070,
+            9560
+          ],
+          [
+            3070,
+            9566
+          ],
+          [
+            3070,
+            9586
+          ],
+          [
+            3071,
+            9554
+          ],
+          [
+            3071,
+            9574
+          ],
+          [
+            3071,
+            9581
+          ],
+          [
+            3076,
+            9557
+          ],
+          [
+            3076,
+            9567
+          ],
+          [
+            3076,
+            9578
+          ],
+          [
+            3078,
+            9585
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Skeletal_Wyvern",
+      "monsterKeys": [
+        "skeletal-wyvern#1",
+        "skeletal-wyvern#2",
+        "skeletal-wyvern#3",
+        "skeletal-wyvern#4"
+      ],
+      "konarAreaId": 33,
+      "routes": [
+        {
+          "methodId": "fairy-ring-aiq",
+          "path": [
+            "asgarnian-ice-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Asgarnian_Ice_Dungeon"
+    }
+  ]
+}

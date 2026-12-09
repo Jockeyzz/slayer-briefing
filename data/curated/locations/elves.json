@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taskId": 56,
+  "page": "Slayer task/Elves",
+  "locations": [
+    {
+      "id": "iorwerth-dungeon",
+      "row": "[[Iorwerth Dungeon]]",
+      "name": "Iorwerth Dungeon",
+      "monsterKeys": [
+        "iorwerth-warrior#iorwerth-dungeon"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-prifddinas",
+          "path": [
+            "iorwerth-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routesNote": "The dungeon entrance is in Prifddinas' Iorwerth district (south-west of the city)."
+    },
+    {
+      "id": "iorwerth-camp",
+      "row": "[[Iorwerth Camp]]",
+      "name": "Iorwerth Camp",
+      "monsterKeys": [
+        "iorwerth-archer#female",
+        "iorwerth-archer#male",
+        "iorwerth-warrior#iorwerth-camp"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Regicide",
+          "questId": "REGICIDE",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Camp",
+      "requirementsNote": "Iorwerth Camp page: 'The Regicide quest needs to be started to access it, as well as at least 45 Agility (boostable) to pass obstacles along the way through the forest' - the agility is only needed on foot, not via the teleport scroll.",
+      "routes": [
+        {
+          "methodId": "iorwerth-camp-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Iorwerth_Camp"
+    },
+    {
+      "id": "lletya",
+      "row": "[[Lletya]]",
+      "name": "Lletya",
+      "monsterKeys": [
+        "elf-archer#1",
+        "elf-archer#2",
+        "elf-warrior#1",
+        "elf-warrior#2"
+      ],
+      "monsterKeysNote": "Task page map titles 'Elf Archer' and 'Elf Warrior' without a version.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Mourning's End Part I",
+          "questId": "MOURNINGS_END_PART_I",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lletya",
+      "requirementsNote": "Lletya page: 'a small village that can be accessed after starting Mourning's End Part I'.",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-lletya",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Teleport_crystal"
+    }
+  ]
+}

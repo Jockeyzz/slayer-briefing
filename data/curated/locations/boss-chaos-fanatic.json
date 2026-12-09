@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 13,
+  "page": null,
+  "locations": [
+    {
+      "id": "west-of-lava-maze",
+      "name": "West of the Lava Maze",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2979,
+            3846
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Chaos_Fanatic",
+      "monsterKeys": [
+        "chaos-fanatic"
+      ],
+      "routes": [
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chaos_Fanatic",
+      "flags": {
+        "multiCombat": {
+          "value": "no",
+          "source": "https://oldschool.runescape.wiki/w/Chaos_Fanatic",
+          "quote": "The Chaos Fanatic is located in single-way combat"
+        }
+      }
+    }
+  ]
+}

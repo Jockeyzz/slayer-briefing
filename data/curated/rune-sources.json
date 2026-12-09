@@ -1,0 +1,35 @@
+{
+  "_comment": "Items that provide unlimited runes and are not on the wiki's Elemental staves table. Read by tools/datagen/datagen/runes.py; each entry quotes its page.",
+  "sources": [
+    {
+      "items": [{"name": "Kodai wand"}],
+      "runes": ["Water rune"],
+      "reason": "'provides unlimited water runes when equipped'",
+      "source": "https://oldschool.runescape.wiki/w/Kodai_wand"
+    },
+    {
+      "items": [{"name": "Twinflame staff"}],
+      "runes": ["Fire rune", "Water rune"],
+      "reason": "'acts as an infinite source of fire and water runes when casting spells'",
+      "source": "https://oldschool.runescape.wiki/w/Twinflame_staff"
+    },
+    {
+      "items": [{"name": "Tome of Fire", "versions": ["Charged"]}],
+      "runes": ["Fire rune"],
+      "reason": "'When the tome has at least one charge, it acts as an infinite source of fire runes while equipped.'",
+      "source": "https://oldschool.runescape.wiki/w/Tome_of_fire"
+    },
+    {
+      "items": [{"name": "Tome of Water", "versions": ["Charged"]}],
+      "runes": ["Water rune"],
+      "reason": "'The tome acts as an infinite source of water runes when it has at least one charge in it.'",
+      "source": "https://oldschool.runescape.wiki/w/Tome_of_water"
+    },
+    {
+      "items": [{"name": "Tome of Earth", "versions": ["Charged"]}],
+      "runes": ["Earth rune"],
+      "reason": "'Will act as an infinite source of earth runes for all spells'",
+      "source": "https://oldschool.runescape.wiki/w/Tome_of_earth"
+    }
+  ]
+}

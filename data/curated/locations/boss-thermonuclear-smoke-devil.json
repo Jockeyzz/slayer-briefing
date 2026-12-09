@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 19,
+  "page": null,
+  "locations": [
+    {
+      "id": "smoke-devil-dungeon-boss-lair",
+      "name": "Smoke Devil Dungeon (boss lair)",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2360,
+            9452
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Thermonuclear_smoke_devil",
+      "tableNote": "Pin from the boss page's location table (LocLine x:2360,y:9452, plane 0).",
+      "monsterKeys": [
+        "thermonuclear-smoke-devil"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-bkp",
+          "path": [
+            "smoke-devil-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ring-of-dueling-castle-wars",
+          "path": [
+            "smoke-devil-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Thermonuclear_smoke_devil/Strategies",
+      "routesNote": "Enter the Smoke Devil Dungeon, then run north-west to the crevice leading to the boss section."
+    }
+  ]
+}

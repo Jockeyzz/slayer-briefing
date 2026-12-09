@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "taskId": 21,
+  "page": "Slayer task/Hobgoblins",
+  "locations": [
+    {
+      "id": "god-wars-dungeon",
+      "name": "God Wars Dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "monsterKeys": [
+        "hobgoblin#hobgoblin-gwd"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "routesNote": "From Trollheim go down the mountain and north to the entrance; Ghommal's hilt teleports to the entrance itself."
+    },
+    {
+      "id": "asgarnian-ice-dungeon",
+      "name": "Asgarnian Ice Dungeon",
+      "row": "[[Asgarnian Ice Dungeon]]",
+      "monsterKeys": [
+        "hobgoblin#hobgoblin",
+        "hobgoblin#hobgoblin-armed"
+      ],
+      "monsterKeysNote": "Hobgoblin page location line for the Asgarnian Ice Dungeon names NPC ids 3049 (Hobgoblin) and 3050 (Hobgoblin (armed)).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-aiq",
+          "path": [
+            "asgarnian-ice-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Asgarnian_Ice_Dungeon"
+    }
+  ]
+}

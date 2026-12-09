@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "taskId": 9,
+  "page": "Slayer task/Wolves",
+  "locations": [
+    {
+      "id": "stronghold-of-security-vault-of-war",
+      "row": "[[Stronghold of Security]] first level",
+      "name": "Stronghold of Security (Vault of War)",
+      "monsterKeys": [
+        "wolf#level-11",
+        "wolf#level-14"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-cooks-guild",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "varrock-teleport",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "The Stronghold is entered through a hole in Barbarian Village; the Barbarian Village page lists the skull sceptre, skills necklace (Cooks' Guild), amulet of glory (Edgeville) and Varrock Teleport. Each level below the first is reached through the previous one."
+    },
+    {
+      "id": "feldip-hills",
+      "name": "Feldip Hills",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2482,
+            2923
+          ],
+          [
+            2491,
+            2922
+          ],
+          [
+            2491,
+            2927
+          ],
+          [
+            2491,
+            2931
+          ],
+          [
+            2496,
+            2959
+          ],
+          [
+            2498,
+            2968
+          ],
+          [
+            2500,
+            2959
+          ],
+          [
+            2502,
+            2969
+          ],
+          [
+            2509,
+            2964
+          ],
+          [
+            2602,
+            2955
+          ],
+          [
+            2605,
+            2963
+          ],
+          [
+            2607,
+            2967
+          ],
+          [
+            2610,
+            2958
+          ],
+          [
+            2610,
+            2961
+          ],
+          [
+            2610,
+            2965
+          ]
+        ],
+        "amount": 15,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Wolf",
+      "tableNote": "The task page row '[[Feldip Hills]]' has no map pins ({{NA|Unknown}}); amount and flags from that row, pins from the Wolf page LocLine 'Feldip Hills' (level 64).",
+      "monsterKeys": [
+        "wolf#level-64"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-aks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Feldip_Hills"
+    }
+  ]
+}

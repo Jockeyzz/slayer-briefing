@@ -1,0 +1,332 @@
+{
+  "combinationRunes": [
+    {
+      "counts": [
+        554,
+        555
+      ],
+      "id": 4694,
+      "name": "Steam rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    },
+    {
+      "counts": [
+        555,
+        556
+      ],
+      "id": 4695,
+      "name": "Mist rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    },
+    {
+      "counts": [
+        556,
+        557
+      ],
+      "id": 4696,
+      "name": "Dust rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    },
+    {
+      "counts": [
+        554,
+        556
+      ],
+      "id": 4697,
+      "name": "Smoke rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    },
+    {
+      "counts": [
+        555,
+        557
+      ],
+      "id": 4698,
+      "name": "Mud rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    },
+    {
+      "counts": [
+        554,
+        557
+      ],
+      "id": 4699,
+      "name": "Lava rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    },
+    {
+      "counts": [
+        564,
+        566
+      ],
+      "id": 30843,
+      "name": "Aether rune",
+      "source": "https://oldschool.runescape.wiki/w/Combination_runes"
+    }
+  ],
+  "itemSources": [
+    {
+      "itemId": 1381,
+      "name": "Staff of air",
+      "provides": [
+        556
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1383,
+      "name": "Staff of water",
+      "provides": [
+        555
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1385,
+      "name": "Staff of earth",
+      "provides": [
+        557
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1387,
+      "name": "Staff of fire",
+      "provides": [
+        554
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1393,
+      "name": "Fire battlestaff",
+      "provides": [
+        554
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1395,
+      "name": "Water battlestaff",
+      "provides": [
+        555
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1397,
+      "name": "Air battlestaff",
+      "provides": [
+        556
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1399,
+      "name": "Earth battlestaff",
+      "provides": [
+        557
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1401,
+      "name": "Mystic fire staff",
+      "provides": [
+        554
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1403,
+      "name": "Mystic water staff",
+      "provides": [
+        555
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1405,
+      "name": "Mystic air staff",
+      "provides": [
+        556
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 1407,
+      "name": "Mystic earth staff",
+      "provides": [
+        557
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 3053,
+      "name": "Lava battlestaff",
+      "provides": [
+        4699
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 3054,
+      "name": "Mystic lava staff",
+      "provides": [
+        4699
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 6562,
+      "name": "Mud battlestaff",
+      "provides": [
+        4698
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 6563,
+      "name": "Mystic mud staff",
+      "provides": [
+        4698
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 11787,
+      "name": "Steam battlestaff",
+      "provides": [
+        4694
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 11789,
+      "name": "Mystic steam staff",
+      "provides": [
+        4694
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 11998,
+      "name": "Smoke battlestaff",
+      "provides": [
+        4697
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 12000,
+      "name": "Mystic smoke staff",
+      "provides": [
+        4697
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 20714,
+      "name": "Tome of Fire",
+      "provides": [
+        554
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Tome_of_fire",
+      "version": "Charged"
+    },
+    {
+      "itemId": 20730,
+      "name": "Mist battlestaff",
+      "provides": [
+        4695
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 20733,
+      "name": "Mystic mist staff",
+      "provides": [
+        4695
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 20736,
+      "name": "Dust battlestaff",
+      "provides": [
+        4696
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 20739,
+      "name": "Mystic dust staff",
+      "provides": [
+        4696
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Elemental_staves",
+      "version": ""
+    },
+    {
+      "itemId": 21006,
+      "name": "Kodai wand",
+      "provides": [
+        555
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Kodai_wand",
+      "version": ""
+    },
+    {
+      "itemId": 25574,
+      "name": "Tome of Water",
+      "provides": [
+        555
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Tome_of_water",
+      "version": "Charged"
+    },
+    {
+      "itemId": 30064,
+      "name": "Tome of Earth",
+      "provides": [
+        557
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Tome_of_earth",
+      "version": "Charged"
+    },
+    {
+      "itemId": 30634,
+      "name": "Twinflame staff",
+      "provides": [
+        554,
+        555
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Twinflame_staff",
+      "version": ""
+    }
+  ],
+  "schemaVersion": 1
+}

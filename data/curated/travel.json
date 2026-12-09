@@ -1,0 +1,5365 @@
+{
+  "schemaVersion": 1,
+  "notes": "Travel methods. arrival = where the method puts the player, from the wiki map on the source page (null when no page gives it). Requirements follow the source page. Fairy rings: the player is assumed to start from a fairy ring in their house (assumption HOUSE_FAIRY_RING); the page states Fairytale I must be completed, and a dramen or lunar staff is needed unless the elite Lumbridge & Draynor Diary is done.",
+  "methods": [
+    {
+      "id": "xerics-talisman-heart",
+      "name": "Xeric's talisman: Xeric's Heart",
+      "kind": "ITEM",
+      "destination": "Xeric's Heart, next to the statue at Kourend Castle",
+      "arrival": {
+        "x": 1644,
+        "y": 3673,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Xeric's talisman",
+          "itemIds": [
+            13393
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Xeric%27s_talisman"
+    },
+    {
+      "id": "kourend-castle-teleport",
+      "name": "Kourend Castle Teleport",
+      "kind": "SPELL",
+      "destination": "Kourend Castle courtyard",
+      "arrival": {
+        "x": 1642,
+        "y": 3674,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival area (1639-1644, 3671-3676) on the spell page's map, rounded",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 48,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Client of Kourend",
+          "questId": "CLIENT_OF_KOUREND",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 1
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Kourend_Castle_Teleport"
+    },
+    {
+      "id": "slayer-ring-stronghold-slayer-cave",
+      "name": "Slayer ring: Stronghold Slayer Cave",
+      "kind": "ITEM",
+      "destination": "Outside the Stronghold Slayer Cave, close to Nieve",
+      "arrival": {
+        "x": 2431,
+        "y": 3422,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Slayer ring",
+          "itemIds": [
+            11866,
+            11867,
+            11868,
+            11869,
+            11870,
+            11871,
+            11872,
+            11873,
+            21268
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring"
+    },
+    {
+      "id": "slayer-ring-slayer-tower",
+      "name": "Slayer ring: Slayer Tower",
+      "kind": "ITEM",
+      "destination": "Slayer Tower ground floor, just inside the entrance",
+      "arrival": {
+        "x": 3421,
+        "y": 3537,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Slayer ring",
+          "itemIds": [
+            11866,
+            11867,
+            11868,
+            11869,
+            11870,
+            11871,
+            11872,
+            11873,
+            21268
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring"
+    },
+    {
+      "id": "salve-graveyard-teleport",
+      "name": "Salve Graveyard Teleport",
+      "kind": "SPELL",
+      "destination": "Salve graveyard, south of the Slayer Tower",
+      "arrival": {
+        "x": 3433,
+        "y": 3461,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 40,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 566,
+              "name": "Soul rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Salve_Graveyard_Teleport"
+    },
+    {
+      "id": "fairy-ring-cks",
+      "name": "Fairy ring CKS",
+      "kind": "TRANSPORT",
+      "destination": "Canifis, south of the Slayer Tower",
+      "arrival": {
+        "x": 3447,
+        "y": 3470,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-biq",
+      "name": "Fairy ring BIQ",
+      "kind": "TRANSPORT",
+      "destination": "Kharidian Desert near the Kalphite Hive",
+      "arrival": {
+        "x": 3251,
+        "y": 3095,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-akq",
+      "name": "Fairy ring AKQ",
+      "kind": "TRANSPORT",
+      "destination": "Piscatoris Hunter area, just east of Kraken Cove",
+      "arrival": {
+        "x": 2319,
+        "y": 3619,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-bkp",
+      "name": "Fairy ring BKP",
+      "kind": "TRANSPORT",
+      "destination": "Chompy Marsh, south of Castle Wars, south-west of the Smoke Devil Dungeon",
+      "arrival": {
+        "x": 2385,
+        "y": 3035,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-ajr",
+      "name": "Fairy ring AJR",
+      "kind": "TRANSPORT",
+      "destination": "Slayer cave south-east of Rellekka (Fremennik Slayer Dungeon)",
+      "arrival": {
+        "x": 2780,
+        "y": 3613,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-alq",
+      "name": "Fairy ring ALQ",
+      "kind": "TRANSPORT",
+      "destination": "Haunted Woods, east of Canifis",
+      "arrival": {
+        "x": 3597,
+        "y": 3495,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-alp",
+      "name": "Fairy ring ALP",
+      "kind": "TRANSPORT",
+      "destination": "Lighthouse island, north of the Barbarian Outpost",
+      "arrival": {
+        "x": 2503,
+        "y": 3636,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-alr",
+      "name": "Fairy ring ALR",
+      "kind": "TRANSPORT",
+      "destination": "Abyssal Area (Abyssal Space), south-east corner",
+      "arrival": {
+        "x": 3059,
+        "y": 4875,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-bkq",
+      "name": "Fairy ring BKQ",
+      "kind": "TRANSPORT",
+      "destination": "Enchanted Valley",
+      "arrival": {
+        "x": 3041,
+        "y": 4532,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-aiq",
+      "name": "Fairy ring AIQ",
+      "kind": "TRANSPORT",
+      "destination": "Mudskipper Point, near the Asgarnian Ice Dungeon",
+      "arrival": {
+        "x": 2996,
+        "y": 3114,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-blp",
+      "name": "Fairy ring BLP",
+      "kind": "TRANSPORT",
+      "destination": "TzHaar area (Mor Ul Rek)",
+      "arrival": {
+        "x": 2437,
+        "y": 5126,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-cir",
+      "name": "Fairy ring CIR",
+      "kind": "TRANSPORT",
+      "destination": "Kebos Lowlands, south of Mount Karuulm",
+      "arrival": {
+        "x": 1302,
+        "y": 3762,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The fairy ring page: the player must have visited Great Kourend at least once to access this fairy ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-djr",
+      "name": "Fairy ring DJR",
+      "kind": "TRANSPORT",
+      "destination": "Chasm of Fire, near Lizardman Canyon",
+      "arrival": {
+        "x": 1455,
+        "y": 3658,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The fairy ring page: the player must have visited Great Kourend at least once to access this fairy ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-cjq",
+      "name": "Fairy ring CJQ",
+      "kind": "TRANSPORT",
+      "destination": "The Great Conch",
+      "arrival": {
+        "x": 3178,
+        "y": 2447,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The fairy ring page: the player must have visited The Great Conch at least once to access this fairy ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "slayer-ring-fremennik-slayer-dungeon",
+      "name": "Slayer ring: Fremennik Slayer Dungeon",
+      "kind": "ITEM",
+      "destination": "Fremennik Slayer Dungeon, just inside the entrance",
+      "arrival": {
+        "x": 2802,
+        "y": 9999,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Slayer ring",
+          "itemIds": [
+            11866,
+            11867,
+            11868,
+            11869,
+            11870,
+            11871,
+            11872,
+            11873,
+            21268
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring"
+    },
+    {
+      "id": "slayer-ring-wyrmscraig-cavern",
+      "name": "Slayer ring: Wyrmscraig Cavern",
+      "kind": "ITEM",
+      "destination": "Wyrmscraig Cavern, northern end, not far from Mortimer",
+      "arrival": {
+        "x": 2581,
+        "y": 8633,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Slayer ring",
+          "itemIds": [
+            11866,
+            11867,
+            11868,
+            11869,
+            11870,
+            11871,
+            11872,
+            11873,
+            21268
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Fallen From Grace",
+          "questId": "FALLEN_FROM_GRACE",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring",
+      "sourceNote": "Teleports table: {{Map|x=2581|y=8633|r=3|mtype=square}}, requirement Fallen From Grace."
+    },
+    {
+      "id": "trollheim-teleport",
+      "name": "Trollheim Teleport",
+      "kind": "SPELL",
+      "destination": "Top of Trollheim, just outside Eadgar's cave",
+      "arrival": {
+        "x": 2890,
+        "y": 3679,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 61,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Eadgar's Ruse",
+          "questId": "EADGARS_RUSE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Trollheim_Teleport"
+    },
+    {
+      "id": "games-necklace-burthorpe",
+      "name": "Games necklace: Burthorpe",
+      "kind": "ITEM",
+      "destination": "Burthorpe Games Room",
+      "arrival": {
+        "x": 2899,
+        "y": 3553,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Games necklace",
+          "itemIds": [
+            3853,
+            3855,
+            3857,
+            3859,
+            3861,
+            3863,
+            3865,
+            3867
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Games_necklace"
+    },
+    {
+      "id": "radas-blessing-mount-karuulm",
+      "name": "Rada's blessing: Mount Karuulm",
+      "kind": "ITEM",
+      "destination": "Mount Karuulm summit, at the Karuulm Slayer Dungeon",
+      "arrival": {
+        "x": 1312,
+        "y": 3801,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival area (1310-1313, 3795-3806) on Rada's blessing 4's map, rounded; Rada's blessing 3 allows three teleports a day",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Rada's blessing 3 or 4",
+          "itemIds": [
+            22945,
+            22947
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Rada%27s_blessing_4"
+    },
+    {
+      "id": "battlefront-teleport",
+      "name": "Battlefront Teleport",
+      "kind": "SPELL",
+      "destination": "Ancient Grave, just outside the Battlefront",
+      "arrival": {
+        "x": 1347,
+        "y": 3740,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 23,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 557,
+              "name": "Earth rune",
+              "qty": 1
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Battlefront_Teleport"
+    },
+    {
+      "id": "digsite-pendant-fossil-island",
+      "name": "Digsite pendant: Fossil Island",
+      "kind": "ITEM",
+      "destination": "House on the Hill, Fossil Island",
+      "arrival": {
+        "x": 3763,
+        "y": 3869,
+        "plane": 1
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Digsite pendant",
+          "itemIds": [
+            11190,
+            11191,
+            11192,
+            11193,
+            11194
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Bone Voyage",
+          "questId": "BONE_VOYAGE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The option is unlocked by using a digsite pendant on the Strange Machine in the House on the Hill (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Digsite_pendant"
+    },
+    {
+      "id": "ring-of-dueling-ferox-enclave",
+      "name": "Ring of dueling: Ferox Enclave",
+      "kind": "ITEM",
+      "destination": "Ferox Enclave",
+      "arrival": {
+        "x": 3151,
+        "y": 3635,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of dueling",
+          "itemIds": [
+            2552,
+            2554,
+            2556,
+            2558,
+            2560,
+            2562,
+            2564,
+            2566
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_dueling"
+    },
+    {
+      "id": "spirit-tree-laguna-aurorae",
+      "name": "Spirit tree: Laguna Aurorae",
+      "kind": "TRANSPORT",
+      "destination": "Spirit tree on Laguna Aurorae",
+      "arrival": {
+        "x": 1202,
+        "y": 2786,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Pandemonium",
+          "questId": "PANDEMONIUM",
+          "state": "FINISHED"
+        },
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 58,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "Needs having moored at the island at least once, and starts from another spirit tree; how the player reaches one is not modelled."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Spirit_tree",
+      "sourceNote": "'Laguna Aurorae (requires completion of Pandemonium, 58 Sailing, and having moored at the island at least once) {{Map|1202,2786}}'; not boostable per Slayer task/Kurask ('58 Sailing{{boostable|n}}')."
+    },
+    {
+      "id": "spirit-tree-poison-waste",
+      "name": "Spirit tree: Poison Waste",
+      "kind": "TRANSPORT",
+      "destination": "Spirit tree at Incomitatus, east of the Poison Waste",
+      "arrival": {
+        "x": 2339,
+        "y": 3111,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Tree Gnome Village",
+          "questId": "TREE_GNOME_VILLAGE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "Needs partial completion of The Path of Glouphrie, and starts from another spirit tree; how the player reaches one is not modelled."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Spirit_tree"
+    },
+    {
+      "id": "trollheim-teleport-tablet",
+      "name": "Trollheim teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Top of Trollheim",
+      "arrival": {
+        "x": 2890,
+        "y": 3679,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Trollheim teleport tablet",
+          "itemIds": [
+            11747
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Trollheim_teleport_(tablet)"
+    },
+    {
+      "id": "ghommals-hilt-god-wars-dungeon",
+      "name": "Ghommal's hilt: God Wars Dungeon",
+      "kind": "ITEM",
+      "destination": "God Wars Dungeon entrance, by the large boulder",
+      "arrival": null,
+      "arrivalNote": "no map point on the hilt pages; hilt 1 allows three and hilt 2 five teleports a day, hilts 3-6 unlimited; the avernic defenders keep the hilt's benefits",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ghommal's hilt (any tier) or Ghommal's avernic defender",
+          "itemIds": [
+            25926,
+            25928,
+            25930,
+            25932,
+            25934,
+            25936,
+            27550,
+            27551,
+            27552,
+            27553
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ghommal%27s_hilt_1"
+    },
+    {
+      "id": "amulet-of-glory-al-kharid",
+      "name": "Amulet of glory: Al Kharid",
+      "kind": "ITEM",
+      "destination": "Al Kharid",
+      "arrival": {
+        "x": 3293,
+        "y": 3163,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Amulet of glory (charged, trimmed or eternal)",
+          "itemIds": [
+            1706,
+            1708,
+            1710,
+            1712,
+            11976,
+            11978,
+            10360,
+            10358,
+            10356,
+            10354,
+            11966,
+            11964,
+            19707
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Amulet_of_glory"
+    },
+    {
+      "id": "amulet-of-glory-edgeville",
+      "name": "Amulet of glory: Edgeville",
+      "kind": "ITEM",
+      "destination": "Edgeville",
+      "arrival": {
+        "x": 3087,
+        "y": 3496,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Amulet of glory (charged, trimmed or eternal)",
+          "itemIds": [
+            1706,
+            1708,
+            1710,
+            1712,
+            11976,
+            11978,
+            10360,
+            10358,
+            10356,
+            10354,
+            11966,
+            11964,
+            19707
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Amulet_of_glory"
+    },
+    {
+      "id": "amulet-of-glory-karamja",
+      "name": "Amulet of glory: Karamja",
+      "kind": "ITEM",
+      "destination": "Karamja, close to the charter ships",
+      "arrival": {
+        "x": 2918,
+        "y": 3176,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Amulet of glory (charged, trimmed or eternal)",
+          "itemIds": [
+            1706,
+            1708,
+            1710,
+            1712,
+            11976,
+            11978,
+            10360,
+            10358,
+            10356,
+            10354,
+            11966,
+            11964,
+            19707
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Amulet_of_glory"
+    },
+    {
+      "id": "amulet-of-the-eye-temple-of-the-eye",
+      "name": "Amulet of the Eye: Temple of the Eye",
+      "kind": "ITEM",
+      "destination": "Temple of the Eye, just south of the portal",
+      "arrival": {
+        "x": 3615,
+        "y": 9460,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Amulet of the Eye",
+          "itemIds": [
+            26914,
+            26990,
+            26992,
+            26994
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Amulet_of_the_eye"
+    },
+    {
+      "id": "annakarl-teleport",
+      "name": "Annakarl Teleport",
+      "kind": "SPELL",
+      "destination": "Demonic Ruins (level 47 Wilderness)",
+      "arrival": {
+        "x": 3288,
+        "y": 3888,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ANCIENT"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 90,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 565,
+              "name": "Blood rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Annakarl_Teleport"
+    },
+    {
+      "id": "annakarl-teleport-tablet",
+      "name": "Annakarl teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Demonic Ruins (level 46 Wilderness)",
+      "arrival": null,
+      "arrivalNote": "the tablet page's map is a polygon (3287-3289, 3885-3888), not a single point; the spell page's square is at 3288,3888",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Annakarl teleport",
+          "itemIds": [
+            12775
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Annakarl_teleport_(tablet)"
+    },
+    {
+      "id": "ape-atoll-teleport-arceuus",
+      "name": "Ape Atoll Teleport (Arceuus)",
+      "kind": "SPELL",
+      "destination": "Ape Atoll Dungeon",
+      "arrival": {
+        "x": 2769,
+        "y": 2703,
+        "plane": 0
+      },
+      "arrivalNote": "the spell page's destination map square is at 2769,2703 (surface, next to the dungeon entrance at 2763,2703 on the Ape Atoll Dungeon page), although the dungeon page says it takes players 'to the tunnels'",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 90,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Monkey Madness I",
+          "questId": "MONKEY_MADNESS_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 566,
+              "name": "Soul rune",
+              "qty": 2
+            },
+            {
+              "itemId": 565,
+              "name": "Blood rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ape_Atoll_Teleport_(Arceuus)"
+    },
+    {
+      "id": "ape-atoll-teleport-tablet",
+      "name": "Ape atoll teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Ape Atoll Dungeon",
+      "arrival": {
+        "x": 2771,
+        "y": 9102,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ape atoll teleport tablet",
+          "itemIds": [
+            19631
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Monkey Madness I",
+          "questId": "MONKEY_MADNESS_I",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ape_atoll_teleport_(tablet)"
+    },
+    {
+      "id": "ardougne-teleport",
+      "name": "Ardougne Teleport",
+      "kind": "SPELL",
+      "destination": "East Ardougne market",
+      "arrival": {
+        "x": 2662,
+        "y": 3305,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 51,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Plague City",
+          "questId": "PLAGUE_CITY",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ardougne_Teleport"
+    },
+    {
+      "id": "ardougne-teleport-tablet",
+      "name": "Ardougne teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "East Ardougne market",
+      "arrival": {
+        "x": 2662,
+        "y": 3305,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ardougne teleport tablet",
+          "itemIds": [
+            8011
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ardougne_teleport_(tablet)"
+    },
+    {
+      "id": "barrows-teleport",
+      "name": "Barrows Teleport",
+      "kind": "SPELL",
+      "destination": "Barrows, next to the entrance",
+      "arrival": {
+        "x": 3564,
+        "y": 3315,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 83,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "Receiving Drezel's warning is also required to use the teleport (not readable by the plugin)."
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 566,
+              "name": "Soul rune",
+              "qty": 2
+            },
+            {
+              "itemId": 565,
+              "name": "Blood rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Barrows_Teleport"
+    },
+    {
+      "id": "barrows-teleport-tablet",
+      "name": "Barrows teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Barrows",
+      "arrival": {
+        "x": 3565,
+        "y": 3314,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Barrows teleport",
+          "itemIds": [
+            19629
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The player must have passed through the barrier to Morytania at least once (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Barrows_teleport_(tablet)"
+    },
+    {
+      "id": "burning-amulet-bandit-camp",
+      "name": "Burning amulet: Bandit Camp (level 17 Wilderness)",
+      "kind": "ITEM",
+      "destination": "Bandit Camp (level 17 Wilderness)",
+      "arrival": {
+        "x": 3038,
+        "y": 3651,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Burning amulet",
+          "itemIds": [
+            21166,
+            21169,
+            21171,
+            21173,
+            21175
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Burning_amulet"
+    },
+    {
+      "id": "burning-amulet-chaos-temple",
+      "name": "Burning amulet: Chaos Temple (level 15 Wilderness)",
+      "kind": "ITEM",
+      "destination": "Chaos Temple (level 15 Wilderness)",
+      "arrival": {
+        "x": 3234,
+        "y": 3634,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Burning amulet",
+          "itemIds": [
+            21166,
+            21169,
+            21171,
+            21173,
+            21175
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Burning_amulet"
+    },
+    {
+      "id": "burning-amulet-lava-maze",
+      "name": "Burning amulet: Lava Maze (level 41 Wilderness)",
+      "kind": "ITEM",
+      "destination": "Lava Maze (level 41 Wilderness)",
+      "arrival": {
+        "x": 3028,
+        "y": 3842,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Burning amulet",
+          "itemIds": [
+            21166,
+            21169,
+            21171,
+            21173,
+            21175
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Burning_amulet"
+    },
+    {
+      "id": "calcified-moth-cam-torum",
+      "name": "Calcified moth: Cam Torum",
+      "kind": "ITEM",
+      "destination": "Cam Torum",
+      "arrival": {
+        "x": 1439,
+        "y": 9550,
+        "plane": 1
+      },
+      "arrivalNote": "TeleportLocationLine x=1439 y=9550 plane=1 (r=6); the Cam Torum page's own map uses plane 0",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Calcified moth",
+          "itemIds": [
+            29090
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Perilous Moons",
+              "questId": "PERILOUS_MOONS",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Perilous Moons, up through killing the Sulphur Nagua to receive permission to enter the city."
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Calcified_moth"
+    },
+    {
+      "id": "carrallanger-teleport",
+      "name": "Carrallanger Teleport",
+      "kind": "SPELL",
+      "destination": "Graveyard of Shadows (level 19 Wilderness)",
+      "arrival": {
+        "x": 3158,
+        "y": 3666,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ANCIENT"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 84,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 566,
+              "name": "Soul rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Carrallanger_Teleport"
+    },
+    {
+      "id": "carrallanger-teleport-tablet",
+      "name": "Carrallanger teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Graveyard of Shadows (level 19 Wilderness)",
+      "arrival": {
+        "x": 3158,
+        "y": 3666,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Carrallanger teleport",
+          "itemIds": [
+            12776
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Carrallanger_teleport_(tablet)"
+    },
+    {
+      "id": "cemetery-teleport-tablet",
+      "name": "Cemetery teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "The Forgotten Cemetery (level 31 Wilderness)",
+      "arrival": {
+        "x": 2980,
+        "y": 3763,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Cemetery teleport",
+          "itemIds": [
+            19627
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Cemetery_teleport_(tablet)"
+    },
+    {
+      "id": "cemetery-teleport",
+      "name": "Cemetery Teleport",
+      "kind": "SPELL",
+      "destination": "The Forgotten Cemetery (level 31 Wilderness)",
+      "arrival": {
+        "x": 2980,
+        "y": 3763,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 71,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 566,
+              "name": "Soul rune",
+              "qty": 1
+            },
+            {
+              "itemId": 565,
+              "name": "Blood rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Cemetery_Teleport"
+    },
+    {
+      "id": "games-necklace-corporeal-beast",
+      "name": "Games necklace: Corporeal Beast",
+      "kind": "ITEM",
+      "destination": "Corporeal Beast's Lair (leave through the cave exit into the Wilderness)",
+      "arrival": null,
+      "arrivalNote": "the necklace page maps the arrival inside the lair (2967,4254, its own map 10031), not on the Wilderness surface; routes continue from the lair's Wilderness entrance",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Games necklace",
+          "itemIds": [
+            3853,
+            3855,
+            3857,
+            3859,
+            3861,
+            3863,
+            3865,
+            3867
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Games_necklace"
+    },
+    {
+      "id": "lever-deserted-keep",
+      "name": "Lever (Edgeville or Ardougne) to the Deserted Keep",
+      "kind": "TRANSPORT",
+      "destination": "Deserted Keep (level 50-54 Wilderness)",
+      "arrival": null,
+      "arrivalNote": "the pages map the Deserted Keep lever (3153,3923) and the keep, but not the tile the player arrives on",
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "Starts at the lever in Edgeville (south of the bank) or East Ardougne; getting to the lever is not modelled. A knife or slash weapon is needed to cut the web to leave the keep."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Lever_(Edgeville)"
+    },
+    {
+      "id": "house-obelisk-level-19",
+      "name": "House obelisk: level 19 Wilderness obelisk",
+      "kind": "TRANSPORT",
+      "destination": "Wilderness obelisk, level 19 Wilderness (east of the Graveyard of Shadows)",
+      "arrival": {
+        "x": 3227,
+        "y": 3667,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the obelisk's square on the Wilderness Obelisk page's locations table map",
+      "requirements": [
+        {
+          "type": "diary",
+          "region": "WILDERNESS",
+          "tier": "HARD"
+        },
+        {
+          "type": "unknown",
+          "note": "Starts from an obelisk built in the superior garden of the player's house (80 Construction); the plugin cannot see the house."
+        }
+      ],
+      "requirementsNote": "Obelisk (Construction) page: the house obelisk teleports to a random Wilderness obelisk unless the hard Wilderness Diary is completed, which lets the player select the destination. Counted as two teleports (house teleport, then the obelisk).",
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_Obelisk"
+    },
+    {
+      "id": "house-obelisk-level-35",
+      "name": "House obelisk: level 35 Wilderness obelisk",
+      "kind": "TRANSPORT",
+      "destination": "Wilderness obelisk, level 35 Wilderness (south of the Lava Maze)",
+      "arrival": {
+        "x": 3106,
+        "y": 3794,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the obelisk's square on the Wilderness Obelisk page's locations table map",
+      "requirements": [
+        {
+          "type": "diary",
+          "region": "WILDERNESS",
+          "tier": "HARD"
+        },
+        {
+          "type": "unknown",
+          "note": "Starts from an obelisk built in the superior garden of the player's house (80 Construction); the plugin cannot see the house."
+        }
+      ],
+      "requirementsNote": "Obelisk (Construction) page: the house obelisk teleports to a random Wilderness obelisk unless the hard Wilderness Diary is completed, which lets the player select the destination. Counted as two teleports (house teleport, then the obelisk).",
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_Obelisk"
+    },
+    {
+      "id": "house-obelisk-level-44",
+      "name": "House obelisk: level 44 Wilderness obelisk",
+      "kind": "TRANSPORT",
+      "destination": "Wilderness obelisk, level 44 Wilderness (west of the Lava Maze)",
+      "arrival": {
+        "x": 2980,
+        "y": 3867,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the obelisk's square on the Wilderness Obelisk page's locations table map",
+      "requirements": [
+        {
+          "type": "diary",
+          "region": "WILDERNESS",
+          "tier": "HARD"
+        },
+        {
+          "type": "unknown",
+          "note": "Starts from an obelisk built in the superior garden of the player's house (80 Construction); the plugin cannot see the house."
+        }
+      ],
+      "requirementsNote": "Obelisk (Construction) page: the house obelisk teleports to a random Wilderness obelisk unless the hard Wilderness Diary is completed, which lets the player select the destination. Counted as two teleports (house teleport, then the obelisk).",
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_Obelisk"
+    },
+    {
+      "id": "house-obelisk-level-50",
+      "name": "House obelisk: level 50 Wilderness obelisk",
+      "kind": "TRANSPORT",
+      "destination": "Wilderness obelisk, level 50 Wilderness (near the Rogues' Castle and the Chaos Elemental)",
+      "arrival": {
+        "x": 3307,
+        "y": 3916,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the obelisk's square on the Wilderness Obelisk page's locations table map",
+      "requirements": [
+        {
+          "type": "diary",
+          "region": "WILDERNESS",
+          "tier": "HARD"
+        },
+        {
+          "type": "unknown",
+          "note": "Starts from an obelisk built in the superior garden of the player's house (80 Construction); the plugin cannot see the house."
+        }
+      ],
+      "requirementsNote": "Obelisk (Construction) page: the house obelisk teleports to a random Wilderness obelisk unless the hard Wilderness Diary is completed, which lets the player select the destination. Counted as two teleports (house teleport, then the obelisk).",
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_Obelisk"
+    },
+    {
+      "id": "colossal-wyrm-teleport-scroll",
+      "name": "Colossal wyrm teleport scroll",
+      "kind": "ITEM",
+      "destination": "Colossal Wyrm Remains, Avium Savannah",
+      "arrival": {
+        "x": 1641,
+        "y": 2921,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Colossal wyrm teleport scroll",
+          "itemIds": [
+            30040
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Children of the Sun",
+          "questId": "CHILDREN_OF_THE_SUN",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "Only usable once the player has visited Varlamore after completing Children of the Sun (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Colossal_wyrm_teleport_scroll"
+    },
+    {
+      "id": "combat-bracelet-edgeville-monastery",
+      "name": "Combat bracelet: Edgeville Monastery",
+      "kind": "ITEM",
+      "destination": "Edgeville Monastery",
+      "arrival": {
+        "x": 3052,
+        "y": 3490,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Combat bracelet",
+          "itemIds": [
+            11124,
+            11122,
+            11120,
+            11118,
+            11974,
+            11972
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Combat_bracelet"
+    },
+    {
+      "id": "dareeyak-teleport",
+      "name": "Dareeyak Teleport",
+      "kind": "SPELL",
+      "destination": "Ruins (west), level 23 Wilderness",
+      "arrival": {
+        "x": 2968,
+        "y": 3696,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ANCIENT"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 78,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 3
+            },
+            {
+              "itemId": 556,
+              "name": "Air rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Dareeyak_Teleport"
+    },
+    {
+      "id": "dareeyak-teleport-tablet",
+      "name": "Dareeyak teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Ruins (west), level 23 Wilderness",
+      "arrival": {
+        "x": 2968,
+        "y": 3696,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Dareeyak teleport",
+          "itemIds": [
+            12777
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Dareeyak_teleport_(tablet)"
+    },
+    {
+      "id": "drakans-medallion-castle-drakan",
+      "name": "Drakan's medallion: Castle Drakan",
+      "kind": "ITEM",
+      "destination": "Portal inside Castle Drakan (leads to Vampyrium)",
+      "arrival": {
+        "x": 3166,
+        "y": 7711,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Drakan's medallion",
+          "itemIds": [
+            22400
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "The Castle Drakan teleport is unlocked by inspecting the shrine inside the castle (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Drakan%27s_medallion"
+    },
+    {
+      "id": "drakans-medallion-darkmeyer",
+      "name": "Drakan's medallion: Darkmeyer",
+      "kind": "ITEM",
+      "destination": "Darkmeyer, upper tier",
+      "arrival": {
+        "x": 3592,
+        "y": 3337,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Drakan's medallion",
+          "itemIds": [
+            22400
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Sins of the Father",
+          "questId": "SINS_OF_THE_FATHER",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Drakan%27s_medallion",
+      "sourceNote": "{{TeleportLocationLine|name=[[Darkmeyer]]|x=3592|y=3337}}; 'Unlocked by completing Sins of the Father'."
+    },
+    {
+      "id": "drakans-medallion-ver-sinhaza",
+      "name": "Drakan's medallion: Ver Sinhaza",
+      "kind": "ITEM",
+      "destination": "Ver Sinhaza",
+      "arrival": {
+        "x": 3649,
+        "y": 3230,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Drakan's medallion",
+          "itemIds": [
+            22400
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Drakan%27s_medallion",
+      "sourceNote": "{{TeleportLocationLine|name=[[Ver Sinhaza]]|x=3649|y=3230}}"
+    },
+    {
+      "id": "draynor-manor-teleport",
+      "name": "Draynor Manor Teleport",
+      "kind": "SPELL",
+      "destination": "Front doors of Draynor Manor",
+      "arrival": {
+        "x": 3109,
+        "y": 3351,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival polygon (3107-3111, 3349-3354) on the spell page's map, rounded down",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 17,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 557,
+              "name": "Earth rune",
+              "qty": 1
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Draynor_Manor_Teleport"
+    },
+    {
+      "id": "draynor-manor-teleport-tablet",
+      "name": "Draynor manor teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Draynor Manor",
+      "arrival": {
+        "x": 3109,
+        "y": 3352,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival area (3108-3110, 3350-3353) on the tablet page's map, rounded",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Draynor manor teleport",
+          "itemIds": [
+            19615
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Draynor_manor_teleport_(tablet)"
+    },
+    {
+      "id": "ectophial-ectofuntus",
+      "name": "Ectophial: Ectofuntus",
+      "kind": "ITEM",
+      "destination": "Ectofuntus, outside Port Phasmatys",
+      "arrival": {
+        "x": 3660,
+        "y": 3522,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the 12x3 destination rectangle on the item page's map",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ectophial",
+          "itemIds": [
+            4251
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ectophial"
+    },
+    {
+      "id": "fairy-ring-ais",
+      "name": "Fairy ring AIS",
+      "kind": "TRANSPORT",
+      "destination": "Auburn Valley, Varlamore",
+      "arrival": {
+        "x": 1430,
+        "y": 3323,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "quest",
+          "quest": "Children of the Sun",
+          "questId": "CHILDREN_OF_THE_SUN",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The fairy ring page: requires having travelled to Civitas illa Fortis via Regulus Cento (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-ajp",
+      "name": "Fairy ring AJP",
+      "kind": "TRANSPORT",
+      "destination": "Varlamore: Avium Savannah",
+      "arrival": {
+        "x": 1651,
+        "y": 3010,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "quest",
+          "quest": "Children of the Sun",
+          "questId": "CHILDREN_OF_THE_SUN",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "Requires having travelled to Civitas illa Fortis via Regulus Cento after Children of the Sun (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-ajq",
+      "name": "Fairy ring AJQ",
+      "kind": "TRANSPORT",
+      "destination": "Cave south of Dorgesh-Kaan (Dorgesh-Kaan South Dungeon)",
+      "arrival": {
+        "x": 2735,
+        "y": 5221,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "quest",
+          "quest": "Death to the Dorgeshuun",
+          "questId": "DEATH_TO_THE_DORGESHUUN",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-akr",
+      "name": "Fairy ring AKR",
+      "kind": "TRANSPORT",
+      "destination": "Hosidius Vinery, Great Kourend",
+      "arrival": {
+        "x": 1827,
+        "y": 3538,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The fairy ring page: the player must have visited Great Kourend at least once to access this fairy ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-aks",
+      "name": "Fairy ring AKS",
+      "kind": "TRANSPORT",
+      "destination": "Feldip Hills, Feldip Hunter area",
+      "arrival": {
+        "x": 2571,
+        "y": 2956,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-bjp",
+      "name": "Fairy ring BJP",
+      "kind": "TRANSPORT",
+      "destination": "Isle of Souls, northern coast",
+      "arrival": {
+        "x": 2267,
+        "y": 2976,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-bks",
+      "name": "Fairy ring BKS",
+      "kind": "TRANSPORT",
+      "destination": "Zanaris",
+      "arrival": {
+        "x": 2412,
+        "y": 4434,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-blr",
+      "name": "Fairy ring BLR",
+      "kind": "TRANSPORT",
+      "destination": "Kandarin, Legends' Guild",
+      "arrival": {
+        "x": 2740,
+        "y": 3351,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-bls",
+      "name": "Fairy ring BLS",
+      "kind": "TRANSPORT",
+      "destination": "Kebos Lowlands, south of Mount Quidamortem, by the rowboat to the Stranglewood",
+      "arrival": {
+        "x": 1295,
+        "y": 3493,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-cip",
+      "name": "Fairy ring CIP",
+      "kind": "TRANSPORT",
+      "destination": "Miscellania",
+      "arrival": {
+        "x": 2513,
+        "y": 3884,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "quest",
+          "quest": "The Fremennik Trials",
+          "questId": "THE_FREMENNIK_TRIALS",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-ciq",
+      "name": "Fairy ring CIQ",
+      "kind": "TRANSPORT",
+      "destination": "Kandarin, north-west of Yanille",
+      "arrival": {
+        "x": 2528,
+        "y": 3127,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-ckr",
+      "name": "Fairy ring CKR",
+      "kind": "TRANSPORT",
+      "destination": "Karamja, south of Tai Bwo Wannai Village",
+      "arrival": {
+        "x": 2801,
+        "y": 3003,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-dip",
+      "name": "Fairy ring DIP",
+      "kind": "TRANSPORT",
+      "destination": "Abyssal Nexus (Abyssal Sire)",
+      "arrival": {
+        "x": 3037,
+        "y": 4763,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-djp",
+      "name": "Fairy ring DJP",
+      "kind": "TRANSPORT",
+      "destination": "Kandarin, Tower of Life (south of East Ardougne)",
+      "arrival": {
+        "x": 2658,
+        "y": 3230,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-dkp",
+      "name": "Fairy ring DKP",
+      "kind": "TRANSPORT",
+      "destination": "Karamja, by the gnome glider",
+      "arrival": {
+        "x": 2900,
+        "y": 3111,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-dks",
+      "name": "Fairy ring DKS",
+      "kind": "TRANSPORT",
+      "destination": "Polar Hunter area, west of Rellekka (Keldagrim entrance)",
+      "arrival": {
+        "x": 2744,
+        "y": 3719,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-dlp",
+      "name": "Fairy ring DLP",
+      "kind": "TRANSPORT",
+      "destination": "Grimstone Dungeon",
+      "arrival": {
+        "x": 2923,
+        "y": 10454,
+        "plane": 0
+      },
+      "arrivalNote": "code table map uses mapID=51 (the Grimstone Dungeon map)",
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "Available once Grimstone has been visited (moored at least once)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "fairy-ring-dlq",
+      "name": "Fairy ring DLQ",
+      "kind": "TRANSPORT",
+      "destination": "Kharidian Desert, north of Nardah",
+      "arrival": {
+        "x": 3423,
+        "y": 3016,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring"
+    },
+    {
+      "id": "falador-teleport",
+      "name": "Falador Teleport",
+      "kind": "SPELL",
+      "destination": "Falador",
+      "arrival": {
+        "x": 2964,
+        "y": 3378,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 37,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 1
+            },
+            {
+              "itemId": 556,
+              "name": "Air rune",
+              "qty": 3
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Falador_Teleport"
+    },
+    {
+      "id": "falador-teleport-tablet",
+      "name": "Falador teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Falador",
+      "arrival": {
+        "x": 2964,
+        "y": 3378,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Falador teleport tablet",
+          "itemIds": [
+            8009
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Falador_teleport_(tablet)"
+    },
+    {
+      "id": "fremennik-sea-boots-4-rellekka",
+      "name": "Fremennik sea boots 4: Rellekka",
+      "kind": "ITEM",
+      "destination": "Rellekka",
+      "arrival": {
+        "x": 2643,
+        "y": 3675,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Fremennik sea boots 4",
+          "itemIds": [
+            13132
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fremennik_sea_boots_4"
+    },
+    {
+      "id": "games-necklace-barbarian-outpost",
+      "name": "Games necklace: Barbarian Outpost",
+      "kind": "ITEM",
+      "destination": "Barbarian Outpost",
+      "arrival": {
+        "x": 2520,
+        "y": 3571,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Games necklace",
+          "itemIds": [
+            3853,
+            3855,
+            3857,
+            3859,
+            3861,
+            3863,
+            3865,
+            3867
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Games_necklace"
+    },
+    {
+      "id": "ghorrock-teleport",
+      "name": "Ghorrock Teleport",
+      "kind": "SPELL",
+      "destination": "Frozen Waste Plateau (level 44 Wilderness)",
+      "arrival": {
+        "x": 2976,
+        "y": 3872,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival polygon (2974-2979, 3870-3875) on the spell page's map, rounded down",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ANCIENT"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 96,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 8
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ghorrock_Teleport"
+    },
+    {
+      "id": "ghorrock-teleport-tablet",
+      "name": "Ghorrock teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Frozen Waste Plateau (level 45 Wilderness)",
+      "arrival": {
+        "x": 2974,
+        "y": 3873,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ghorrock teleport",
+          "itemIds": [
+            12778
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ghorrock_teleport_(tablet)"
+    },
+    {
+      "id": "giantsoul-amulet-obors-lair",
+      "name": "Giantsoul amulet: Obor's lair",
+      "kind": "ITEM",
+      "destination": "Entrance of Obor's lair, Edgeville Dungeon hill giant area",
+      "arrival": {
+        "x": 3096,
+        "y": 9833,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Giantsoul amulet (charged)",
+          "itemIds": [
+            30638
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Giantsoul_amulet"
+    },
+    {
+      "id": "icy-basalt-weiss",
+      "name": "Icy basalt: Weiss",
+      "kind": "ITEM",
+      "destination": "Weiss, near the herb patches",
+      "arrival": null,
+      "arrivalNote": "the icy basalt and Weiss pages give no map of the arrival point",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Icy basalt",
+          "itemIds": [
+            22599
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Making Friends with My Arm",
+          "questId": "MAKING_FRIENDS_WITH_MY_ARM",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Icy_basalt"
+    },
+    {
+      "id": "ice-plateau-teleport",
+      "name": "Ice Plateau Teleport",
+      "kind": "SPELL",
+      "destination": "Ice Plateau (level 53 Wilderness)",
+      "arrival": {
+        "x": 2975,
+        "y": 3938,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "LUNAR"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 89,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Lunar Diplomacy",
+          "questId": "LUNAR_DIPLOMACY",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 3
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 8
+            },
+            {
+              "itemId": 9075,
+              "name": "Astral rune",
+              "qty": 3
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ice_Plateau_Teleport"
+    },
+    {
+      "id": "iorwerth-camp-teleport",
+      "name": "Iorwerth camp teleport",
+      "kind": "ITEM",
+      "destination": "Iorwerth Camp",
+      "arrival": {
+        "x": 2194,
+        "y": 3258,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Iorwerth camp teleport",
+          "itemIds": [
+            12410
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Regicide",
+          "questId": "REGICIDE",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Iorwerth_camp_teleport"
+    },
+    {
+      "id": "key-master-teleport",
+      "name": "Key master teleport",
+      "kind": "ITEM",
+      "destination": "Next to the Key Master in Cerberus' Lair",
+      "arrival": {
+        "x": 1310,
+        "y": 1250,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Key master teleport",
+          "itemIds": [
+            13249
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Key_master_teleport"
+    },
+    {
+      "id": "kharedsts-memoirs-lunch-by-the-lancalliums",
+      "name": "Kharedst's memoirs: Lunch by the Lancalliums",
+      "kind": "ITEM",
+      "destination": "By the River Hos, Hosidius",
+      "arrival": {
+        "x": 1713,
+        "y": 3612,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Kharedst's memoirs or Book of the Dead",
+          "itemIds": [
+            21760,
+            25818
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "The Depths of Despair",
+          "questId": "THE_DEPTHS_OF_DESPAIR",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The teleport is unlocked by adding the Lunch by the Lancalliums page to the book (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Kharedst%27s_memoirs"
+    },
+    {
+      "id": "lassar-teleport",
+      "name": "Lassar Teleport",
+      "kind": "SPELL",
+      "destination": "Top of Ice Mountain",
+      "arrival": {
+        "x": 3005,
+        "y": 3471,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival area (3002-3007, 3468-3473) on the spell page's map, rounded",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ANCIENT"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 72,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 4
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Lassar_Teleport"
+    },
+    {
+      "id": "lassar-teleport-tablet",
+      "name": "Lassar teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Top of Ice Mountain",
+      "arrival": {
+        "x": 3002,
+        "y": 3470,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Lassar teleport",
+          "itemIds": [
+            12780
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Lassar_teleport_(tablet)"
+    },
+    {
+      "id": "lumbridge-teleport",
+      "name": "Lumbridge Teleport",
+      "kind": "SPELL",
+      "destination": "Lumbridge Castle courtyard",
+      "arrival": {
+        "x": 3221,
+        "y": 3218,
+        "plane": 0
+      },
+      "arrivalNote": "the spell page maps the arrival area as a polygon (x 3219-3224, y 3216-3221); 3221,3218 is a vertex of it and the point the Lumbridge teleport (tablet) page marks",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 31,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 556,
+              "name": "Air rune",
+              "qty": 3
+            },
+            {
+              "itemId": 557,
+              "name": "Earth rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Lumbridge_Teleport"
+    },
+    {
+      "id": "lumbridge-teleport-tablet",
+      "name": "Lumbridge teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Lumbridge Castle courtyard",
+      "arrival": {
+        "x": 3221,
+        "y": 3218,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Lumbridge teleport tablet",
+          "itemIds": [
+            8008
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Lumbridge_teleport_(tablet)"
+    },
+    {
+      "id": "mind-altar-teleport",
+      "name": "Mind Altar Teleport",
+      "kind": "SPELL",
+      "destination": "Entrance of the Mind Altar",
+      "arrival": {
+        "x": 2979,
+        "y": 3510,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ARCEUUS"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 28,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 558,
+              "name": "Mind rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Mind_Altar_Teleport"
+    },
+    {
+      "id": "moonclan-teleport",
+      "name": "Moonclan Teleport",
+      "kind": "SPELL",
+      "destination": "Lunar Isle, gate to the village",
+      "arrival": {
+        "x": 2113,
+        "y": 3915,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "LUNAR"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 69,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Lunar Diplomacy",
+          "questId": "LUNAR_DIPLOMACY",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 557,
+              "name": "Earth rune",
+              "qty": 2
+            },
+            {
+              "itemId": 9075,
+              "name": "Astral rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Moonclan_Teleport"
+    },
+    {
+      "id": "mortton-teleport",
+      "name": "Mort'ton teleport (scroll)",
+      "kind": "ITEM",
+      "destination": "Centre of Mort'ton",
+      "arrival": {
+        "x": 3488,
+        "y": 3288,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Mort'ton teleport",
+          "itemIds": [
+            12406
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "Only usable once the player has spoken to Drezel after completing Priest in Peril (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Mort%27ton_teleport"
+    },
+    {
+      "id": "mos-le-harmless-teleport",
+      "name": "Mos le'harmless teleport (scroll)",
+      "kind": "ITEM",
+      "destination": "Mos Le'Harmless, north gate",
+      "arrival": {
+        "x": 3701,
+        "y": 2996,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Mos le'harmless teleport",
+          "itemIds": [
+            12411
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Cabin Fever",
+          "questId": "CABIN_FEVER",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Mos_le%27harmless_teleport"
+    },
+    {
+      "id": "nardah-teleport",
+      "name": "Nardah teleport (scroll)",
+      "kind": "ITEM",
+      "destination": "Nardah",
+      "arrival": {
+        "x": 3419,
+        "y": 2917,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Nardah teleport",
+          "itemIds": [
+            12402
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Nardah_teleport"
+    },
+    {
+      "id": "paddewwa-teleport",
+      "name": "Paddewwa Teleport",
+      "kind": "SPELL",
+      "destination": "Edgeville Dungeon",
+      "arrival": {
+        "x": 3097,
+        "y": 9881,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "ANCIENT"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 54,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure I",
+          "questId": "DESERT_TREASURE_I",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 556,
+              "name": "Air rune",
+              "qty": 1
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Paddewwa_Teleport"
+    },
+    {
+      "id": "pendant-of-ates-nemus-retreat",
+      "name": "Pendant of Ates: Nemus Retreat, south of the town",
+      "kind": "ITEM",
+      "destination": "Nemus Retreat, south of the town",
+      "arrival": {
+        "x": 1364,
+        "y": 3277,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Pendant of Ates (charged)",
+          "itemIds": [
+            29893
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "The statue of Ates at this location must have been activated."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Pendant_of_Ates"
+    },
+    {
+      "id": "pendant-of-ates-twilight-temple",
+      "name": "Pendant of Ates: Twilight Temple, east of the Tower of Ascension",
+      "kind": "ITEM",
+      "destination": "Twilight Temple, east of the Tower of Ascension",
+      "arrival": {
+        "x": 1668,
+        "y": 3223,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Pendant of Ates (charged)",
+          "itemIds": [
+            29893
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "The statue of Ates at this location must have been activated."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Pendant_of_Ates"
+    },
+    {
+      "id": "pendant-of-ates-ralos-rise",
+      "name": "Pendant of Ates: Ralos' Rise, east of the exposed altar",
+      "kind": "ITEM",
+      "destination": "Ralos' Rise, east of the exposed altar",
+      "arrival": {
+        "x": 1459,
+        "y": 3138,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Pendant of Ates (charged)",
+          "itemIds": [
+            29893
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "The statue of Ates at this location must have been activated."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Pendant_of_Ates"
+    },
+    {
+      "id": "civitas-illa-fortis-teleport",
+      "name": "Civitas illa Fortis Teleport",
+      "kind": "SPELL",
+      "destination": "Civitas illa Fortis",
+      "arrival": {
+        "x": 1682,
+        "y": 3134,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival area (1679-1684, 3131-3136) on the spell page's map, rounded",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 54,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Twilight's Promise",
+          "questId": "TWILIGHTS_PROMISE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 2
+            },
+            {
+              "itemId": 557,
+              "name": "Earth rune",
+              "qty": 1
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Civitas_illa_Fortis_Teleport"
+    },
+    {
+      "id": "pharaohs-sceptre-jalsavrah",
+      "name": "Pharaoh's sceptre: Jalsavrah (Pyramid Plunder)",
+      "kind": "ITEM",
+      "destination": "Pyramid Plunder starting lobby, Jalsavrah (Sophanem)",
+      "arrival": null,
+      "arrivalNote": "The teleport location table pin (1934,4428, plane 3, mapID 10129) is the Pyramid Plunder lobby, a separate map area from the Sophanem surface, so no surface arrival point is given",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Pharaoh's sceptre (charged)",
+          "itemIds": [
+            26948,
+            26950
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Pharaoh%27s_sceptre"
+    },
+    {
+      "id": "fairy-ring-akp",
+      "name": "Fairy ring AKP",
+      "kind": "TRANSPORT",
+      "destination": "Kharidian Desert: Necropolis island, south of Sophanem",
+      "arrival": {
+        "x": 3284,
+        "y": 2705,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "assumption",
+          "assumption": "HOUSE_FAIRY_RING"
+        },
+        {
+          "type": "quest",
+          "quest": "Fairytale I - Growing Pains",
+          "questId": "FAIRYTALE_I__GROWING_PAINS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dramen staff or lunar staff",
+              "itemIds": [
+                772,
+                9084
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "LUMBRIDGE",
+              "tier": "ELITE"
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "Unlocked by entering the Necropolis at the beginning of Beneath Cursed Sands (not readable by the plugin)."
+        },
+        {
+          "type": "skill",
+          "skill": "AGILITY",
+          "level": 62,
+          "boostable": false
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Fairy_ring",
+      "sourceNote": "The ring is on an island: 'Requires 62 Agility to cross' (Necropolis, Sophanem pages) via the Necropolis stepping stones (https://oldschool.runescape.wiki/w/Stepping_stone_(Necropolis)). No page states whether the level can be boosted, so it is treated as unboostable."
+    },
+    {
+      "id": "desert-amulet-4-nardah",
+      "name": "Desert amulet 4: Nardah (Temple of Elidinis)",
+      "kind": "ITEM",
+      "destination": "Nardah, inside the shrine to Elidinis",
+      "arrival": {
+        "x": 3426,
+        "y": 2927,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Desert amulet 4",
+          "itemIds": [
+            13136
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Desert_amulet_4",
+      "sourceNote": "Unlimited Nardah teleports. Desert amulets 2 and 3 have only one daily Nardah teleport (not readable by the plugin), so they are not included."
+    },
+    {
+      "id": "mythical-cape-myths-guild",
+      "name": "Mythical cape: Myths' Guild",
+      "kind": "ITEM",
+      "destination": "Myths' Guild",
+      "arrival": {
+        "x": 2457,
+        "y": 2850,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Mythical cape",
+          "itemIds": [
+            22114
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Mythical_cape",
+      "sourceNote": "Teleport destination map {{Map|2457,2850|mtype=square}}; 'can only be worn by those who have completed the Dragon Slayer II quest'."
+    },
+    {
+      "id": "pollnivneach-teleport",
+      "name": "Pollnivneach teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Just outside the Pollnivneach house portal",
+      "arrival": {
+        "x": 3340,
+        "y": 3004,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Pollnivneach teleport",
+          "itemIds": [
+            11743
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Pollnivneach_teleport"
+    },
+    {
+      "id": "royal-seed-pod-grand-tree",
+      "name": "Royal seed pod: Grand Tree",
+      "kind": "ITEM",
+      "destination": "The Grand Tree, Tree Gnome Stronghold",
+      "arrival": null,
+      "arrivalNote": "the royal seed pod page has no map of the arrival point",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Royal seed pod",
+          "itemIds": [
+            19564
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Royal_seed_pod"
+    },
+    {
+      "id": "rellekka-teleport-tablet",
+      "name": "Rellekka teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Just outside the Rellekka house portal",
+      "arrival": {
+        "x": 2670,
+        "y": 3631,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Rellekka teleport",
+          "itemIds": [
+            11744
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Rellekka_Teleport"
+    },
+    {
+      "id": "revenant-cave-teleport",
+      "name": "Revenant cave teleport",
+      "kind": "ITEM",
+      "destination": "A Revenant Caves entrance of the player's choice (level 17, 26 or 40 Wilderness)",
+      "arrival": null,
+      "arrivalNote": "the scroll page has no map; it names the three entrances (Cavern level 17/40, Crevice level 26), which are mapped on their own pages",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Revenant cave teleport",
+          "itemIds": [
+            21802
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Revenant_cave_teleport"
+    },
+    {
+      "id": "ring-of-dueling-castle-wars",
+      "name": "Ring of dueling: Castle Wars",
+      "kind": "ITEM",
+      "destination": "Castle Wars Arena",
+      "arrival": {
+        "x": 2440,
+        "y": 3090,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of dueling",
+          "itemIds": [
+            2552,
+            2554,
+            2556,
+            2558,
+            2560,
+            2562,
+            2564,
+            2566
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_dueling"
+    },
+    {
+      "id": "ring-of-dueling-emirs-arena",
+      "name": "Ring of dueling: Emir's Arena",
+      "kind": "ITEM",
+      "destination": "Emir's Arena, north-east of Al Kharid",
+      "arrival": {
+        "x": 3315,
+        "y": 3235,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of dueling",
+          "itemIds": [
+            2552,
+            2554,
+            2556,
+            2558,
+            2560,
+            2562,
+            2564,
+            2566
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_dueling"
+    },
+    {
+      "id": "ring-of-shadows-ghorrock-dungeon",
+      "name": "Ring of shadows: Ghorrock Dungeon",
+      "kind": "ITEM",
+      "destination": "Ghorrock Dungeon",
+      "arrival": {
+        "x": 2912,
+        "y": 10336,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of shadows (charged)",
+          "itemIds": [
+            28327
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The teleport is unlocked by using the frozen tablet on the ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_shadows"
+    },
+    {
+      "id": "ring-of-shadows-lassar-undercity",
+      "name": "Ring of shadows: Lassar Undercity",
+      "kind": "ITEM",
+      "destination": "Lassar Undercity, palace",
+      "arrival": {
+        "x": 2588,
+        "y": 6435,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of shadows (charged)",
+          "itemIds": [
+            28327
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The teleport is unlocked by using the sirenic tablet on the ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_shadows"
+    },
+    {
+      "id": "ring-of-shadows-the-scar",
+      "name": "Ring of shadows: The Scar",
+      "kind": "ITEM",
+      "destination": "The Scar",
+      "arrival": {
+        "x": 2019,
+        "y": 6434,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of shadows (charged)",
+          "itemIds": [
+            28327
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The teleport is unlocked by using the scarred tablet on the ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_shadows"
+    },
+    {
+      "id": "ring-of-shadows-the-stranglewood",
+      "name": "Ring of shadows: The Stranglewood",
+      "kind": "ITEM",
+      "destination": "The Stranglewood, temple entrance",
+      "arrival": {
+        "x": 1175,
+        "y": 3424,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of shadows (charged)",
+          "itemIds": [
+            28327
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The teleport is unlocked by using the strangled tablet on the ring (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_shadows"
+    },
+    {
+      "id": "ring-of-the-elements-water-altar",
+      "name": "Ring of the elements: Water Altar",
+      "kind": "ITEM",
+      "destination": "West of the Water Altar entrance, Lumbridge Swamp",
+      "arrival": {
+        "x": 3170,
+        "y": 3155,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of the elements (charged)",
+          "itemIds": [
+            26818
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_the_elements"
+    },
+    {
+      "id": "ring-of-wealth-falador-park",
+      "name": "Ring of wealth: Falador Park",
+      "kind": "ITEM",
+      "destination": "Falador Park",
+      "arrival": {
+        "x": 2995,
+        "y": 3375,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of wealth (charged, incl. imbued)",
+          "itemIds": [
+            11980,
+            11982,
+            11984,
+            11986,
+            11988,
+            20786,
+            20787,
+            20788,
+            20789,
+            20790
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_wealth"
+    },
+    {
+      "id": "ring-of-wealth-miscellania",
+      "name": "Ring of wealth: Miscellania",
+      "kind": "ITEM",
+      "destination": "Miscellania",
+      "arrival": {
+        "x": 2534,
+        "y": 3862,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Ring of wealth (charged)",
+          "itemIds": [
+            11980,
+            11982,
+            11984,
+            11986,
+            11988,
+            20786,
+            20787,
+            20788,
+            20789,
+            20790
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Throne of Miscellania",
+          "questId": "THRONE_OF_MISCELLANIA",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Ring_of_wealth"
+    },
+    {
+      "id": "skills-necklace-cooks-guild",
+      "name": "Skills necklace: Cooks' Guild",
+      "kind": "ITEM",
+      "destination": "Cooks' Guild",
+      "arrival": {
+        "x": 3144,
+        "y": 3438,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Skills necklace",
+          "itemIds": [
+            11111,
+            11109,
+            11107,
+            11105,
+            11970,
+            11968
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Skills_necklace"
+    },
+    {
+      "id": "skills-necklace-crafting-guild",
+      "name": "Skills necklace: Crafting Guild",
+      "kind": "ITEM",
+      "destination": "Crafting Guild",
+      "arrival": {
+        "x": 2933,
+        "y": 3295,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Skills necklace",
+          "itemIds": [
+            11111,
+            11109,
+            11107,
+            11105,
+            11970,
+            11968
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Skills_necklace"
+    },
+    {
+      "id": "skills-necklace-woodcutting-guild",
+      "name": "Skills necklace: Woodcutting Guild",
+      "kind": "ITEM",
+      "destination": "Outside the Woodcutting Guild front gate",
+      "arrival": {
+        "x": 1662,
+        "y": 3505,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Skills necklace",
+          "itemIds": [
+            11105,
+            11107,
+            11109,
+            11111,
+            11968,
+            11970
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Skills_necklace"
+    },
+    {
+      "id": "skills-necklace-farming-guild",
+      "name": "Skills necklace: Farming Guild",
+      "kind": "ITEM",
+      "destination": "Farming Guild (inside with 45 Farming, otherwise outside)",
+      "arrival": {
+        "x": 1248,
+        "y": 3719,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Skills necklace",
+          "itemIds": [
+            11105,
+            11107,
+            11109,
+            11111,
+            11968,
+            11970
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Skills_necklace",
+      "sourceNote": "{{TeleportLocationLine|name=[[Farming Guild]]|note=...inside the guild if their Farming level is at least 45, otherwise players are teleported outside the guild|x=1248|y=3719}}"
+    },
+    {
+      "id": "kharedsts-memoirs-history-and-hearsay",
+      "name": "Kharedst's memoirs: History and Hearsay",
+      "kind": "ITEM",
+      "destination": "North of Shayzien",
+      "arrival": {
+        "x": 1478,
+        "y": 3576,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Kharedst's memoirs or Book of the Dead",
+          "itemIds": [
+            21760,
+            25818
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Tale of the Righteous",
+          "questId": "TALE_OF_THE_RIGHTEOUS",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The teleport is unlocked by adding the History and Hearsay page to the book (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Kharedst%27s_memoirs"
+    },
+    {
+      "id": "pendant-of-ates-kastori",
+      "name": "Pendant of Ates: north of Kastori",
+      "kind": "ITEM",
+      "destination": "North of Kastori, south of a Gemstone Crab location",
+      "arrival": {
+        "x": 1366,
+        "y": 3086,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Pendant of Ates (charged)",
+          "itemIds": [
+            29893
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "The statue of Ates at this location must have been activated."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Pendant_of_Ates"
+    },
+    {
+      "id": "digsite-pendant-lithkren",
+      "name": "Digsite pendant: Lithkren",
+      "kind": "ITEM",
+      "destination": "Lithkren, outside the vault",
+      "arrival": {
+        "x": 3549,
+        "y": 10456,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Digsite pendant",
+          "itemIds": [
+            11190,
+            11191,
+            11192,
+            11193,
+            11194
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        },
+        {
+          "type": "unknown",
+          "note": "The option is unlocked by using a digsite pendant on the Strange Machine north of the rune dragons in Lithkren Vault (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Digsite_pendant",
+      "sourceNote": "{{TeleportLocationLine|name=[[Lithkren Vault|Lithkren]]|...|x=3549|y=10456|plane=0|mapID=10101}}"
+    },
+    {
+      "id": "necklace-of-passage-wyrmscraig",
+      "name": "Necklace of passage: Wyrmscraig",
+      "kind": "ITEM",
+      "destination": "Wyrmscraig",
+      "arrival": {
+        "x": 2591,
+        "y": 2221,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Necklace of passage",
+          "itemIds": [
+            21146,
+            21149,
+            21151,
+            21153,
+            21155
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Fallen From Grace",
+          "questId": "FALLEN_FROM_GRACE",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Necklace_of_passage",
+      "sourceNote": "{{TeleportLocationLine|name=[[Wyrmscraig]]|note=Unlocked by completing [[Fallen From Grace]]|x=2591|y=2221}}"
+    },
+    {
+      "id": "skull-sceptre-stronghold-of-security",
+      "name": "Skull sceptre: Stronghold of Security",
+      "kind": "ITEM",
+      "destination": "Stronghold of Security entrance, Barbarian Village",
+      "arrival": {
+        "x": 3081,
+        "y": 3421,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Skull sceptre or skull sceptre (i)",
+          "itemIds": [
+            9013,
+            21276
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Skull_sceptre"
+    },
+    {
+      "id": "slayer-ring-dark-beasts",
+      "name": "Slayer ring: Dark Beasts",
+      "kind": "ITEM",
+      "destination": "Dark Beasts' chamber in the Mourner Tunnels",
+      "arrival": {
+        "x": 2028,
+        "y": 4636,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Slayer ring",
+          "itemIds": [
+            11866,
+            11867,
+            11868,
+            11869,
+            11870,
+            11871,
+            11872,
+            11873,
+            21268
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Mourning's End Part II",
+          "questId": "MOURNINGS_END_PART_II",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring"
+    },
+    {
+      "id": "slayer-ring-tarns-lair",
+      "name": "Slayer ring: Tarn's Lair",
+      "kind": "ITEM",
+      "destination": "Tarn's Lair, empty room before the terror dogs' chamber",
+      "arrival": {
+        "x": 3185,
+        "y": 4601,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Slayer ring",
+          "itemIds": [
+            11866,
+            11867,
+            11868,
+            11869,
+            11870,
+            11871,
+            11872,
+            11873,
+            21268
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Haunted Mine",
+          "questId": "HAUNTED_MINE",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Slayer_ring"
+    },
+    {
+      "id": "spider-cave-teleport",
+      "name": "Spider cave teleport",
+      "kind": "ITEM",
+      "destination": "Entrance of the Morytania Spider Cave",
+      "arrival": {
+        "x": 3658,
+        "y": 3403,
+        "plane": 0
+      },
+      "arrivalNote": "centre of the arrival polygon (3657-3660, 3402-3405) on the scroll page's map, rounded down",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Spider cave teleport",
+          "itemIds": [
+            29782
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsNote": "usable once the player has spoken to Drezel after completing Priest in Peril",
+      "source": "https://oldschool.runescape.wiki/w/Spider_cave_teleport"
+    },
+    {
+      "id": "tai-bwo-wannai-teleport",
+      "name": "Tai bwo wannai teleport (scroll)",
+      "kind": "ITEM",
+      "destination": "Tai Bwo Wannai",
+      "arrival": {
+        "x": 2789,
+        "y": 3066,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Tai bwo wannai teleport",
+          "itemIds": [
+            12409
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Tai Bwo Wannai Trio",
+          "questId": "TAI_BWO_WANNAI_TRIO",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Tai_Bwo_Wannai_teleport"
+    },
+    {
+      "id": "teleport-crystal-lletya",
+      "name": "Teleport crystal: Lletya",
+      "kind": "ITEM",
+      "destination": "Lletya",
+      "arrival": {
+        "x": 2328,
+        "y": 3170,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Teleport crystal or eternal teleport crystal",
+          "itemIds": [
+            6102,
+            6101,
+            6100,
+            6099,
+            13102,
+            23946
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Teleport_crystal",
+      "sourceNote": "Eternal teleport crystal (id 23946) has the same Lletya/Prifddinas destinations: https://oldschool.runescape.wiki/w/Eternal_teleport_crystal"
+    },
+    {
+      "id": "teleport-crystal-prifddinas",
+      "name": "Teleport crystal: Prifddinas",
+      "kind": "ITEM",
+      "destination": "Prifddinas",
+      "arrival": {
+        "x": 3265,
+        "y": 6067,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Teleport crystal or eternal teleport crystal",
+          "itemIds": [
+            6102,
+            6101,
+            6100,
+            6099,
+            13102,
+            23946
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Teleport_crystal",
+      "sourceNote": "Eternal teleport crystal (id 23946) has the same Lletya/Prifddinas destinations: https://oldschool.runescape.wiki/w/Eternal_teleport_crystal"
+    },
+    {
+      "id": "varrock-teleport",
+      "name": "Varrock Teleport",
+      "kind": "SPELL",
+      "destination": "Varrock centre",
+      "arrival": {
+        "x": 3213,
+        "y": 3424,
+        "plane": 0
+      },
+      "arrivalNote": "Varrock centre row of the teleport location table; with the medium Varrock Diary the player may have configured the Grand Exchange (3165,3479) instead",
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "STANDARD"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 25,
+          "boostable": true
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 556,
+              "name": "Air rune",
+              "qty": 3
+            },
+            {
+              "itemId": 554,
+              "name": "Fire rune",
+              "qty": 1
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Varrock_Teleport"
+    },
+    {
+      "id": "waterbirth-teleport",
+      "name": "Waterbirth Teleport",
+      "kind": "SPELL",
+      "destination": "Waterbirth Island, beside Jarvald's ship",
+      "arrival": {
+        "x": 2546,
+        "y": 3755,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "spellbook",
+          "book": "LUNAR"
+        },
+        {
+          "type": "skill",
+          "skill": "MAGIC",
+          "level": 72,
+          "boostable": true
+        },
+        {
+          "type": "quest",
+          "quest": "Lunar Diplomacy",
+          "questId": "LUNAR_DIPLOMACY",
+          "state": "FINISHED"
+        },
+        {
+          "type": "runes",
+          "runes": [
+            {
+              "itemId": 555,
+              "name": "Water rune",
+              "qty": 1
+            },
+            {
+              "itemId": 563,
+              "name": "Law rune",
+              "qty": 1
+            },
+            {
+              "itemId": 9075,
+              "name": "Astral rune",
+              "qty": 2
+            }
+          ]
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Waterbirth_Teleport"
+    },
+    {
+      "id": "waterbirth-teleport-tablet",
+      "name": "Waterbirth teleport (tablet)",
+      "kind": "ITEM",
+      "destination": "Waterbirth Island, beside Jarvald's ship",
+      "arrival": {
+        "x": 2546,
+        "y": 3756,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Waterbirth teleport",
+          "itemIds": [
+            24953
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Waterbirth_teleport_(tablet)"
+    },
+    {
+      "id": "wilderness-crabs-teleport",
+      "name": "Wilderness crabs teleport",
+      "kind": "ITEM",
+      "destination": "Dark crab fishing spots (level 33 Wilderness)",
+      "arrival": {
+        "x": 3352,
+        "y": 3782,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Wilderness crabs teleport",
+          "itemIds": [
+            24251
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Wilderness_crabs_teleport"
+    },
+    {
+      "id": "xerics-talisman-honour",
+      "name": "Xeric's talisman: Xeric's Honour",
+      "kind": "ITEM",
+      "destination": "Xeric's Honour, at the summit of Mount Quidamortem",
+      "arrival": {
+        "x": 1254,
+        "y": 3560,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Xeric's talisman",
+          "itemIds": [
+            13393
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "Xeric's Honour is unlocked by using an ancient tablet (Chambers of Xeric reward) on the talisman (not readable by the plugin)."
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Xeric%27s_talisman"
+    },
+    {
+      "id": "xerics-talisman-glade",
+      "name": "Xeric's talisman: Xeric's Glade",
+      "kind": "ITEM",
+      "destination": "Xeric's Glade, by the magic trees north-east of the Hosidius farming patch",
+      "arrival": {
+        "x": 1752,
+        "y": 3566,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Xeric's talisman",
+          "itemIds": [
+            13393
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Xeric%27s_talisman"
+    },
+    {
+      "id": "xerics-talisman-inferno",
+      "name": "Xeric's talisman: Xeric's Inferno",
+      "kind": "ITEM",
+      "destination": "Xeric's Inferno, at the lovakite furnace in the centre of Lovakengj",
+      "arrival": {
+        "x": 1504,
+        "y": 3815,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Xeric's talisman",
+          "itemIds": [
+            13393
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Xeric%27s_talisman"
+    },
+    {
+      "id": "xerics-talisman-lookout",
+      "name": "Xeric's talisman: Xeric's Lookout",
+      "kind": "ITEM",
+      "destination": "Xeric's Lookout, at its entrance south-east of Shayzien",
+      "arrival": {
+        "x": 1579,
+        "y": 3530,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Xeric's talisman",
+          "itemIds": [
+            13393
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Xeric%27s_talisman"
+    },
+    {
+      "id": "amulet-of-glory-draynor-village",
+      "name": "Amulet of glory: Draynor Village",
+      "kind": "ITEM",
+      "destination": "Draynor Village",
+      "arrival": {
+        "x": 3105,
+        "y": 3251,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Amulet of glory (charged, trimmed or eternal)",
+          "itemIds": [
+            1706,
+            1708,
+            1710,
+            1712,
+            11976,
+            11978,
+            10360,
+            10358,
+            10356,
+            10354,
+            11966,
+            11964,
+            19707
+          ],
+          "quantity": 1
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Amulet_of_glory"
+    },
+    {
+      "id": "digsite-pendant-digsite",
+      "name": "Digsite pendant: Digsite",
+      "kind": "ITEM",
+      "destination": "North of the Digsite, west of the canal barge",
+      "arrival": {
+        "x": 3341,
+        "y": 3445,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Digsite pendant",
+          "itemIds": [
+            11190,
+            11191,
+            11192,
+            11193,
+            11194
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "The Dig Site",
+          "questId": "THE_DIG_SITE",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Digsite_pendant"
+    },
+    {
+      "id": "walk-from-falador",
+      "name": "Walk from Falador",
+      "kind": "WALK",
+      "destination": "Falador (town centre)",
+      "arrival": {
+        "x": 3000,
+        "y": 3360,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Falador",
+      "arrivalNote": "Centre of the town map on the Falador page's infobox."
+    },
+    {
+      "id": "walk-from-edgeville",
+      "name": "Walk from Edgeville",
+      "kind": "WALK",
+      "destination": "Edgeville (town centre)",
+      "arrival": {
+        "x": 3080,
+        "y": 3492,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Edgeville",
+      "arrivalNote": "Centre of the town map on the Edgeville page's infobox."
+    },
+    {
+      "id": "walk-from-varrock",
+      "name": "Walk from Varrock",
+      "kind": "WALK",
+      "destination": "Varrock (town centre)",
+      "arrival": {
+        "x": 3210,
+        "y": 3448,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Varrock",
+      "arrivalNote": "Centre of the town map on the Varrock page's infobox."
+    },
+    {
+      "id": "walk-from-draynor-village",
+      "name": "Walk from Draynor Village",
+      "kind": "WALK",
+      "destination": "Draynor Village (town centre)",
+      "arrival": {
+        "x": 3103,
+        "y": 3265,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Draynor_Village",
+      "arrivalNote": "Centre of the town map on the Draynor Village page's infobox."
+    },
+    {
+      "id": "walk-from-lumbridge",
+      "name": "Walk from Lumbridge",
+      "kind": "WALK",
+      "destination": "Lumbridge (town centre)",
+      "arrival": {
+        "x": 3188,
+        "y": 3220,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Lumbridge",
+      "arrivalNote": "Centre of the town map on the Lumbridge page's infobox."
+    },
+    {
+      "id": "walk-from-east-ardougne",
+      "name": "Walk from East Ardougne",
+      "kind": "WALK",
+      "destination": "East Ardougne (town centre)",
+      "arrival": {
+        "x": 2624,
+        "y": 3300,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/East_Ardougne",
+      "arrivalNote": "Centre of the town map on the East Ardougne page's infobox."
+    },
+    {
+      "id": "walk-from-al-kharid",
+      "name": "Walk from Al Kharid",
+      "kind": "WALK",
+      "destination": "Al Kharid (town centre)",
+      "arrival": {
+        "x": 3290,
+        "y": 3185,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Al_Kharid",
+      "arrivalNote": "Centre of the town map on the Al Kharid page's infobox."
+    },
+    {
+      "id": "walk-from-yanille",
+      "name": "Walk from Yanille",
+      "kind": "WALK",
+      "destination": "Yanille (town centre)",
+      "arrival": {
+        "x": 2577,
+        "y": 3090,
+        "plane": 0
+      },
+      "requirements": [],
+      "source": "https://oldschool.runescape.wiki/w/Yanille",
+      "arrivalNote": "Centre of the town map on the Yanille page's infobox."
+    },
+    {
+      "id": "zul-andra-teleport",
+      "name": "Zul-andra teleport",
+      "kind": "ITEM",
+      "destination": "Zul-Andra",
+      "arrival": {
+        "x": 2196,
+        "y": 3056,
+        "plane": 0
+      },
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Zul-andra teleport",
+          "itemIds": [
+            12938
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "quest",
+          "quest": "Regicide",
+          "questId": "REGICIDE",
+          "state": "FINISHED"
+        }
+      ],
+      "source": "https://oldschool.runescape.wiki/w/Zul-andra_teleport"
+    }
+  ]
+}

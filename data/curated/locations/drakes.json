@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taskId": 112,
+  "page": null,
+  "locations": [
+    {
+      "id": "karuulm-slayer-dungeon",
+      "name": "Karuulm Slayer Dungeon",
+      "konarAreaId": 3,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1149,
+            10200
+          ],
+          [
+            1155,
+            10192
+          ],
+          [
+            1156,
+            10213
+          ],
+          [
+            1157,
+            10206
+          ],
+          [
+            1158,
+            10199
+          ],
+          [
+            1165,
+            10194
+          ],
+          [
+            1167,
+            10201
+          ],
+          [
+            1189,
+            10203
+          ],
+          [
+            1190,
+            10195
+          ],
+          [
+            1195,
+            10189
+          ],
+          [
+            1196,
+            10202
+          ],
+          [
+            1197,
+            10196
+          ],
+          [
+            1204,
+            10199
+          ]
+        ],
+        "amount": 14,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "tableNote": "Pins from the Drake page's location map; amount (7 normal + 7 task-only), single-way combat and cannon use from the Karuulm Slayer Dungeon page.",
+      "monsterKeys": [
+        "drake"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; from fairy ring CIR the mountain is a short walk north."
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "taskId": 120,
+  "page": "Slayer task/Pirate",
+  "locations": [
+    {
+      "id": "chaos-temple-wilderness",
+      "name": "Chaos Temple (Wilderness), zombie pirates",
+      "wilderness": true,
+      "wildernessNote": "Chaos Temple page: 'located around level 11 Wilderness'.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3234,
+            3621
+          ],
+          [
+            3235,
+            3626
+          ],
+          [
+            3243,
+            3621
+          ],
+          [
+            3248,
+            3614
+          ],
+          [
+            3239,
+            3622
+          ],
+          [
+            3243,
+            3617
+          ],
+          [
+            3252,
+            3610
+          ],
+          [
+            3242,
+            3607
+          ],
+          [
+            3237,
+            3607
+          ],
+          [
+            3249,
+            3603
+          ],
+          [
+            3236,
+            3599
+          ],
+          [
+            3245,
+            3598
+          ],
+          [
+            3250,
+            3606
+          ],
+          [
+            3237,
+            3618
+          ],
+          [
+            3227,
+            3610
+          ],
+          [
+            3226,
+            3608
+          ],
+          [
+            3240,
+            3599
+          ],
+          [
+            3244,
+            3619
+          ],
+          [
+            3251,
+            3607
+          ],
+          [
+            3233,
+            3620
+          ],
+          [
+            3227,
+            3606
+          ],
+          [
+            3231,
+            3616
+          ],
+          [
+            3229,
+            3605
+          ],
+          [
+            3251,
+            3613
+          ],
+          [
+            3245,
+            3603
+          ],
+          [
+            3248,
+            3599
+          ],
+          [
+            3242,
+            3598
+          ],
+          [
+            3234,
+            3599
+          ],
+          [
+            3230,
+            3603
+          ],
+          [
+            3239,
+            3601
+          ],
+          [
+            3245,
+            3600
+          ],
+          [
+            3225,
+            3614
+          ],
+          [
+            3226,
+            3612
+          ],
+          [
+            3235,
+            3624
+          ]
+        ],
+        "amount": 34,
+        "multiCombat": "yes",
+        "cannon": "yes",
+        "safespot": "no"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Pirate",
+      "tableNote": "Second table of the task page ('Zombie Pirate'); the parser reads only the first table, so the facts are copied here.",
+      "monsterKeys": [
+        "zombie-pirate#level-22",
+        "zombie-pirate#level-28",
+        "zombie-pirate#level-34"
+      ],
+      "routes": [
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chaos_Temple_(Wilderness)",
+      "routesNote": "Burning amulet lands at the north entrance in level 15 Wilderness; or ring of dueling to the Ferox Enclave and run east."
+    },
+    {
+      "id": "pirates-hideout",
+      "row": "[[Pirates' Hideout]]",
+      "name": "Pirates' Hideout",
+      "wilderness": true,
+      "wildernessNote": "Task page: 'Pirates can be found at level 55 Wilderness in the Pirates' Hideout.'",
+      "monsterKeys": [
+        "pirate#asgarnian-ice-dungeon"
+      ],
+      "monsterKeysNote": "The Pirate page's Pirates' Hideout line has dropversion 'Asgarnian Ice Dungeon' (level 26).",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Lockpick",
+          "itemIds": [
+            1523
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "skill",
+          "skill": "THIEVING",
+          "level": 39,
+          "boostable": true
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Pirates%27_Hideout",
+      "requirementsNote": "'A lockpick and 39 Thieving are required to pick the door lock and gain entry.' Whether the Thieving level is boostable is not stated.",
+      "routes": [
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Pirates%27_Hideout",
+      "routesNote": "Ghorrock Teleport to the Frozen Waste Plateau, then run east. The page also names the Ardougne/Edgeville levers to the Deserted Keep (not curated)."
+    }
+  ]
+}

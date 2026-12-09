@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "ammoWeapons": 85,
+    "items": 5100,
+    "locations": 413,
+    "monsters": 1369,
+    "spells": 50,
+    "tasks": 163,
+    "travelMethods": 162,
+    "weaponCategories": 34
+  },
+  "schemaVersion": 1,
+  "sources": {
+    "cacheRelease": "2026-12-01-rev243",
+    "dpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+    "wikiFetchedAt": "2026-12-08T13:05:29Z"
+  }
+}

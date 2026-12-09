@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": 1,
+  "taskId": 11,
+  "page": "Slayer task/Skeletons",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "skeleton-catacombs-of-kourend"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "edgeville-dungeon",
+      "row": "[[Edgeville Dungeon]]",
+      "name": "Edgeville Dungeon",
+      "monsterKeys": [
+        "skeleton#level-21-1",
+        "skeleton#level-21-2",
+        "skeleton#level-21-3",
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4",
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine 'Edgeville Dungeon': levels 21, 22, 25 (all numbered versions of those levels)",
+      "routes": [
+        {
+          "methodId": "paddewwa-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "routesNote": "Paddewwa Teleport lands inside the dungeon (Edgeville Dungeon page); the amulet of glory to Edgeville is from the Edgeville page, then the trapdoor south of the bank. The row has no map pins, so Paddewwa is an untimed enter. Walk from Edgeville: the Edgeville Dungeon page calls it 'a dungeon in Edgeville', entered by 'a trapdoor south of the Edgeville bank'."
+    },
+    {
+      "id": "stronghold-of-security",
+      "row": "[[Stronghold of Security]]",
+      "name": "Stronghold of Security (Sepulchre of Death)",
+      "monsterKeys": [
+        "skeleton-stronghold-of-security#1",
+        "skeleton-stronghold-of-security#2",
+        "skeleton-stronghold-of-security#3",
+        "skeleton-stronghold-of-security#4",
+        "skeleton-stronghold-of-security#5",
+        "skeleton-stronghold-of-security#6",
+        "skeleton-stronghold-of-security#7"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-cooks-guild",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "varrock-teleport",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "The Stronghold is entered through a hole in Barbarian Village; the Barbarian Village page lists the skull sceptre, skills necklace (Cooks' Guild), amulet of glory (Edgeville) and Varrock Teleport. Each level below the first is reached through the previous one. Walk from Edgeville: Barbarian Village is 'a small village south of Edgeville' (glory lands at 'Edgeville centre, just north of the village')."
+    },
+    {
+      "id": "ape-atoll-dungeon",
+      "row": "[[Ape Atoll Dungeon]]",
+      "name": "Ape Atoll Dungeon",
+      "monsterKeys": [
+        "skeleton-ape-atoll"
+      ],
+      "goodForBursting": "yes",
+      "burstingNote": "Task page: 'As the dungeon is a multicombat zone and the skeletons respawn rapidly ... they can be trained on with area of effect attacks like chinchompas or Ancient Magicks burst or barrage spells.'",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Monkey Madness I",
+              "questId": "MONKEY_MADNESS_I",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Access needs partial completion of Monkey Madness I."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ape_Atoll_Dungeon",
+      "routes": [
+        {
+          "methodId": "ape-atoll-teleport-tablet",
+          "path": [],
+          "then": "enter",
+          "transitions": 0
+        },
+        {
+          "methodId": "ape-atoll-teleport-arceuus",
+          "path": [
+            "ape-atoll-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ape_Atoll_Dungeon",
+      "routesNote": "The tablet lands in the dungeon tunnels; the Arceuus spell's map point is the surface entrance. The row has no map pins, so both are untimed enters."
+    },
+    {
+      "id": "barrows",
+      "row": "[[Barrows]]",
+      "name": "Barrows (tunnels)",
+      "monsterKeys": [
+        "skeleton-barrows#unarmed",
+        "skeleton-barrows#unarmed-round-shield",
+        "skeleton-barrows#square-shield",
+        "skeleton-barrows#armed-round-shield"
+      ],
+      "monsterKeysNote": "Skeleton (Barrows) page: all four versions lurk in the Barrows tunnels.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        },
+        {
+          "type": "quest",
+          "quest": "His Faithful Servants",
+          "questId": "HIS_FAITHFUL_SERVANTS",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Barrows",
+      "requirementsNote": "Same access as the Barrows crypts (boss-barrows-brothers.json): the tunnels are reached through a crypt.",
+      "routes": [
+        {
+          "methodId": "barrows-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "barrows-teleport-tablet",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barrows"
+    },
+    {
+      "id": "digsite-dungeon",
+      "row": "[[Digsite Dungeon]]",
+      "name": "Digsite Dungeon (southern chamber)",
+      "monsterKeys": [
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4"
+      ],
+      "monsterKeysNote": "Skeleton page LocLines 'Digsite Dungeon' (during and after The Dig Site): level 22 (all numbered versions).",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Rope",
+          "itemIds": [
+            954
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "The Dig Site",
+              "questId": "THE_DIG_SITE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "During The Dig Site the southern chamber opens once the player has blown up the barrier."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Digsite_Dungeon",
+      "requirementsNote": "Digsite Dungeon page: the skeletons are in the southern chamber of the part entered by the west winch, which needs a rope (not consumed).",
+      "routes": [
+        {
+          "methodId": "digsite-pendant-digsite",
+          "path": [
+            "digsite-dungeon-west-winch"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-varrock",
+          "path": [
+            "digsite-dungeon-west-winch"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Digsite_Dungeon",
+      "routesNote": "'Players can walk to the Digsite from Varrock'; the Digsite pendant teleports to the north of the Digsite. Entrance: the west winch (the more westerly of the two pins on the page's entrance map)."
+    },
+    {
+      "id": "draynor-sewers",
+      "row": "[[Draynor Sewers]]",
+      "name": "Draynor Sewers",
+      "monsterKeys": [
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4",
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine 'Draynor Sewers': levels 22, 25 (all numbered versions).",
+      "routes": [
+        {
+          "methodId": "amulet-of-glory-draynor-village",
+          "path": [
+            "draynor-sewers-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-draynor-village",
+          "path": [
+            "draynor-sewers-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Draynor_Sewers",
+      "routesNote": "Draynor Sewers page: trapdoor north-west of Draynor, amulet of glory to Draynor Village."
+    },
+    {
+      "id": "jiggig",
+      "row": "[[Jiggig]]",
+      "name": "Jiggig",
+      "monsterKeys": [
+        "skogre#1",
+        "skogre#3"
+      ],
+      "monsterKeysNote": "Skogre version 2 has no stats in the bundled data.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Zogre Flesh Eaters",
+              "questId": "ZOGRE_FLESH_EATERS",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Skogres need partial completion of Zogre Flesh Eaters."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Skeletons",
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-castle-wars",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-bkp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Jiggig"
+    },
+    {
+      "id": "jiggig-dungeon",
+      "row": "[[Jiggig Dungeon]]",
+      "name": "Jiggig Dungeon",
+      "monsterKeys": [
+        "skogre#1",
+        "skogre#3"
+      ],
+      "monsterKeysNote": "Skogre version 2 has no stats in the bundled data.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Zogre Flesh Eaters",
+              "questId": "ZOGRE_FLESH_EATERS",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "The dungeon stairs can be climbed during Zogre Flesh Eaters."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Jiggig_Dungeon",
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-castle-wars",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-bkp",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Jiggig_Dungeon",
+      "routesNote": "Run to Jiggig, climb the crushed barricade and go down the stairs; the stairs have no map point, so the routes are untimed."
+    },
+    {
+      "id": "melzars-maze",
+      "row": "[[Melzar's Maze]]",
+      "name": "Melzar's Maze (2nd floor)",
+      "monsterKeys": [
+        "skeleton-melzars-maze#1",
+        "skeleton-melzars-maze#2",
+        "skeleton-melzars-maze#3"
+      ],
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Maze key",
+          "itemIds": [
+            1542
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "unknown",
+          "note": "The skeletons are on the 2nd floor: the red and orange keys dropped by the monsters on the lower floors open the way each visit."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Melzar%27s_Maze",
+      "requirementsNote": "Maze key page: given by the Champions' Guild Guildmaster during Dragon Slayer I; afterwards from the Guildmaster or the Legends' Guild shop.",
+      "routes": [
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Rimmington",
+      "routesNote": "Rimmington page lists Melzar's Maze among its buildings and the skills necklace to the Crafting Guild north of the village; the maze page lists no transport."
+    },
+    {
+      "id": "shayzien-crypts",
+      "row": "[[Shayzien Crypts]]",
+      "name": "Shayzien Crypts",
+      "monsterKeys": [
+        "skeleton-shayzien-crypts#melee",
+        "skeleton-shayzien-crypts#range",
+        "skeleton-shayzien-crypts#magic"
+      ],
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+          "itemIds": [
+            32,
+            33,
+            594,
+            4524,
+            4531,
+            4534,
+            4539,
+            4550,
+            4702,
+            5013,
+            9065,
+            9804,
+            9805,
+            13137,
+            13138,
+            13139,
+            13140,
+            13280,
+            13342,
+            20720,
+            26824,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            29777,
+            34030
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Shayzien_Crypts",
+      "requirementsNote": "'Players must bring a light source with them or risk getting swarmed over with tiny insects.' Light source items copied from cave-horrors.json.",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-lookout",
+          "path": [
+            "shayzien-crypts-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [
+            "shayzien-crypts-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-woodcutting-guild",
+          "path": [
+            "shayzien-crypts-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "shayzien-crypts-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Shayzien",
+      "routesNote": "Shayzien page transportation; the crypts entrance is in the Graveyard of Heroes (Shayzien Crypts page map)."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon",
+      "monsterKeys": [
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4",
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine 'Taverley Dungeon': levels 22, 25 (all numbered versions); Taverley Dungeon page lists them in the first half (no dusty key).",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "tarns-lair",
+      "row": "[[Tarn's Lair]]",
+      "name": "Tarn's Lair",
+      "monsterKeys": [
+        "skeleton-tarns-lair#level-42-sword",
+        "skeleton-tarns-lair#level-42-hammer",
+        "skeleton-tarns-lair#level-59",
+        "skeleton-tarns-lair#level-63",
+        "skeleton-tarns-lair#level-77",
+        "skeleton-tarns-lair#level-81",
+        "skeleton-mage"
+      ],
+      "monsterKeysNote": "Skeleton (Tarn's Lair) LocLine 'Tarn's Lair': levels 42, 59, 63, 77, 81; Skeleton (mage) is only in Tarn's Lair.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Haunted Mine",
+          "questId": "HAUNTED_MINE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Tarn%27s_Lair",
+      "requirementsNote": "Walking in through the Abandoned Mine also needs a Salve amulet (Tarn's Lair page); the slayer ring teleports inside.",
+      "routes": [
+        {
+          "methodId": "slayer-ring-tarns-lair",
+          "path": [],
+          "then": "enter",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Tarn%27s_Lair",
+      "routesNote": "The slayer ring lands inside the lair; the row has no map pins, so the route is untimed."
+    },
+    {
+      "id": "abandoned-mine",
+      "row": "[[Tarn's Lair]], [[Abandoned Mine]]",
+      "name": "Abandoned Mine (level 1)",
+      "monsterKeys": [
+        "skeleton-tarns-lair#level-40"
+      ],
+      "monsterKeysNote": "Skeleton (Tarn's Lair) LocLine 'Abandoned Mine (Level 1)': level 40.",
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "Entering the mine means climbing over a mine cart (Tarn's Lair page); the requirement for it is not stated there."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Tarn%27s_Lair",
+      "routes": [
+        {
+          "methodId": "mortton-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Tarn%27s_Lair",
+      "routesNote": "'the Mort'ton teleport scroll will place you directly in Mort'ton, which is north-east of the Abandoned Mine'. Fairy ring BIP (50 Agility) and Morytania legs 3 are not curated methods."
+    },
+    {
+      "id": "varrock-sewers",
+      "row": "[[Varrock Sewers]]",
+      "name": "Varrock Sewers",
+      "monsterKeys": [
+        "skeleton#level-21-1",
+        "skeleton#level-21-2",
+        "skeleton#level-21-3",
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine 'Varrock Sewers': levels 21, 25 (all numbered versions).",
+      "requirementsNote": "Varrock Sewers page: a knife or slash weapon is needed to cut webs in 'certain parts'; whether the skeletons are behind a web is not stated.",
+      "routes": [
+        {
+          "methodId": "varrock-teleport",
+          "path": [
+            "varrock-sewers-manhole"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-varrock",
+          "path": [
+            "varrock-sewers-manhole"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Varrock_Sewers",
+      "routesNote": "Varrock Sewers page: manhole just east of Varrock Palace (coordinates from the Manhole page)."
+    },
+    {
+      "id": "waterfall-dungeon",
+      "row": "[[Waterfall Dungeon]]",
+      "name": "Waterfall Dungeon",
+      "monsterKeys": [
+        "skeleton#level-45-1",
+        "skeleton#level-45-2",
+        "skeleton-mage#level-16"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine 'Waterfall Dungeon': level 45; Skeleton Mage page LocLine 'Waterfall Dungeon': level 16.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Waterfall Quest",
+              "questId": "WATERFALL_QUEST",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "During the Waterfall Quest, Glarial's amulet in the inventory or worn gives entry."
+            }
+          ]
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Rope",
+              "itemIds": [
+                954
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KANDARIN",
+              "tier": "MEDIUM"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Waterfall_Dungeon",
+      "routes": [
+        {
+          "methodId": "games-necklace-barbarian-outpost",
+          "path": [
+            "waterfall-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Waterfall_Dungeon",
+      "routesNote": "Games necklace to the Barbarian Outpost, run south to Baxtorian Falls, then the log raft and rope (page)."
+    },
+    {
+      "id": "wilderness",
+      "row": "[[Wilderness]]",
+      "name": "Wilderness",
+      "monsterKeys": [
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4",
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLines in the Wilderness surface (south-west mine, north of Edgeville, Forgotten Cemetery, Bone Yard, Wilderness Pond, Frozen Waste Plateau): levels 22 and 25.",
+      "wilderness": true,
+      "wildernessNote": "Skeletons are spread over the Wilderness: south-west Wilderness mine (level 9), Forgotten Cemetery (level 30), Bone Yard (level 32), Wilderness Pond (level 35), Frozen Waste Plateau; see the separate Wilderness skeleton locations.",
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/The_Forgotten_Cemetery",
+      "routesNote": "The row names no spot; these routes lead to the Forgotten Cemetery skeletons (Cemetery Teleport directly, Dareeyak Teleport to the ruins south of it). Untimed: the row has no map pins; the 'Wilderness, Forgotten Cemetery' location has the timed version."
+    },
+    {
+      "id": "wilderness-forgotten-cemetery",
+      "name": "Wilderness, Forgotten Cemetery",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2977,
+            3753
+          ],
+          [
+            2980,
+            3763
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Skeleton",
+      "tableNote": "Pins of the Skeleton page's 'The Forgotten Cemetery' line.",
+      "monsterKeys": [
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine: level 25 (all numbered versions).",
+      "wilderness": true,
+      "wildernessNote": "The Forgotten Cemetery page: 'a minor area in the Wilderness at around level 30'.",
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/The_Forgotten_Cemetery"
+    },
+    {
+      "id": "wilderness-bone-yard",
+      "name": "Wilderness, Bone Yard",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3264,
+            3727
+          ],
+          [
+            3267,
+            3729
+          ],
+          [
+            3272,
+            3731
+          ],
+          [
+            3274,
+            3726
+          ],
+          [
+            3280,
+            3727
+          ],
+          [
+            3211,
+            3741
+          ],
+          [
+            3217,
+            3738
+          ],
+          [
+            3221,
+            3742
+          ],
+          [
+            3227,
+            3746
+          ],
+          [
+            3228,
+            3739
+          ],
+          [
+            3240,
+            3741
+          ],
+          [
+            3246,
+            3745
+          ],
+          [
+            3252,
+            3737
+          ],
+          [
+            3261,
+            3736
+          ]
+        ],
+        "amount": 14,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Skeleton",
+      "tableNote": "Pins of the Skeleton page's 'Bone Yard' line; amount from the Bone Yard page monster table (14 spawns).",
+      "monsterKeys": [
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Bone Yard page: 'populated by aggressive level 25 skeletons' (all numbered versions).",
+      "wilderness": true,
+      "wildernessNote": "Bone Yard page: 'located in level 32 Wilderness'.",
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Bone_Yard",
+      "routesNote": "Ring of dueling to the Ferox Enclave and run north-east (page)."
+    },
+    {
+      "id": "wilderness-south-west-mine",
+      "name": "Wilderness, south-west mine",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3008,
+            3595
+          ],
+          [
+            3011,
+            3590
+          ],
+          [
+            3012,
+            3597
+          ],
+          [
+            3013,
+            3586
+          ],
+          [
+            3013,
+            3602
+          ],
+          [
+            3016,
+            3596
+          ],
+          [
+            3018,
+            3584
+          ],
+          [
+            3018,
+            3592
+          ],
+          [
+            3018,
+            3599
+          ],
+          [
+            3022,
+            3586
+          ],
+          [
+            3022,
+            3595
+          ],
+          [
+            3025,
+            3590
+          ],
+          [
+            3025,
+            3597
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Skeleton",
+      "tableNote": "Pins of the Skeleton page's 'South-west Wilderness mine' line.",
+      "monsterKeys": [
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4"
+      ],
+      "monsterKeysNote": "South-west Wilderness mine page: level 22 skeletons (all numbered versions).",
+      "wilderness": true,
+      "wildernessNote": "South-west Wilderness mine page text: 'located in level 9 Wilderness' (its infobox says level 12).",
+      "routes": [
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/South-west_Wilderness_mine",
+      "routesNote": "The mine is 'just north-west of Edgeville' and 'The closest bank is in Edgeville' (page)."
+    },
+    {
+      "id": "wilderness-north-of-edgeville",
+      "name": "Wilderness, north of Edgeville",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3081,
+            3551
+          ],
+          [
+            3096,
+            3559
+          ],
+          [
+            3102,
+            3569
+          ],
+          [
+            3103,
+            3567
+          ],
+          [
+            3104,
+            3566
+          ],
+          [
+            3106,
+            3548
+          ],
+          [
+            3106,
+            3567
+          ],
+          [
+            3106,
+            3570
+          ],
+          [
+            3107,
+            3528
+          ],
+          [
+            3112,
+            3538
+          ],
+          [
+            3116,
+            3524
+          ],
+          [
+            3117,
+            3532
+          ],
+          [
+            3072,
+            3531
+          ],
+          [
+            3074,
+            3532
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Skeleton",
+      "tableNote": "Pins of the Skeleton page's 'Wilderness, north of Edgeville' line.",
+      "monsterKeys": [
+        "skeleton#level-22-1",
+        "skeleton#level-22-2",
+        "skeleton#level-22-3",
+        "skeleton#level-22-4",
+        "skeleton#level-25-1",
+        "skeleton#level-25-2",
+        "skeleton#level-25-3",
+        "skeleton#level-25-4",
+        "skeleton#level-25-5"
+      ],
+      "monsterKeysNote": "Skeleton page LocLine: levels 22, 25 (all numbered versions).",
+      "wilderness": true,
+      "wildernessNote": "Skeleton page: 'Wilderness, north of Edgeville' (no Wilderness level stated).",
+      "routes": [
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Skeleton",
+      "routesNote": "The source names the spot by Edgeville; the amulet of glory Edgeville teleport is from the Amulet of glory page."
+    }
+  ],
+  "skippedRowsNote": "Not curated: [[Draynor Manor]] (one quest skeleton guarding the rubber tube; the closet key can only be obtained during Ernest the Chicken and the skeleton only attacks when the tube is taken, per Skeleton (Draynor Manor) and Key (Ernest the Chicken)); [[Wizards' Tower]] (the only skeleton there is the Restless Ghost quest skeleton, which animates during the quest and is not a monster of this task)."
+}

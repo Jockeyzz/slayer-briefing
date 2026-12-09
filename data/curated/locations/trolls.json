@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "taskId": 18,
+  "page": "Slayer task/Trolls",
+  "locations": [
+    {
+      "id": "death-plateau",
+      "row": "[[Death Plateau (location)|Death Plateau]]",
+      "name": "Death Plateau",
+      "monsterKeys": [
+        "mountain-troll#level-69"
+      ],
+      "konarAreaId": 21,
+      "routes": [
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Death_Plateau_(location)",
+      "routesNote": "Walk north-west along the path from Burthorpe; climbing boots are needed for the rock obstacles on some paths."
+    },
+    {
+      "id": "troll-stronghold-outside",
+      "row": "[[Troll Stronghold (location)]] (Outside)",
+      "name": "Troll Stronghold (outside)",
+      "monsterKeys": [
+        "mountain-troll#level-69"
+      ],
+      "konarAreaId": 22,
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Troll_Stronghold_(location)"
+    },
+    {
+      "id": "keldagrim-entrance-tunnel",
+      "row": "[[Keldagrim]] (Entrance tunnel)",
+      "name": "Keldagrim entrance tunnel",
+      "monsterKeys": [
+        "mountain-troll#level-69"
+      ],
+      "monsterKeysNote": "Task page: 'Location only contains level 69 melee trolls'; Mountain troll page line 'Tunnel entrance to Keldagrim'.",
+      "konarAreaId": 23,
+      "routes": [
+        {
+          "methodId": "fairy-ring-dks",
+          "path": [
+            "keldagrim-entrance-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "keldagrim-entrance-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Keldagrim",
+      "routesNote": "Fairy ring DKS is right next to the cave entrance; from the Rellekka teleport walk north-east around the outside of the town. The trolls are in the tunnel; travelling on into the city (dwarven boatman) needs The Giant Dwarf to be started."
+    },
+    {
+      "id": "mount-quidamortem-north-east",
+      "row": "South of [[Mount Quidamortem]] (North-east location)",
+      "name": "South of Mount Quidamortem (north-east)",
+      "monsterKeys": [
+        "mountain-troll#level-69"
+      ],
+      "konarAreaId": 24,
+      "routes": [
+        {
+          "methodId": "xerics-talisman-honour",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-bls",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mount_Quidamortem",
+      "routesNote": "Task page: easily accessed with Xeric's talisman (Xeric's Honour, needs an ancient tablet), the Lovakengj Minecart Network or the nearby fairy ring (BLS). The minecart route is not curated."
+    },
+    {
+      "id": "mount-quidamortem-south-west",
+      "row": "South of [[Mount Quidamortem]] (South-west location)",
+      "name": "South of Mount Quidamortem (south-west)",
+      "monsterKeys": [
+        "mountain-troll#level-69"
+      ],
+      "konarAreaId": 24,
+      "routes": [
+        {
+          "methodId": "xerics-talisman-honour",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-bls",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mount_Quidamortem",
+      "routesNote": "Task page: easily accessed with Xeric's talisman (Xeric's Honour, needs an ancient tablet), the Lovakengj Minecart Network or the nearby fairy ring (BLS). The minecart route is not curated."
+    },
+    {
+      "id": "fremennik-isles-north",
+      "row": "Northern [[Jatizso]] and [[Neitiznot]]",
+      "name": "Fremennik Isles, north of Jatizso and Neitiznot (ice trolls)",
+      "monsterKeys": [
+        "ice-troll-female#variant-1",
+        "ice-troll-female#variant-2",
+        "ice-troll-male#variant-1",
+        "ice-troll-male#variant-2",
+        "ice-troll-grunt",
+        "ice-troll-runt#variant-1",
+        "ice-troll-runt#variant-2"
+      ],
+      "monsterKeysNote": "Row amount: female, male, grunt and runt ice trolls. Ice troll runt page: the Fremennik Isles line has drop versions 'Variant 1,Variant 2'; both variants are listed for each troll.",
+      "konarAreaId": 25,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Fremennik Trials",
+          "questId": "THE_FREMENNIK_TRIALS",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Trolls",
+      "requirementsNote": "'Completion of The Fremennik Trials to be able to speak to Mord Gunnars for access to Jatizso'; The Fremennik Isles need not be completed.",
+      "routes": [
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "mord-gunnars-rellekka"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "mord-gunnars-jatizso"
+        },
+        {
+          "methodId": "rellekka-teleport-tablet",
+          "path": [
+            "mord-gunnars-rellekka"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "mord-gunnars-jatizso"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Jatizso",
+      "routesNote": "Teleport to Rellekka, take Mord Gunnars' boat from the northernmost dock to Jatizso, then walk north. The task page prefers the trolls north of Jatizso (bank closer). The enchanted lyre (elite diary) teleport is not curated."
+    },
+    {
+      "id": "wyrmscraig-cavern",
+      "row": "[[Wyrmscraig Cavern]]",
+      "name": "Wyrmscraig Cavern",
+      "monsterKeys": [
+        "mountain-troll#level-69"
+      ],
+      "monsterKeysNote": "Mountain troll page: the Wyrmscraig Cavern line is level 69.",
+      "konarAreaId": 56,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Fallen From Grace",
+          "questId": "FALLEN_FROM_GRACE",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "requirementsNote": "'accessible after partial completion of Fallen From Grace'; the Slayer ring teleport needs the quest completed. Reaching Wyrmscraig by sea needs 62 Sailing.",
+      "routes": [
+        {
+          "methodId": "slayer-ring-wyrmscraig-cavern",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "routesNote": "Slayer ring lands at the northern end of the cavern. Teleport to Boat, Necklace of passage and Ardeaglais teleport routes are not curated."
+    },
+    {
+      "id": "enchanted-valley",
+      "row": "[[Enchanted Valley]]",
+      "name": "Enchanted Valley (river troll from fishing)",
+      "monsterKeys": [
+        "river-troll#level-14",
+        "river-troll#level-29",
+        "river-troll#level-49",
+        "river-troll#level-79",
+        "river-troll#level-120",
+        "river-troll#level-159"
+      ],
+      "monsterKeysNote": "Task page note: a river troll above your combat level is summoned when you start fishing (the map pin is titled 'Mountain Troll'); Enchanted Valley page: 'fishing spots in the river will spawn a river troll' whose level scales with the player's combat level, so every river troll level is listed.",
+      "requirementsNote": "Fishing equipment is needed to summon the troll (not modelled).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-bkq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Trolls",
+      "routesNote": "Task page: 'Fairy ring BKQ'."
+    }
+  ]
+}

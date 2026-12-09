@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "taskId": 84,
+  "page": "Slayer task/Brine rats",
+  "locations": [
+    {
+      "id": "brine-rat-cavern",
+      "row": "[[Brine Rat Cavern]]",
+      "name": "Brine Rat Cavern",
+      "monsterKeys": [
+        "brine-rat"
+      ],
+      "konarAreaId": 35,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Olaf's Quest",
+              "questId": "OLAFS_QUEST",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "The cavern is accessible during Olaf's Quest (partial completion)."
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "Spade",
+          "itemIds": [
+            952
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brine_Rat_Cavern",
+      "requirementsNote": "'accessible during and after Olaf's Quest'; enter by digging with a spade.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-dks",
+          "path": [
+            "brine-rat-cavern-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brine_Rat_Cavern"
+    }
+  ]
+}

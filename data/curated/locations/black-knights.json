@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taskId": 119,
+  "page": null,
+  "locations": [
+    {
+      "id": "lava-maze",
+      "name": "Lava Maze (Wilderness)",
+      "wilderness": true,
+      "wildernessNote": "Lava Maze page: 'located deep in the Wilderness, around level 40-45'.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3023,
+            3849
+          ],
+          [
+            3029,
+            3852
+          ],
+          [
+            3032,
+            3851
+          ],
+          [
+            3038,
+            3854
+          ],
+          [
+            3042,
+            3856
+          ],
+          [
+            3050,
+            3849
+          ],
+          [
+            3054,
+            3852
+          ],
+          [
+            3057,
+            3842
+          ],
+          [
+            3058,
+            3854
+          ]
+        ],
+        "amount": 9,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Black_Knight",
+      "tableNote": "Pins of the Black Knight page's 'Lava Maze (Wilderness)' line.",
+      "monsterKeys": [
+        "black-knight#hostile-male",
+        "black-knight#hostile-female",
+        "black-knight#passive-male",
+        "black-knight#passive-female"
+      ],
+      "monsterKeysNote": "The location line names no version; all four level 33 black knight versions are listed (the Port Sarim jail one excluded).",
+      "requirementsNote": "Lava Maze page: spiderwebs in the entrance and partway through the maze must be cut with a slash weapon or knife (knife spawns exist inside); whether the black knights are past a web is not stated.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "Burning amulet teleports 'directly to the maze's entrance on the west side'; Ghorrock Teleport also gives quick access to the west side."
+    }
+  ]
+}

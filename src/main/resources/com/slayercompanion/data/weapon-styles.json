@@ -1,0 +1,1939 @@
+{
+  "categories": {
+    "2H_SWORD": {
+      "combat": "MELEE",
+      "name": "2h Sword",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Chop",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Slash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Smash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "AXE": {
+      "combat": "MELEE",
+      "name": "Axe",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Chop",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Hack",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Smash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "BANNER": {
+      "combat": "MELEE",
+      "name": "Banner",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Lunge",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Swipe",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "BLADED_STAFF": {
+      "combat": "MULTIPLE",
+      "name": "Bladed Staff",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Jab",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Swipe",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Fend",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS",
+            "DEFENCE"
+          ],
+          "name": "Spell",
+          "rangedType": null,
+          "stance": "DEFENSIVE_AUTOCAST"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Spell",
+          "rangedType": null,
+          "stance": "AUTOCAST"
+        }
+      ]
+    },
+    "BLASTER": {
+      "combat": "NONE",
+      "name": "Blaster",
+      "styles": [
+        {
+          "attackType": "NONE",
+          "boost": {},
+          "boostRaw": "None",
+          "description": "Fires explosive round",
+          "experience": [],
+          "name": "Explosive",
+          "rangedType": null,
+          "stance": "NONE"
+        },
+        {
+          "attackType": "NONE",
+          "boost": {},
+          "boostRaw": "None",
+          "description": "Emits a jet of flame",
+          "experience": [],
+          "name": "Flamer",
+          "rangedType": null,
+          "stance": "NONE"
+        }
+      ]
+    },
+    "BLUDGEON": {
+      "combat": "MELEE",
+      "name": "Bludgeon",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pummel",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Smash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        }
+      ]
+    },
+    "BLUNT": {
+      "combat": "MELEE",
+      "name": "Blunt",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pummel",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "BOW": {
+      "combat": "RANGED",
+      "name": "Bow",
+      "styles": [
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "RANGED": 3
+          },
+          "boostRaw": "+3 Ranged",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": "STANDARD",
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Rapid",
+          "rangedType": "STANDARD",
+          "stance": "RAPID"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Longrange",
+          "rangedType": "STANDARD",
+          "stance": "LONGRANGE"
+        }
+      ]
+    },
+    "BULWARK": {
+      "combat": "MELEE",
+      "name": "Bulwark",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Pummel",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "NONE",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "NONE"
+        }
+      ]
+    },
+    "CHINCHOMPAS": {
+      "combat": "RANGED",
+      "name": "Chinchompas",
+      "styles": [
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "RANGED": 3
+          },
+          "boostRaw": "+3 Ranged",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Short fuse",
+          "rangedType": "HEAVY",
+          "stance": "SHORT_FUSE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Medium fuse",
+          "rangedType": "HEAVY",
+          "stance": "MEDIUM_FUSE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Long fuse",
+          "rangedType": "HEAVY",
+          "stance": "LONG_FUSE"
+        }
+      ]
+    },
+    "CLAW": {
+      "combat": "MELEE",
+      "name": "Claw",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Chop",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Slash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Lunge",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "CROSSBOW": {
+      "combat": "RANGED",
+      "name": "Crossbow",
+      "styles": [
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "RANGED": 3
+          },
+          "boostRaw": "+3 Ranged",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": "HEAVY",
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Rapid",
+          "rangedType": "HEAVY",
+          "stance": "RAPID"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Longrange",
+          "rangedType": "HEAVY",
+          "stance": "LONGRANGE"
+        }
+      ]
+    },
+    "EXTENDING_CHAIN_MACE": {
+      "combat": "MELEE",
+      "name": "Extending Chain Mace",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Thrust",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Thrust",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Smash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        }
+      ]
+    },
+    "FLAIL": {
+      "combat": "MELEE",
+      "name": "Flail",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Chop",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Slash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "GUN": {
+      "combat": "MELEE",
+      "name": "Gun",
+      "styles": [
+        {
+          "attackType": "NONE",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [],
+          "name": "Aim and Fire",
+          "rangedType": null,
+          "stance": "NONE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Kick",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        }
+      ]
+    },
+    "MULTI_MELEE": {
+      "combat": "MULTIPLE",
+      "name": "Multi-Melee",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Poke",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Slash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "MULTI_STYLE": {
+      "combat": "MULTIPLE",
+      "name": "Multi-Style",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Melee",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Ranged",
+          "rangedType": null,
+          "stance": "RAPID"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Magic",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "PARTISAN": {
+      "combat": "MELEE",
+      "name": "Partisan",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Stab",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Lunge",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "PICKAXE": {
+      "combat": "MELEE",
+      "name": "Pickaxe",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Spike",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Impale",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Smash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "POLEARM": {
+      "combat": "MELEE",
+      "name": "Polearm",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Jab",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Swipe",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Fend",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "POLESTAFF": {
+      "combat": "MELEE",
+      "name": "Polestaff",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Bash",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "POWERED_BOOK": {
+      "combat": "MAGIC",
+      "name": "Powered Book",
+      "styles": [
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "MAGIC": 2
+          },
+          "boostRaw": "+2 Magic",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "MAGIC": 2
+          },
+          "boostRaw": "+2 Magic",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Longrange",
+          "rangedType": null,
+          "stance": "LONGRANGE"
+        }
+      ]
+    },
+    "POWERED_STAFF": {
+      "combat": "MAGIC",
+      "name": "Powered Staff",
+      "styles": [
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "MAGIC": 2
+          },
+          "boostRaw": "+2 Magic",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "MAGIC": 2
+          },
+          "boostRaw": "+2 Magic",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Longrange",
+          "rangedType": null,
+          "stance": "LONGRANGE"
+        }
+      ]
+    },
+    "POWERED_WAND": {
+      "combat": "MAGIC",
+      "name": "Powered Wand",
+      "styles": [
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "MAGIC": 2
+          },
+          "boostRaw": "+2 Magic",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "MAGIC": 2
+          },
+          "boostRaw": "+2 Magic",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Longrange",
+          "rangedType": null,
+          "stance": "LONGRANGE"
+        }
+      ]
+    },
+    "SALAMANDER": {
+      "combat": "MULTIPLE",
+      "name": "Salamander",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Scorch",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None (module display override: behaves as Rapid)",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Flare",
+          "rangedType": "STANDARD",
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Blaze",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "SCYTHE": {
+      "combat": "MELEE",
+      "name": "Scythe",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Reap",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Chop",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Jab",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "SLASH_SWORD": {
+      "combat": "MELEE",
+      "name": "Slash Sword",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Chop",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Slash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Lunge",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "SPEAR": {
+      "combat": "MELEE",
+      "name": "Spear",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Lunge",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Swipe",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "SPIKED": {
+      "combat": "MELEE",
+      "name": "Spiked",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pummel",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Spike",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "STAB_SWORD": {
+      "combat": "MELEE",
+      "name": "Stab Sword",
+      "styles": [
+        {
+          "attackType": "STAB",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Stab",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Lunge",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Slash",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "STAB",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "STAFF": {
+      "combat": "MULTIPLE",
+      "name": "Staff",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Bash",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Pound",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Focus",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS",
+            "DEFENCE"
+          ],
+          "name": "Spell",
+          "rangedType": null,
+          "stance": "DEFENSIVE_AUTOCAST"
+        },
+        {
+          "attackType": "MAGIC",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "MAGIC",
+            "HITPOINTS"
+          ],
+          "name": "Spell",
+          "rangedType": null,
+          "stance": "AUTOCAST"
+        }
+      ]
+    },
+    "THROWN": {
+      "combat": "RANGED",
+      "name": "Thrown",
+      "styles": [
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "RANGED": 3
+          },
+          "boostRaw": "+3 Ranged",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Accurate",
+          "rangedType": "LIGHT",
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {},
+          "boostRaw": "None",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "HITPOINTS"
+          ],
+          "name": "Rapid",
+          "rangedType": "LIGHT",
+          "stance": "RAPID"
+        },
+        {
+          "attackType": "RANGED",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "RANGED",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Longrange",
+          "rangedType": "LIGHT",
+          "stance": "LONGRANGE"
+        }
+      ]
+    },
+    "UNARMED": {
+      "combat": "MELEE",
+      "name": "Unarmed",
+      "styles": [
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Punch",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "STRENGTH": 3
+          },
+          "boostRaw": "+3 Strength",
+          "description": null,
+          "experience": [
+            "STRENGTH",
+            "HITPOINTS"
+          ],
+          "name": "Kick",
+          "rangedType": null,
+          "stance": "AGGRESSIVE"
+        },
+        {
+          "attackType": "CRUSH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Block",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    },
+    "WHIP": {
+      "combat": "MELEE",
+      "name": "Whip",
+      "styles": [
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 3
+          },
+          "boostRaw": "+3 Attack",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "HITPOINTS"
+          ],
+          "name": "Flick",
+          "rangedType": null,
+          "stance": "ACCURATE"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "ATTACK": 1,
+            "DEFENCE": 1,
+            "STRENGTH": 1
+          },
+          "boostRaw": "+1 Attack, Strength, Defence",
+          "description": null,
+          "experience": [
+            "ATTACK",
+            "STRENGTH",
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Lash",
+          "rangedType": null,
+          "stance": "CONTROLLED"
+        },
+        {
+          "attackType": "SLASH",
+          "boost": {
+            "DEFENCE": 3
+          },
+          "boostRaw": "+3 Defence",
+          "description": null,
+          "experience": [
+            "DEFENCE",
+            "HITPOINTS"
+          ],
+          "name": "Deflect",
+          "rangedType": null,
+          "stance": "DEFENSIVE"
+        }
+      ]
+    }
+  },
+  "notes": "3rd Age longsword uses the 2h Sword options despite its Slash Sword category (Weapons/Categories).",
+  "schemaVersion": 1,
+  "source": "https://oldschool.runescape.wiki/w/Module:CombatStyles"
+}

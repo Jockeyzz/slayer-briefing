@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 29,
+  "page": null,
+  "locations": [
+    {
+      "id": "lassar-undercity-sunken-cathedral",
+      "name": "Lassar Undercity (Sunken Cathedral)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2656,
+            6369
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/The_Whisperer",
+      "tableNote": "Pin from the boss page's location table (2656,6369, plane 0).",
+      "monsterKeys": [
+        "the-whisperer#post-quest",
+        "the-whisperer#awakened"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/The_Whisperer/Strategies",
+      "routes": [
+        {
+          "methodId": "ring-of-shadows-lassar-undercity",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "mind-altar-teleport",
+          "path": [
+            "camdozaal-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/The_Whisperer/Strategies",
+      "routesNote": "Mind Altar Teleport, run south-east to Camdozaal, climb down the rope in the north-west end into the Lassar Undercity, then use the teleporter to the cathedral."
+    }
+  ]
+}

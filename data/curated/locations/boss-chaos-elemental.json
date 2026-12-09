@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 12,
+  "page": null,
+  "locations": [
+    {
+      "id": "west-of-rogues-castle",
+      "name": "West of the Rogues' Castle",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3261,
+            3927
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Chaos_Elemental",
+      "monsterKeys": [
+        "chaos-elemental"
+      ],
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chaos_Elemental/Strategies",
+      "routesNote": "From the Demonic Ruins run north-west to a gate in the fence, then north-east. The best route on the page (Wilderness Obelisk to level 50 with the hard Wilderness Diary) is not modelled."
+    }
+  ]
+}

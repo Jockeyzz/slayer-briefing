@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "taskId": 36,
+  "page": "Slayer task/Turoth",
+  "locations": [
+    {
+      "id": "fremennik-slayer-dungeon",
+      "name": "Fremennik Slayer Dungeon",
+      "row": "[[Fremennik Slayer Dungeon]]",
+      "monsterKeys": [
+        "turoth#baby",
+        "turoth#child",
+        "turoth#mum",
+        "turoth#dad"
+      ],
+      "konarAreaId": 26,
+      "routes": [
+        {
+          "methodId": "slayer-ring-fremennik-slayer-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajr",
+          "path": [
+            "fremennik-slayer-dungeon-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "fremennik-slayer-dungeon-inside"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taskId": 80,
+  "page": "Slayer task/Cave horrors",
+  "locations": [
+    {
+      "id": "mos-le-harmless-cave",
+      "row": "[[Mos Le'Harmless Cave]]",
+      "name": "Mos Le'Harmless Cave",
+      "monsterKeys": [
+        "cave-horror#alpha",
+        "cave-horror#guard",
+        "cave-horror#small-guard",
+        "cave-horror#worker",
+        "cave-horror#young-worker"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Cabin Fever",
+          "questId": "CABIN_FEVER",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+              "itemIds": [
+                32,
+                33,
+                594,
+                4524,
+                4531,
+                4534,
+                4539,
+                4550,
+                4702,
+                5013,
+                9065,
+                9804,
+                9805,
+                13137,
+                13138,
+                13139,
+                13140,
+                13280,
+                13342,
+                20720,
+                26824,
+                26826,
+                26828,
+                26830,
+                26832,
+                26834,
+                26836,
+                26838,
+                26840,
+                26842,
+                26844,
+                26846,
+                26848,
+                29777,
+                34030
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "unknown",
+              "note": "A Fire of Eternal Light built near the cave entrance replaces the light source."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Mos_Le%27Harmless_Cave",
+      "requirementsNote": "Cabin Fever to reach the island; light source unless the Fire of Eternal Light is lit. The page's 'Level 58 Slayer and a Witchwood icon needed to fight' are fight needs, not entry: the icon is a task item (step 17 audit; the Cave horror page names an alternative to it).",
+      "routes": [
+        {
+          "methodId": "mos-le-harmless-teleport",
+          "path": [
+            "mos-le-harmless-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mos_Le%27Harmless_Cave",
+      "routesNote": "From the north gate run north out of town, then south-east through the forest (60 Agility stepping stone shortcut optional)."
+    }
+  ]
+}

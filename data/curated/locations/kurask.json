@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taskId": 45,
+  "page": "Slayer task/Kurask",
+  "locations": [
+    {
+      "id": "fremennik-slayer-dungeon",
+      "row": "[[Fremennik Slayer Dungeon]]",
+      "name": "Fremennik Slayer Dungeon",
+      "monsterKeys": [
+        "kurask#normal",
+        "kurask#big"
+      ],
+      "konarAreaId": 26,
+      "routes": [
+        {
+          "methodId": "slayer-ring-fremennik-slayer-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajr",
+          "path": [
+            "fremennik-slayer-dungeon-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "fremennik-slayer-dungeon-inside"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fremennik_Slayer_Dungeon"
+    },
+    {
+      "id": "iorwerth-dungeon",
+      "row": "[[Iorwerth Dungeon]]",
+      "name": "Iorwerth Dungeon",
+      "monsterKeys": [
+        "kurask#normal",
+        "kurask#big"
+      ],
+      "monsterKeysNote": "Kurask page Iorwerth Dungeon line names no version; both kurask versions are listed (king kurask is the superior and not listed).",
+      "konarAreaId": 42,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-prifddinas",
+          "path": [
+            "iorwerth-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon"
+    },
+    {
+      "id": "kurask-lair",
+      "row": "[[Kurask Lair]]",
+      "name": "Kurask Lair (Laguna Aurorae)",
+      "monsterKeys": [
+        "kurask#normal",
+        "kurask#big"
+      ],
+      "monsterKeysNote": "Kurask page Kurask Lair line names no version; Kurask Lair page: 'Four of the kurask in the lair are large kurask'.",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 58,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Kurask",
+      "requirementsNote": "Task page: 'Requires 58 Sailing (not boostable) to dock on Laguna Aurorae for the first time. Docking is not required once the spirit tree on the island has been spoken to.'",
+      "routes": [
+        {
+          "methodId": "spirit-tree-laguna-aurorae",
+          "path": [
+            "kurask-lair-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Laguna_Aurorae",
+      "routesNote": "Spirit tree on Laguna Aurorae (next to the lair), then the cave entrance. Sailing there with your own boat (mooring point) is not modelled."
+    }
+  ]
+}

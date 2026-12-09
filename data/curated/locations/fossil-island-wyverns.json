@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "taskId": 106,
+  "page": "Slayer task/Fossil Island wyverns",
+  "locations": [
+    {
+      "id": "wyvern-cave",
+      "row": "[[Wyvern Cave]], east of [[Museum Camp]]",
+      "name": "Wyvern Cave (regular)",
+      "konarAreaId": 32,
+      "monsterKeys": [
+        "spitting-wyvern",
+        "taloned-wyvern",
+        "long-tailed-wyvern",
+        "ancient-wyvern"
+      ],
+      "routes": [
+        {
+          "methodId": "digsite-pendant-fossil-island",
+          "path": [
+            "wyvern-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wyvern_Cave"
+    },
+    {
+      "id": "wyvern-cave-task-only",
+      "row": "Task-only [[Wyvern Cave]], inside the [[Mushroom Forest]]",
+      "name": "Wyvern Cave (task only, Mushroom Forest)",
+      "konarAreaId": 32,
+      "taskOnly": true,
+      "monsterKeys": [
+        "spitting-wyvern",
+        "taloned-wyvern",
+        "long-tailed-wyvern",
+        "ancient-wyvern"
+      ],
+      "routes": [
+        {
+          "methodId": "digsite-pendant-fossil-island",
+          "path": [
+            "wyvern-cave-task-only-trapdoor"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wyvern_Cave",
+      "routesNote": "Wyvern Cave page: 'use the digsite pendant to teleport to Fossil Island. Then use the Magic Mushtree to teleport to Mushroom Meadow. Finally run south to the trapdoor.' The mushtree hop (must be unlocked by visiting it) is not modelled, so the estimate walks from the House on the Hill."
+    }
+  ]
+}

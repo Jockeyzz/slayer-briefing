@@ -1,0 +1,1972 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 11902
+   },
+   "expected": {
+    "accuracy": 0.7934216917632364,
+    "attackRoll": 14410,
+    "attackSpeed": 4,
+    "defenceRoll": 5952,
+    "dps": 3.157157148474545,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Stab",
+     "stance": "Accurate",
+     "type": "stab"
+    }
+   },
+   "group": "rules",
+   "monster": "turoth#child",
+   "name": "leaf-sword-turoth",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Stab"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4158
+   },
+   "expected": {
+    "accuracy": 0.695637667862207,
+    "attackRoll": 11988,
+    "attackSpeed": 5,
+    "defenceRoll": 7296,
+    "dps": 2.214446576028026,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "leaf-spear-kurask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 20727
+   },
+   "expected": {
+    "accuracy": 0.6709269566412424,
+    "attackRoll": 14552,
+    "attackSpeed": 5,
+    "defenceRoll": 9576,
+    "dps": 3.473444765111431,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Hack",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "leaf-axe-kurask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Hack"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 20727
+   },
+   "expected": {
+    "accuracy": 0.7179290846978443,
+    "attackRoll": 16977,
+    "attackSpeed": 5,
+    "defenceRoll": 9576,
+    "dps": 4.314042337778938,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Hack",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "leaf-axe-kurask-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Hack"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 20727
+   },
+   "expected": {
+    "accuracy": 0.653910886703871,
+    "attackRoll": 11288,
+    "attackSpeed": 5,
+    "defenceRoll": 7812,
+    "dps": 2.6243623586382023,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Hack",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "turoth#child",
+   "name": "leaf-axe-turoth-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Hack"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 20727
+   },
+   "expected": {
+    "accuracy": 0.5843468700611558,
+    "attackRoll": 14552,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 2.636517425633072,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Hack",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "abyssal-demon#standard",
+   "name": "leaf-axe-not-leafy",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Hack"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6963028727249667,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 9576,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "whip-kurask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 11875,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.7785666605983372,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 7296,
+    "dps": 3.512818623413927,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "broad-bolts-kurask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 21316,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8193458340918744,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 5952,
+    "dps": 4.105539340718424,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "turoth#child",
+   "name": "amethyst-broad-turoth",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 4160,
+    "weapon": 861
+   },
+   "expected": {
+    "accuracy": 0.7908234963462619,
+    "attackRoll": 14231,
+    "attackSpeed": 3,
+    "defenceRoll": 5952,
+    "dps": 3.322557050621448,
+    "maxHit": 15,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "turoth#child",
+   "name": "broad-arrows-turoth",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8193458340918744,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 5952,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "turoth#child",
+   "name": "rune-bolts-turoth",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4170
+   },
+   "expected": {
+    "accuracy": 0.9608965769277622,
+    "attackRoll": 8208,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.0428391602712477,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "magic-dart-kurask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "rules",
+   "monster": "kurask#normal",
+   "name": "fire-surge-kurask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.6265457543281121,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 11776,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "aviansie#level-131",
+   "name": "whip-aviansie",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 3204
+   },
+   "expected": {
+    "accuracy": 0.6538732808275538,
+    "attackRoll": 17013,
+    "attackSpeed": 7,
+    "defenceRoll": 11776,
+    "dps": 2.0296595665899377,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Swipe",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "aviansie#level-131",
+   "name": "halberd-aviansie",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Swipe"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.6426360822865465,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 11776,
+    "dps": 3.2200904768336627,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "aviansie#level-131",
+   "name": "rcb-aviansie",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9796436045405542,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "kraken#kraken",
+   "name": "whip-kraken",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8894957218277808,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 3640,
+    "dps": 0.5834326777580068,
+    "maxHit": 4,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "kraken#kraken",
+   "name": "rcb-kraken",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.3159489205046593,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 26076,
+    "dps": 0.20723531344929264,
+    "maxHit": 4,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "cave-kraken#cave-kraken",
+   "name": "rcb-cave-kraken",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.24508187291482916,
+    "attackRoll": 12782,
+    "attackSpeed": 5,
+    "defenceRoll": 26076,
+    "dps": 0.12594485135900943,
+    "maxHit": 3,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "cave-kraken#cave-kraken",
+   "name": "rcb-cave-kraken-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.8785187038658826,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 1940,
+    "dps": 3.5257883981817426,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "rules",
+   "monster": "kraken#kraken",
+   "name": "fire-surge-kraken",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.39864489052940283,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 19776,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "zulrah#serpentine",
+   "name": "whip-zulrah",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.788275987620608,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 6976,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "dusk#first-form",
+   "name": "rcb-dusk",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.778743103557613,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 6976,
+    "dps": 4.3929098149403805,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "dusk#first-form",
+   "name": "whip-dusk",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.875659930821045,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 4096,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "cyclops#level-106",
+   "name": "rcb-cyclops",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9106474728898472,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 2816,
+    "dps": 1.0507470841036697,
+    "maxHit": 6,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "zogre",
+   "name": "whip-zogre",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8897754830634437,
+    "attackRoll": 12782,
+    "attackSpeed": 5,
+    "defenceRoll": 2816,
+    "dps": 0.7414795692195364,
+    "maxHit": 5,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "zogre",
+   "name": "rcb-zogre-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 1.119813169856958,
+    "maxHit": 7,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "rules",
+   "monster": "zogre",
+   "name": "crumble-undead-zogre",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Crumble Undead",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 0.8446590766921057,
+    "maxHit": 6,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "rules",
+   "monster": "zogre",
+   "name": "fire-surge-zogre",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 4081,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9234114257759417,
+    "attackRoll": 18396,
+    "attackSpeed": 4,
+    "defenceRoll": 2816,
+    "dps": 1.2568655517505873,
+    "maxHit": 7,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "zogre",
+   "name": "whip-zogre-salve",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9207939628384806,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 4.81055820329078,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "whip-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22398
+   },
+   "expected": {
+    "accuracy": 0.907364829785656,
+    "attackRoll": 13482,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 3.167817563637641,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "ivandis-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.9157845054278201,
+    "attackRoll": 14830,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 3.5257703458971075,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "blisterwood-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9207939628384806,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 4.81055820329078,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "whip-efaritay-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.9267663441805922,
+    "attackRoll": 17054,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 3.7688497996677417,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "blisterwood-efaritay-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.8503654007427819,
+    "attackRoll": 8346,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 1.9436923445549303,
+    "maxHit": 14,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "silverlight-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.9242065659323988,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 4.630970534672019,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "rcb-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9207939628384806,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "whip-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22398
+   },
+   "expected": {
+    "accuracy": 0.907364829785656,
+    "attackRoll": 13482,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 3.167817563637641,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "ivandis-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.9157845054278201,
+    "attackRoll": 14830,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 3.5257703458971075,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "blisterwood-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.9207939628384806,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 2.3019849070962017,
+    "maxHit": 12,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "whip-efaritay-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.9267663441805922,
+    "attackRoll": 17054,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 3.7688497996677417,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "blisterwood-efaritay-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.8503654007427819,
+    "attackRoll": 8346,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 1.7412243919971249,
+    "maxHit": 10,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "silverlight-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.9242065659323988,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "rcb-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8091825734035132,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 6016,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "whip-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22398
+   },
+   "expected": {
+    "accuracy": 0.7768300823258919,
+    "attackRoll": 13482,
+    "attackSpeed": 5,
+    "defenceRoll": 6016,
+    "dps": 2.7120909891728506,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "ivandis-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.797114152788079,
+    "attackRoll": 14830,
+    "attackSpeed": 5,
+    "defenceRoll": 6016,
+    "dps": 3.068889488234104,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "blisterwood-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 4151
+   },
+   "expected": {
+    "accuracy": 0.8091825734035132,
+    "attackRoll": 15768,
+    "attackSpeed": 4,
+    "defenceRoll": 6016,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Lash",
+     "stance": "Controlled",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "whip-efaritay-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.823570800351803,
+    "attackRoll": 17054,
+    "attackSpeed": 5,
+    "defenceRoll": 6016,
+    "dps": 3.3491879214306652,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "blisterwood-efaritay-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.6395112016293278,
+    "attackRoll": 8346,
+    "attackSpeed": 5,
+    "defenceRoll": 6016,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "silverlight-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8174039686874204,
+    "attackRoll": 16478,
+    "attackSpeed": 5,
+    "defenceRoll": 6016,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "rcb-t3",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "ring": 21140,
+    "weapon": 24699
+   },
+   "expected": {
+    "accuracy": 0.848771171533397,
+    "attackRoll": 19896,
+    "attackSpeed": 5,
+    "defenceRoll": 6016,
+    "dps": 4.047039354123009,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vyrewatch#level-105",
+   "name": "blisterwood-t3-mask-efaritay-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22398
+   },
+   "expected": {
+    "accuracy": 0.8805813175255761,
+    "attackRoll": 10458,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 2.3677853204576604,
+    "maxHit": 16,
+    "oracleStyle": {
+     "name": "Pound",
+     "stance": "Aggressive",
+     "type": "crush"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "ivandis-t2-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Pound"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.8698687226505522,
+    "attackRoll": 9597,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 2.0711160063108385,
+    "maxHit": 15,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvenile#darkmeyer",
+   "name": "silverlight-efaritay-t1",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ring": 21140,
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.8698687226505522,
+    "attackRoll": 9597,
+    "attackSpeed": 5,
+    "defenceRoll": 2496,
+    "dps": 0.8698687226505522,
+    "maxHit": 6,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "rules",
+   "monster": "vampyre-juvinate#level-50-in-aid-of-the-myreque",
+   "name": "silverlight-efaritay-t2",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

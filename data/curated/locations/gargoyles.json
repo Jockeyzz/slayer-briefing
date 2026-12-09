@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taskId": 46,
+  "page": "Slayer task/Gargoyles",
+  "locations": [
+    {
+      "id": "slayer-tower-floor-2",
+      "row": "[[Slayer Tower]] (top floor)",
+      "name": "Slayer Tower, top floor",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "monsterKeys": [
+        "gargoyle#upstairs"
+      ],
+      "konarAreaId": 9
+    },
+    {
+      "id": "slayer-tower-basement",
+      "name": "Slayer Tower basement",
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "routesNote": "The basement ladder is on the ground floor near the entrance.",
+      "row": "[[Slayer Tower]] (basement)",
+      "monsterKeys": [
+        "gargoyle#basement"
+      ]
+    }
+  ]
+}

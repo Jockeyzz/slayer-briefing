@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "taskId": 92,
+  "page": null,
+  "locations": [
+    {
+      "id": "kraken-cove",
+      "name": "Kraken Cove",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Kraken_Cove",
+      "routes": [
+        {
+          "methodId": "fairy-ring-akq",
+          "path": [
+            "kraken-cove-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Kraken_Cove",
+      "monsterKeys": [
+        "cave-kraken#cave-kraken"
+      ],
+      "konarAreaId": 13
+    }
+  ]
+}

@@ -1,0 +1,1060 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 11998
+   },
+   "expected": {
+    "accuracy": 0.9644478901317975,
+    "attackRoll": 9028,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.191180954646824,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "smoke-staff-fire-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 12000
+   },
+   "expected": {
+    "accuracy": 0.9554661487236404,
+    "attackRoll": 7207,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.092925849585117,
+    "maxHit": 13,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "mystic-smoke-fire-bolt-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Fire Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 11998
+   },
+   "expected": {
+    "accuracy": 0.9608965769277622,
+    "attackRoll": 8208,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.814815105896098,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "smoke-staff-ice-barrage",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Ice Barrage",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 11998
+   },
+   "expected": {
+    "accuracy": 0.9827335807648863,
+    "attackRoll": 18590,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 8.686879553427884,
+    "maxHit": 53,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "ice-giant#1",
+   "name": "smoke-staff-weakness-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 11998
+   },
+   "expected": {
+    "accuracy": 0.9699184706213101,
+    "attackRoll": 10670,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 5.021348748945742,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "ankou#level-75",
+   "name": "smoke-staff-salve-ei",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "shield": 20714,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9637574799593542,
+    "attackRoll": 8856,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.1881806536505275,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "tome-fire-fire-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "shield": 20714,
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9637574799593542,
+    "attackRoll": 8856,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.8678800195702085,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "tome-fire-water-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "shield": 20714,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9818777169310676,
+    "attackRoll": 17712,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 8.51578221162228,
+    "maxHit": 52,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "ice-giant#1",
+   "name": "tome-fire-weakness",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "shield": 20714,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9831416417204979,
+    "attackRoll": 19040,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 9.181738022383833,
+    "maxHit": 56,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "ice-giant#1",
+   "name": "tome-fire-weakness-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "shield": 25574,
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9835249435434202,
+    "attackRoll": 19483,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 8.530068535511804,
+    "maxHit": 52,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "fire-giant#level-86",
+   "name": "tome-water-water-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "shield": 25574,
+    "weapon": 4675
+   },
+   "expected": {
+    "accuracy": 0.9658401617537512,
+    "attackRoll": 9396,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.839586186852131,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "tome-water-ice-barrage",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Ice Barrage",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "shield": 30064,
+    "weapon": 1385
+   },
+   "expected": {
+    "accuracy": 0.5089519016742475,
+    "attackRoll": 10332,
+    "attackSpeed": 5,
+    "defenceRoll": 10146,
+    "dps": 2.8042251837345806,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "wyrm#idle",
+   "name": "tome-earth-earth-wave-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Earth Wave",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "hands": 777,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.4195963134409273,
+    "maxHit": 15,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "chaos-gauntlets-fire-bolt",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "hands": 777,
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.852157304307936,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "chaos-gauntlets-fire-surge",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "hands": 777,
+    "weapon": 1383
+   },
+   "expected": {
+    "accuracy": 0.9799186737566469,
+    "attackRoll": 15984,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.9101301287161006,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "fire-giant#level-86",
+   "name": "chaos-gauntlets-water-bolt-weakness",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "hands": 777,
+    "weapon": 1385
+   },
+   "expected": {
+    "accuracy": 0.9483673797651601,
+    "attackRoll": 6216,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.390676103158008,
+    "maxHit": 15,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "chaos-gauntlets-earth-bolt-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Earth Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "hands": 777,
+    "weapon": 11998
+   },
+   "expected": {
+    "accuracy": 0.9644478901317975,
+    "attackRoll": 9028,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.590771783295221,
+    "maxHit": 16,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "chaos-gauntlets-smoke-fire-bolt",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Bolt",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 21255
+   },
+   "expected": {
+    "accuracy": 0.9608965769277622,
+    "attackRoll": 8208,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.0428391602712477,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "slayers-staff-e-dart-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 21255
+   },
+   "expected": {
+    "accuracy": 0.9608965769277622,
+    "attackRoll": 8208,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.0428391602712477,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "slayers-staff-e-dart-mask-i-off",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "weapon": 21255
+   },
+   "expected": {
+    "accuracy": 0.9608965769277622,
+    "attackRoll": 8208,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.64433345515085,
+    "maxHit": 29,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "slayers-staff-e-dart-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 21255
+   },
+   "expected": {
+    "accuracy": 0.9659957627118644,
+    "attackRoll": 9439,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 5.312976694915255,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "slayers-staff-e-dart-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "weapon": 21255
+   },
+   "expected": {
+    "accuracy": 0.9497259201252937,
+    "attackRoll": 6384,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.9571913338553895,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "kurask#normal",
+   "name": "slayers-staff-e-dart-mid-on",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "weapon": 4170
+   },
+   "expected": {
+    "accuracy": 0.9608965769277622,
+    "attackRoll": 8208,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.0428391602712477,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "slayers-staff-dart-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Magic Dart",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22323
+   },
+   "expected": {
+    "accuracy": 0.9672147890920233,
+    "attackRoll": 9790,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 7.303894032334616,
+    "maxHit": 41,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "sanguinesti",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22323
+   },
+   "expected": {
+    "accuracy": 0.9612225175163083,
+    "attackRoll": 8277,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 6.0591347979153,
+    "maxHit": 35,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "sanguinesti-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 82,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 22323
+   },
+   "expected": {
+    "accuracy": 0.9714894750865974,
+    "attackRoll": 11258,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 8.14474619135101,
+    "maxHit": 45,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "sanguinesti-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 22323
+   },
+   "expected": {
+    "accuracy": 0.9726785258319857,
+    "attackRoll": 11748,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 8.559571027321477,
+    "maxHit": 47,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "ankou#level-75",
+   "name": "sanguinesti-salve-ei",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "body": 13072,
+    "hands": 8842,
+    "head": 11663,
+    "legs": 13073,
+    "weapon": 25731
+   },
+   "expected": {
+    "accuracy": 0.9773176936122103,
+    "attackRoll": 14151,
+    "attackSpeed": 4,
+    "defenceRoll": 640,
+    "dps": 7.583519913052842,
+    "maxHit": 42,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "magic"
+    }
+   },
+   "group": "magic",
+   "monster": "abyssal-demon#standard",
+   "name": "holy-sanguinesti-elite-void",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

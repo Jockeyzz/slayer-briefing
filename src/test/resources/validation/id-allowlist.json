@@ -1,0 +1,5 @@
+{
+  "comment": "Ids in the bundled data that are not RuneLite gameval constants. Each entry needs a reason; DataValidationTest fails on entries that are no longer needed.",
+  "items": [],
+  "npcs": []
+}

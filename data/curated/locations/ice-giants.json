@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taskId": 15,
+  "page": "Slayer task/Ice giants",
+  "locations": [
+    {
+      "id": "asgarnian-ice-dungeon",
+      "name": "Asgarnian Ice Dungeon",
+      "row": "[[Asgarnian Ice Dungeon]]",
+      "monsterKeys": [
+        "ice-giant#asgarnia-ice-dungeon-1",
+        "ice-giant#asgarnia-ice-dungeon-2"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-aiq",
+          "path": [
+            "asgarnian-ice-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Asgarnian_Ice_Dungeon"
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "name": "Wilderness Slayer Cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "monsterKeys": [
+        "ice-giant#wilderness-slayer-cave-1",
+        "ice-giant#wilderness-slayer-cave-2",
+        "ice-giant#wilderness-slayer-cave-3"
+      ],
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave to the level 18 entrance."
+    },
+    {
+      "id": "frozen-waste-plateau",
+      "name": "Frozen Waste Plateau",
+      "monsterKeys": [
+        "ice-giant#1",
+        "ice-giant#2",
+        "ice-giant#3"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2947,
+            3921
+          ],
+          [
+            2950,
+            3932
+          ],
+          [
+            2955,
+            3945
+          ],
+          [
+            2978,
+            3956
+          ],
+          [
+            2947,
+            3895
+          ],
+          [
+            2952,
+            3902
+          ],
+          [
+            2953,
+            3889
+          ],
+          [
+            2954,
+            3894
+          ],
+          [
+            2958,
+            3898
+          ]
+        ],
+        "amount": 9,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ice_giant",
+      "tableNote": "The task page's Frozen Waste Plateau row has no map pins: pins from the Ice giant page's Frozen Waste Plateau location line; amount 9 and the No/Yes/Yes flags copied from the task page row.",
+      "wilderness": true,
+      "monsterKeysNote": "Ice giant page: the plateau giants are the level 53 ice giant; versions 1-3 are the generic level 53 versions (the Asgarnia Ice Dungeon and Varlamore versions are named separately).",
+      "routes": [
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Frozen_Waste_Plateau"
+    }
+  ]
+}

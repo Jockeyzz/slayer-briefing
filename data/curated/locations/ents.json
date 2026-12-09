@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "taskId": 101,
+  "page": null,
+  "locations": [
+    {
+      "id": "woodcutting-guild-ent-cavern",
+      "name": "Woodcutting Guild ent cavern",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1548,
+            9893
+          ],
+          [
+            1550,
+            9886
+          ],
+          [
+            1552,
+            9902
+          ],
+          [
+            1554,
+            9892
+          ],
+          [
+            1557,
+            9868
+          ],
+          [
+            1559,
+            9864
+          ],
+          [
+            1559,
+            9902
+          ],
+          [
+            1561,
+            9908
+          ],
+          [
+            1562,
+            9868
+          ],
+          [
+            1568,
+            9900
+          ],
+          [
+            1568,
+            9909
+          ],
+          [
+            1571,
+            9879
+          ],
+          [
+            1571,
+            9883
+          ],
+          [
+            1574,
+            9871
+          ],
+          [
+            1575,
+            9890
+          ],
+          [
+            1577,
+            9899
+          ],
+          [
+            1578,
+            9884
+          ],
+          [
+            1579,
+            9880
+          ],
+          [
+            1579,
+            9912
+          ],
+          [
+            1580,
+            9905
+          ],
+          [
+            1587,
+            9865
+          ],
+          [
+            1590,
+            9863
+          ],
+          [
+            1592,
+            9868
+          ]
+        ],
+        "amount": 23,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ent",
+      "tableNote": "Pins from the Ent page; amount from the Ent cavern page ('inhabited by 23 level 86 ents').",
+      "monsterKeys": [
+        "ent#woodcutting-guild"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "WOODCUTTING",
+          "level": 60,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ent_cavern",
+      "requirementsNote": "'Level 60 Woodcutting{{boostable|n}} is required to enter the cavern'.",
+      "routes": [
+        {
+          "methodId": "skills-necklace-woodcutting-guild",
+          "path": [
+            "woodcutting-guild-ent-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "woodcutting-guild-ent-cave"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Woodcutting_Guild"
+    },
+    {
+      "id": "north-of-chaos-temple",
+      "name": "North of the Chaos Temple (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3201,
+            3684
+          ],
+          [
+            3202,
+            3669
+          ],
+          [
+            3211,
+            3690
+          ],
+          [
+            3218,
+            3697
+          ],
+          [
+            3223,
+            3671
+          ],
+          [
+            3231,
+            3702
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ent",
+      "monsterKeys": [
+        "ent#wilderness"
+      ],
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chaos_Temple_(Wilderness)"
+    }
+  ]
+}

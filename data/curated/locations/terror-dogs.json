@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "taskId": 86,
+  "page": null,
+  "locations": [
+    {
+      "id": "tarns-lair",
+      "name": "Tarn's Lair",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3172,
+            4615
+          ],
+          [
+            3172,
+            4621
+          ],
+          [
+            3178,
+            4616
+          ],
+          [
+            3178,
+            4624
+          ],
+          [
+            3180,
+            4613
+          ],
+          [
+            3183,
+            4621
+          ],
+          [
+            3184,
+            4615
+          ],
+          [
+            3190,
+            4615
+          ],
+          [
+            3190,
+            4621
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Terror_dog",
+      "tableNote": "Pins from the Terror dog page; cannon 'no' from the Tarn's Lair page ('Players cannot set up a dwarf multicannon within the lair').",
+      "monsterKeys": [
+        "terror-dog#level-100",
+        "terror-dog#level-110"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Haunted Mine",
+          "questId": "HAUNTED_MINE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Tarn%27s_Lair",
+      "routes": [
+        {
+          "methodId": "slayer-ring-tarns-lair",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Terror_dog",
+      "routesNote": "'Teleporting to Tarn's Lair via the slayer ring is the fastest way of reaching to the room with terror dogs.' Walking in needs a Salve amulet.",
+      "flags": {
+        "multiCombat": {
+          "value": "yes",
+          "source": "https://oldschool.runescape.wiki/w/Terror_dog",
+          "quote": "As the room they are fought in is a multi-combat area"
+        },
+        "safespot": {
+          "value": "yes",
+          "source": "https://oldschool.runescape.wiki/w/Terror_dog",
+          "quote": "It is possible to safespot the dogs from Tarn's room using magic or ranged."
+        }
+      }
+    }
+  ]
+}

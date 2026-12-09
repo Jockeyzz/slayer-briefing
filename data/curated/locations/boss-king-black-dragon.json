@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 8,
+  "page": null,
+  "locations": [
+    {
+      "id": "king-black-dragon-lair",
+      "name": "King Black Dragon Lair",
+      "wilderness": true,
+      "wildernessNote": "The lair itself is not in the Wilderness, but its only access is the Lava Maze Dungeon ladder in level 42 Wilderness.",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3109,
+            10265
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/King_Black_Dragon",
+      "monsterKeys": [
+        "king-black-dragon"
+      ],
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/King_Black_Dragon",
+      "routesNote": "Climb down the ladder in the fenced area west of the Lava Maze, then pull the lever to the lair (2 transitions)."
+    }
+  ]
+}

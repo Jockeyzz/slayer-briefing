@@ -1,0 +1,532 @@
+{
+ "_comment": "Spot-check oracle (TESTING.md layer 5): facts read from each monster page's infobox (the version the advice uses for maxed-main) and the required items from the Slayer task page's Required Items column, on 2026-12-08. Not generated from our data.",
+ "rows": [
+  {
+   "task": "42",
+   "name": "Abyssal Demons",
+   "monsterKey": "abyssal-demon#catacombs-of-kourend",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Abyssal_demon#Catacombs_of_Kourend",
+   "attackStyles": [
+    "Stab"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": null,
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "41",
+   "name": "Aberrant Spectres",
+   "monsterKey": "aberrant-spectre",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Aberrant_spectre",
+   "attackStyles": [
+    "Magic"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "AIR",
+    "percent": 50
+   },
+   "mandatory": [
+    "Nose peg"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "38",
+   "name": "Banshees",
+   "monsterKey": "banshee",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Banshee",
+   "attackStyles": [
+    "Magical melee"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "AIR",
+    "percent": 30
+   },
+   "mandatory": [
+    "Earmuffs"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "43",
+   "name": "Basilisks",
+   "monsterKey": "basilisk",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Basilisk",
+   "attackStyles": [
+    "Slash"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 40
+   },
+   "mandatory": [
+    "Mirror shield"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "27",
+   "name": "Black Dragons",
+   "monsterKey": "black-dragon#level-227",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Black_dragon#Level_227",
+   "attackStyles": [
+    "Slash",
+    "Dragonfire"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 50
+   },
+   "mandatory": [
+    "Anti-dragon shield"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "25",
+   "name": "Blue Dragons",
+   "monsterKey": "brutal-blue-dragon#catacombs-of-kourend",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Brutal_blue_dragon#Catacombs_of_Kourend",
+   "attackStyles": [
+    "Slash",
+    "Magic",
+    "Dragonfire"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 50
+   },
+   "mandatory": [
+    "Anti-dragon shield"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "92",
+   "name": "Cave Kraken",
+   "monsterKey": "cave-kraken#cave-kraken",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Cave_kraken#Cave_kraken",
+   "attackStyles": [
+    "Magic"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 50
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "35",
+   "name": "Dagannoth",
+   "monsterKey": "dagannoth#level-74-2",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Dagannoth#Level_74_(2)",
+   "attackStyles": [
+    "Stab"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 35
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "49",
+   "name": "Dust Devils",
+   "monsterKey": "dust-devil#catacombs-of-kourend",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Dust_devil#Catacombs_of_Kourend",
+   "attackStyles": [
+    "Ranged melee"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "AIR",
+    "percent": 35
+   },
+   "mandatory": [
+    "Facemask"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "16",
+   "name": "Fire Giants",
+   "monsterKey": "fire-giant#level-86",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Fire_giant#Level_86",
+   "attackStyles": [
+    "Slash"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 100
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "46",
+   "name": "Gargoyles",
+   "monsterKey": "gargoyle#upstairs",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Gargoyle#Upstairs",
+   "attackStyles": [
+    "Slash"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 40
+   },
+   "mandatory": [
+    "Rock hammer"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "29",
+   "name": "Greater Demons",
+   "monsterKey": "greater-demon#level-92",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Greater_demon#Level_92",
+   "attackStyles": [
+    "Slash"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 40
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "31",
+   "name": "Hellhounds",
+   "monsterKey": "hellhound#level-122",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Hellhound#Level_122",
+   "attackStyles": [
+    "Stab"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 50
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "113",
+   "name": "Hydras",
+   "monsterKey": "hydra",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Hydra",
+   "attackStyles": [
+    "Magic",
+    "Ranged"
+   ],
+   "poison": "POISON",
+   "poisonRaw": "Yes (special attack)",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 40
+   },
+   "mandatory": [
+    "Boots of stone"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "53",
+   "name": "Kalphites",
+   "monsterKey": "kalphite-soldier#kalphite-lair",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Kalphite_Soldier#Kalphite_Lair",
+   "attackStyles": [
+    "Crush"
+   ],
+   "poison": "POISON",
+   "poisonRaw": "Yes (4)",
+   "elementalWeakness": {
+    "element": "FIRE",
+    "percent": 40
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "45",
+   "name": "Kurask",
+   "monsterKey": "kurask#big",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Kurask#Big",
+   "attackStyles": [
+    "Crush"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": null,
+   "mandatory": [
+    "Leaf-bladed spear"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "52",
+   "name": "Nechryael",
+   "monsterKey": "greater-nechryael#regular",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Greater_Nechryael#Regular",
+   "attackStyles": [
+    "Crush"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": null,
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "51",
+   "name": "Rockslugs",
+   "monsterKey": "rockslug#adult",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Rockslug#Adult",
+   "attackStyles": [
+    "Crush"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 25
+   },
+   "mandatory": [
+    "Bag of salt"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "72",
+   "name": "Skeletal Wyverns",
+   "monsterKey": "skeletal-wyvern#1",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Skeletal_Wyvern#1",
+   "attackStyles": [
+    "Ranged",
+    "Slash",
+    "Icy breath"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "FIRE",
+    "percent": 25
+   },
+   "mandatory": [
+    "Elemental shield"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "95",
+   "name": "Smoke Devils",
+   "monsterKey": "smoke-devil",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Smoke_devil",
+   "attackStyles": [
+    "Magical ranged"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "AIR",
+    "percent": 30
+   },
+   "mandatory": [
+    "Facemask"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "18",
+   "name": "Trolls",
+   "monsterKey": "mountain-troll#level-69",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Mountain_troll#Level_69",
+   "attackStyles": [
+    "Crush"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "FIRE",
+    "percent": 50
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "36",
+   "name": "Turoth",
+   "monsterKey": "turoth#baby",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Turoth#Baby",
+   "attackStyles": [
+    "Stab"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": null,
+   "mandatory": [
+    "Leaf-bladed spear"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "61",
+   "name": "Wall Beasts",
+   "monsterKey": "wall-beast#beast",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Wall_beast#Beast",
+   "attackStyles": [
+    "Crush"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": null,
+   "mandatory": [
+    "Spiny helmet"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "111",
+   "name": "Wyrms",
+   "monsterKey": "wyrm#attacking",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Wyrm#Attacking",
+   "attackStyles": [
+    "Magic",
+    "Slash"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "EARTH",
+    "percent": 50
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "112",
+   "name": "Drakes",
+   "monsterKey": "drake",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Drake",
+   "attackStyles": [
+    "Ranged",
+    "Ranged melee",
+    "Dragonfire"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 50
+   },
+   "mandatory": [
+    "Boots of stone"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "80",
+   "name": "Cave Horrors",
+   "monsterKey": "cave-horror#alpha",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Cave_horror#Alpha",
+   "attackStyles": [
+    "Magical melee"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "FIRE",
+    "percent": 30
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Cave_horror"
+  },
+  {
+   "task": "73",
+   "name": "Killerwatts",
+   "monsterKey": "killerwatt#attacking",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Killerwatt#Attacking",
+   "attackStyles": [
+    "Crush",
+    "Magical ranged"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "AIR",
+    "percent": 60
+   },
+   "mandatory": [
+    "Insulated boots"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Slayer_task#List_of_assignments"
+  },
+  {
+   "task": "98/20",
+   "name": "Cerberus",
+   "monsterKey": "cerberus",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Cerberus",
+   "attackStyles": [
+    "Stab",
+    "Ranged",
+    "Magic"
+   ],
+   "poison": "NONE",
+   "poisonRaw": "No",
+   "elementalWeakness": {
+    "element": "WATER",
+    "percent": 40
+   },
+   "mandatory": [],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Cerberus"
+  },
+  {
+   "task": "98/23",
+   "name": "Vorkath",
+   "monsterKey": "vorkath#post-quest",
+   "monsterSource": "https://oldschool.runescape.wiki/w/Vorkath#Post-quest",
+   "attackStyles": [
+    "Slash",
+    "Magic",
+    "Ranged",
+    "Dragonfire"
+   ],
+   "poison": "VENOM",
+   "poisonRaw": "Yes ([[venom]])",
+   "elementalWeakness": {
+    "element": "FIRE",
+    "percent": 40
+   },
+   "mandatory": [
+    "Anti-dragon shield"
+   ],
+   "mandatorySource": "https://oldschool.runescape.wiki/w/Dragonfire#Protection"
+  }
+ ]
+}

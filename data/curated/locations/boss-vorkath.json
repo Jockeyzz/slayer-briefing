@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 23,
+  "page": null,
+  "locations": [
+    {
+      "id": "ungael",
+      "name": "Ungael",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2269,
+            4062
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Vorkath",
+      "tableNote": "Pin from the boss page's location table (LocLine x:2269,y:4062, plane 0).",
+      "monsterKeys": [
+        "vorkath#post-quest"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Vorkath/Strategies",
+      "routes": [
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "torfinn-rellekka"
+          ],
+          "then": "walk",
+          "transitions": 2,
+          "enterAt": "torfinn-ungael"
+        },
+        {
+          "methodId": "rellekka-teleport-tablet",
+          "path": [
+            "torfinn-rellekka"
+          ],
+          "then": "walk",
+          "transitions": 2,
+          "enterAt": "torfinn-ungael"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vorkath/Strategies",
+      "routesNote": "Torfinn's boat on the third dock from the west in Rellekka sails to Ungael; the ice chunks into the crater are the second transition."
+    }
+  ]
+}

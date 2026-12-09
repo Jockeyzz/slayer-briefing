@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "taskId": 34,
+  "page": "Slayer task/Vampyres",
+  "locations": [
+    {
+      "id": "haunted-woods",
+      "row": "[[Haunted Woods]]",
+      "name": "Haunted Woods",
+      "monsterKeys": [
+        "feral-vampyre#level-61"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Vampyres",
+      "routes": [
+        {
+          "methodId": "fairy-ring-alq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Haunted_Woods"
+    },
+    {
+      "id": "darkmeyer",
+      "row": "[[Darkmeyer]]",
+      "name": "Darkmeyer",
+      "monsterKeys": [
+        "vampyre-juvinate#level-54-darkmeyer",
+        "vampyre-juvenile#darkmeyer",
+        "vyrewatch#level-105",
+        "vyrewatch-sentinel#1",
+        "vyrewatch-sentinel#2",
+        "vyrewatch-sentinel#3",
+        "vyrewatch-sentinel#4",
+        "vyrewatch-sentinel#5",
+        "vyrewatch-sentinel#6",
+        "vyrewatch-sentinel#7",
+        "vyrewatch-sentinel#8"
+      ],
+      "monsterKeysNote": "Darkmeyer location lines: Vampyre Juvinate level 54 (Darkmeyer version), Vampyre Juvenile (Darkmeyer version), Vyrewatch level 105, Vyrewatch Sentinel (all eight versions; the page names no per-version location).",
+      "konarAreaId": 44,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Sins of the Father",
+          "questId": "SINS_OF_THE_FATHER",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Vampyres",
+      "requirementsNote": "Task page: 'Requires starting Sins of the Father.' Bank tellers need a disguise until the third Lowerniel Drakan fight of The Blood Moon Rises.",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-darkmeyer",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Darkmeyer",
+      "routesNote": "Drakan's medallion (after Sins of the Father) teleports to the upper tier. The Meiyerditch mine crack, Agility shortcut and hallowed crystal shard routes are not curated."
+    },
+    {
+      "id": "slepe",
+      "row": "[[Slepe]]",
+      "name": "Slepe",
+      "monsterKeys": [
+        "vyrewatch#level-105"
+      ],
+      "monsterKeysNote": "Row amount: 10 Vyrewatch; Vyrewatch page: the Slepe line is level 105. The vampyre juveniles in Crombwick Manor (Konar page lists juveniles for Slepe) are only reachable through the Sisterhood Sanctuary and are not included.",
+      "konarAreaId": 45,
+      "routes": [
+        {
+          "methodId": "spider-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "drakans-medallion-ver-sinhaza",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slepe",
+      "routesNote": "Spider cave teleport and run south-east; or Drakan's medallion to Ver Sinhaza, run north past the small dock, then east. The Slepey-tablet medallion teleport lands in the Sisterhood Sanctuary underground and is not curated."
+    },
+    {
+      "id": "vampyrium-apsul-hunting-ground",
+      "name": "Vampyrium, Apsul Hunting Ground",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2570,
+            7749
+          ],
+          [
+            2577,
+            7747
+          ],
+          [
+            2582,
+            7750
+          ],
+          [
+            2583,
+            7760
+          ],
+          [
+            2590,
+            7763
+          ],
+          [
+            2591,
+            7755
+          ],
+          [
+            2599,
+            7765
+          ]
+        ],
+        "amount": 7,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Venator",
+      "tableNote": "Pins of the Venator page's 'Apsul Hunting Ground' location line (the vampyre task page has no Vampyrium row).",
+      "monsterKeys": [
+        "venator#1",
+        "venator#2",
+        "venator#3",
+        "venator#4",
+        "venator#5"
+      ],
+      "monsterKeysNote": "Konar quo Maten page: Vampyrium vampyres are venators (tier 3 vampyres).",
+      "konarAreaId": 55,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Blood Moon Rises",
+          "questId": "THE_BLOOD_MOON_RISES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "requirementsNote": "'The quest The Blood Moon Rises unlocks access to Vampyrium.' Deaths in Vampyrium are unsafe.",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-castle-drakan",
+          "path": [
+            "castle-drakan-vampyrium-portal"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "routesNote": "Drakan's medallion to Castle Drakan, then the portal to Vampyrium (lands in the Vampyrium castle courtyard; no map point). The Aranei scout fast travel and Agility shortcut are not curated."
+    },
+    {
+      "id": "vampyrium-virer-hunting-ground",
+      "name": "Vampyrium, Virer Hunting Ground",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2506,
+            7739
+          ],
+          [
+            2512,
+            7735
+          ],
+          [
+            2515,
+            7741
+          ],
+          [
+            2522,
+            7728
+          ],
+          [
+            2499,
+            7746
+          ],
+          [
+            2500,
+            7754
+          ],
+          [
+            2502,
+            7764
+          ],
+          [
+            2505,
+            7772
+          ],
+          [
+            2511,
+            7748
+          ],
+          [
+            2512,
+            7758
+          ],
+          [
+            2515,
+            7775
+          ],
+          [
+            2525,
+            7748
+          ]
+        ],
+        "amount": 12,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Venator",
+      "tableNote": "Pins of the Venator page's 'Virer Hunting Ground' location line (the vampyre task page has no Vampyrium row).",
+      "monsterKeys": [
+        "venator#1",
+        "venator#2",
+        "venator#3",
+        "venator#4",
+        "venator#5"
+      ],
+      "monsterKeysNote": "Konar quo Maten page: Vampyrium vampyres are venators (tier 3 vampyres).",
+      "konarAreaId": 55,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Blood Moon Rises",
+          "questId": "THE_BLOOD_MOON_RISES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "requirementsNote": "'The quest The Blood Moon Rises unlocks access to Vampyrium.' Deaths in Vampyrium are unsafe.",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-castle-drakan",
+          "path": [
+            "castle-drakan-vampyrium-portal"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "routesNote": "Drakan's medallion to Castle Drakan, then the portal to Vampyrium (lands in the Vampyrium castle courtyard; no map point). The Aranei scout fast travel and Agility shortcut are not curated."
+    },
+    {
+      "id": "burgh-de-rott",
+      "row": "[[Burgh de Rott]]",
+      "name": "Burgh de Rott",
+      "monsterKeys": [
+        "feral-vampyre#level-61",
+        "vampyre-juvinate#level-54-burgh-de-rott"
+      ],
+      "monsterKeysNote": "Row map: Feral Vampyre 'West of Burgh De Rott', levels 61; row amount also counts 15 vampyre juvinates (Vampyre Juvinate page: level 54 'East of Burgh de Rott', the Burgh de Rott version). The level 64 'Burgh de Rott/Crombwick Manor' feral vampyre version is not named by the row.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "In Aid of the Myreque",
+          "questId": "IN_AID_OF_THE_MYREQUE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Vampyres",
+      "requirementsNote": "Task page: 'Requires completion of In Aid of the Myreque.'",
+      "routes": [
+        {
+          "methodId": "mortton-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "barrows-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "barrows-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Burgh_de_Rott",
+      "routesNote": "Mort'ton teleport (slightly north of the town) or Barrows teleport (north-east), then walk. Morytania legs 3 and the Shades of Mort'ton minigame teleport are not curated."
+    },
+    {
+      "id": "meiyerditch",
+      "row": "[[Meiyerditch]]",
+      "name": "Meiyerditch",
+      "monsterKeys": [
+        "vyrewatch#level-110",
+        "vyrewatch#level-120",
+        "vyrewatch#level-125",
+        "vampyre-juvinate#level-54-meiyerditch"
+      ],
+      "monsterKeysNote": "Vyrewatch page Meiyerditch lines: levels 110, 120 and 125; Vampyre Juvinate Meiyerditch version for the row's 4 juvinates.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Darkness of Hallowvale",
+          "questId": "DARKNESS_OF_HALLOWVALE",
+          "state": "IN_PROGRESS"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Meiyerditch",
+      "requirementsNote": "'The player must begin the Darkness of Hallowvale quest before they may travel to Meiyerditch.'",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-ver-sinhaza",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Meiyerditch",
+      "routesNote": "Drakan's medallion to Ver Sinhaza in the south-eastern part of Meiyerditch. The Burgh de Rott boat and the Slepe rowboat are not curated."
+    },
+    {
+      "id": "god-wars-dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "name": "God Wars Dungeon",
+      "monsterKeys": [
+        "feral-vampyre#level-77-god-wars-dungeon"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time. Task page: feral vampyres are followers of Zamorak and aggressive unless a Zamorak item is worn.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon"
+    },
+    {
+      "id": "wilderness-god-wars-dungeon",
+      "row": "[[Wilderness God Wars Dungeon]]",
+      "name": "Wilderness God Wars Dungeon",
+      "wilderness": true,
+      "wildernessNote": "Level 28 Wilderness (the whole dungeon counts as the Wilderness); task page: most of the dungeon is below level 30 Wilderness, so bring an emergency teleport",
+      "monsterKeys": [
+        "feral-vampyre#level-77-god-wars-dungeon"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "STRENGTH",
+              "level": 60,
+              "boostable": true
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 60,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "requirementsNote": "Past the entrance cavern, a boulder (60 Strength) or a jutting wall (60 Agility) leads to the main cavern; temporary boosts can be used. Monsters are aggressive unless an item of their god is worn.",
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "cemetery-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "routesNote": "Cemetery Teleport: run east; Dareeyak Teleport: Ruins (west), level 23; burning amulet: Bandit Camp, run west then north; or run from the Ferox Enclave. Transitions: the cave entrance and the crevice behind the boulder/jutting wall. The Trollheim Agility shortcut (64 Agility), Wilderness obelisks and the Revenant cave teleport are not modelled."
+    }
+  ]
+}

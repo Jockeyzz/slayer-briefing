@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "taskId": 27,
+  "page": "Slayer task/Black dragons",
+  "locations": [
+    {
+      "id": "taverley-dungeon-upper-level",
+      "name": "Taverley Dungeon (upper level, task-only)",
+      "row": "[[Taverley Dungeon]] (upper level)",
+      "monsterKeys": [
+        "black-dragon#level-227",
+        "baby-black-dragon#normal"
+      ],
+      "taskOnly": true,
+      "konarAreaId": 6,
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "routesNote": "Down the entrance ladder, then the stairs just north of the dungeon entrance lead to the task-only upper level (no dusty key needed)."
+    },
+    {
+      "id": "catacombs-of-kourend",
+      "name": "Catacombs of Kourend (brutal black dragons)",
+      "row": "[[Catacombs of Kourend]]",
+      "monsterKeys": [
+        "brutal-black-dragon"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "konarAreaId": 1
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "name": "Wilderness Slayer Cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "monsterKeys": [
+        "black-dragon#level-247"
+      ],
+      "wilderness": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave to the level 18 entrance."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon (behind the dusty key gate)",
+      "monsterKeys": [
+        "black-dragon#level-227"
+      ],
+      "konarAreaId": 6,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dusty key",
+              "itemIds": [
+                1590
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 70,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "requirementsNote": "Taverley Dungeon: the second half 'requires a dusty key, or at least 70 Agility to use the obstacle pipe'; Cerberus/Strategies says the pipe level can be boosted.",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "mynydd",
+      "row": "[[Mynydd]]",
+      "name": "Mynydd (summit, 1 dragon)",
+      "monsterKeys": [
+        "black-dragon#level-227"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Black_dragons",
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mynydd",
+      "routesNote": "The Mynydd page names no teleport or transport ('players must travel to its base in the south-west'); no route is curated."
+    },
+    {
+      "id": "charred-dungeon",
+      "row": "[[Charred Dungeon]]",
+      "name": "Charred Dungeon (Charred Island)",
+      "monsterKeys": [
+        "black-dragon#level-227",
+        "baby-black-dragon#normal"
+      ],
+      "monsterKeysNote": "Row amount: 5 adult and 7 baby black dragons; the Baby black dragon page has no per-place version, so the normal version is used.",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 60,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "Charred Island can only be reached by sailing a player-owned boat there (or Teleport to Boat with a docked boat)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Charred_Island",
+      "requirementsNote": "Charred Island: 'Docking here requires level 60 Sailing, unboosted' and 'The island can only be reached using Sailing.' A rope is needed on the dark hole the first time (one spawns on the island).",
+      "routes": [
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [
+            "charred-island-mooring",
+            "charred-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Nechryael",
+      "routesNote": "Slayer task/Nechryael: the Charred Dungeon 'is very close to Wyrmscraig, allowing for reasonably quick access with a necklace of passage should the player not have a boat docked at Charred Island'. The sail to Charred Island has no wiki coordinates, so this route is not timed against others."
+    },
+    {
+      "id": "lava-maze-dungeon",
+      "row": "[[Lava Maze Dungeon]]",
+      "name": "Lava Maze Dungeon (eastern part)",
+      "monsterKeys": [
+        "black-dragon#level-227"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Level 41-47 Wilderness",
+      "requirementsNote": "Lava Maze: spiderwebs in the maze 'must be cut with a slash weapon or a knife' (knife spawns exist inside).",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "Burning amulet (Lava Maze) is 'the fastest method' to the maze's west entrance; Ghorrock Teleport also gives quick access (Lava Maze page). Then through the maze to the ladder in its centre (Lava Maze Dungeon page)."
+    },
+    {
+      "id": "evil-chickens-lair",
+      "row": "[[Evil Chicken's Lair]]",
+      "name": "Evil Chicken's Lair (Zanaris)",
+      "monsterKeys": [
+        "black-dragon#level-227",
+        "baby-black-dragon#normal"
+      ],
+      "konarAreaId": 37,
+      "monsterKeysNote": "Row amount: 4 adult dragons, 1 baby dragon (the baby is down a rope-only tunnel).",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Lost City",
+          "questId": "LOST_CITY",
+          "state": "FINISHED"
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Recipe for Disaster/Freeing Sir Amik Varze",
+              "questId": "RECIPE_FOR_DISASTER__SIR_AMIK_VARZE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "The lair is accessible during Freeing Sir Amik Varze, after speaking to the Wise Old Man about Sir Amik Varze's recipe."
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "Raw chicken (consumed on entry; undead raw chicken does not work)",
+          "itemIds": [
+            2138
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Evil_Chicken%27s_Lair",
+      "requirementsNote": "Evil Chicken's Lair: accessed 'by using a raw chicken on the Chicken Shrine', 'accessible during and after' Freeing Sir Amik Varze; Zanaris: 'The Lost City quest is a pre-requisite to visiting Zanaris.' The baby black dragon needs a rope each trip.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-bks",
+          "path": [
+            "chicken-shrine-zanaris"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Zanaris",
+      "routesNote": "Fairy ring BKS to Zanaris, then the Chicken Shrine 'near the entrance from Lumbridge Swamp'. Zanaris can also be entered through the Lumbridge Swamp shed with a dramen or lunar staff (not curated)."
+    },
+    {
+      "id": "corsair-cove-dungeon",
+      "row": "[[Corsair Cove Dungeon]]",
+      "name": "Corsair Cove Dungeon (Myths' Guild basement)",
+      "monsterKeys": [
+        "black-dragon#level-227",
+        "baby-black-dragon#myths-guild"
+      ],
+      "konarAreaId": 27,
+      "monsterKeysNote": "Row amount: 2 adult dragons, 1 baby dragon; the Myths' Guild version of the baby black dragon.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Corsair_Cove_Dungeon",
+      "requirementsNote": "'The western side of the dungeon, which is the Myths' Guild basement, is only accessible to members who have completed Dragon Slayer II.'",
+      "routes": [
+        {
+          "methodId": "mythical-cape-myths-guild",
+          "path": [
+            "mythic-statue-myths-guild"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Corsair_Cove_Dungeon",
+      "routesNote": "Mythical cape teleport to the Myths' Guild, then the cave entrance in the base of the Mythic Statue. Other routes the page names (spirit tree to Feldip Hills, charter ship, Cabin Boy Colin) are not curated."
+    },
+    {
+      "id": "king-black-dragon-lair",
+      "row": "[[King Black Dragon Lair]]",
+      "name": "King Black Dragon Lair",
+      "monsterKeys": [
+        "king-black-dragon"
+      ],
+      "wilderness": true,
+      "wildernessNote": "The lair itself is not in the Wilderness, but its only access is the Lava Maze Dungeon ladder in level 42 Wilderness.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [
+            "lava-maze-dungeon-west-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/King_Black_Dragon_Lair",
+      "routesNote": "'The quickest way to reach the KBD lair is by rubbing a burning amulet and teleporting to the Lava Maze'; climb down the ladder in the fenced area west of the Lava Maze, then pull the lever (2 transitions)."
+    }
+  ]
+}

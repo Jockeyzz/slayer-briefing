@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "taskId": 25,
+  "page": "Slayer task/Blue dragons",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "brutal-blue-dragon#catacombs-of-kourend"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon",
+      "monsterKeys": [
+        "blue-dragon#1",
+        "blue-dragon#2",
+        "blue-dragon#3",
+        "blue-dragon#4",
+        "blue-dragon#5",
+        "baby-blue-dragon#1",
+        "baby-blue-dragon#2",
+        "baby-blue-dragon#3"
+      ],
+      "monsterKeysNote": "The Blue dragon and Baby blue dragon pages list this location without per-version ids; all numbered (generic) versions are included.",
+      "konarAreaId": 6,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dusty key",
+              "itemIds": [
+                1590
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 70,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "requirementsNote": "Second half of the dungeon: 'requires a dusty key, or at least 70 Agility to use the obstacle pipe'.",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "taverley-dungeon-upper-level",
+      "row": "[[Taverley Dungeon]] (upper level)",
+      "name": "Taverley Dungeon (upper level, task-only)",
+      "monsterKeys": [
+        "blue-dragon#task-only-1",
+        "blue-dragon#task-only-2",
+        "blue-dragon#task-only-3",
+        "blue-dragon#task-only-4",
+        "blue-dragon#task-only-5"
+      ],
+      "taskOnly": true,
+      "konarAreaId": 6,
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "Slayer task/Blue dragons and the Blue dragon page say the upper level needs a dusty key or 70 Agility; the Taverley Dungeon page says it is reached by the stairs just north of the dungeon entrance."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Blue_dragons",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "routesNote": "Down the entrance ladder, then the stairs just north of the dungeon entrance lead to the task-only upper level."
+    },
+    {
+      "id": "myths-guild-dungeon",
+      "row": "[[Corsair Cove Dungeon]]<br>(Myths' Guild Dungeon)",
+      "name": "Myths' Guild Dungeon",
+      "monsterKeys": [
+        "blue-dragon#1",
+        "blue-dragon#2",
+        "blue-dragon#3",
+        "blue-dragon#4",
+        "blue-dragon#5",
+        "baby-blue-dragon#1",
+        "baby-blue-dragon#2",
+        "baby-blue-dragon#3"
+      ],
+      "monsterKeysNote": "The Blue dragon and Baby blue dragon pages list this location without per-version ids; all numbered (generic) versions are included.",
+      "konarAreaId": 27,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Corsair_Cove_Dungeon",
+      "requirementsNote": "'The western side of the dungeon, which is the Myths' Guild basement, is only accessible to members who have completed Dragon Slayer II.'",
+      "routes": [
+        {
+          "methodId": "mythical-cape-myths-guild",
+          "path": [
+            "mythic-statue-myths-guild"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Corsair_Cove_Dungeon",
+      "routesNote": "Mythical cape to the Myths' Guild, then the cave entrance in the base of the Mythic Statue to the guild basement (western Corsair Cove Dungeon). Spirit tree / charter ship routes not curated."
+    },
+    {
+      "id": "ogre-enclave",
+      "row": "[[Ogre Enclave]]",
+      "name": "Ogre Enclave",
+      "monsterKeys": [
+        "blue-dragon#1",
+        "blue-dragon#2",
+        "blue-dragon#3",
+        "blue-dragon#4",
+        "blue-dragon#5"
+      ],
+      "monsterKeysNote": "The Blue dragon pages list this location without per-version ids; all numbered (generic) versions are included.",
+      "konarAreaId": 34,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Watchtower",
+          "questId": "WATCHTOWER",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Blue_dragons",
+      "requirementsNote": "Task page: 'Requires completion of Watchtower.'",
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-castle-wars",
+          "path": [
+            "ogre-enclave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-ciq",
+          "path": [
+            "ogre-enclave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-aks",
+          "path": [
+            "ogre-enclave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ogre_Enclave",
+      "routesNote": "Enter via the cave in the Gu'Tanoth market: ring of dueling to Castle Wars and run south over the bridge then east; fairy ring CIQ (north-west of Yanille) and run south; or AKS (Feldip Hills) and run north. House/Watchtower teleport routes not curated."
+    },
+    {
+      "id": "isle-of-souls-dungeon",
+      "row": "[[Isle of Souls Dungeon]]",
+      "name": "Isle of Souls Dungeon",
+      "monsterKeys": [
+        "blue-dragon#1",
+        "blue-dragon#2",
+        "blue-dragon#3",
+        "blue-dragon#4",
+        "blue-dragon#5",
+        "baby-blue-dragon#1",
+        "baby-blue-dragon#2",
+        "baby-blue-dragon#3"
+      ],
+      "monsterKeysNote": "The Blue dragon and Baby blue dragon pages list this location without per-version ids; all numbered (generic) versions are included.",
+      "konarAreaId": 47,
+      "routes": [
+        {
+          "methodId": "fairy-ring-bjp",
+          "path": [
+            "isle-of-souls-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Isle_of_Souls_Dungeon",
+      "routesNote": "Fairy ring BJP on the northern coast, then run south-east to the entrance. The Soul Wars minigame teleport route is not curated."
+    },
+    {
+      "id": "ruins-of-tapoyauik",
+      "row": "[[Ruins of Tapoyauik]]",
+      "name": "Ruins of Tapoyauik (bottom floor)",
+      "monsterKeys": [
+        "blue-dragon#ruins-of-tapoyauik-1",
+        "blue-dragon#ruins-of-tapoyauik-2",
+        "baby-blue-dragon#ruins-of-tapoyauik-1",
+        "baby-blue-dragon#ruins-of-tapoyauik-2",
+        "brutal-blue-dragon#ruins-of-tapoyauik"
+      ],
+      "konarAreaId": 51,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Heart of Darkness",
+          "questId": "THE_HEART_OF_DARKNESS",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ruins_of_Tapoyauik",
+      "requirementsNote": "'after completion of which the ruins become populated ... Prior to quest completion, they are not accessible.'",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-twilight-temple",
+          "path": [
+            "tapoyauik-lift-platform-top"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "tapoyauik-lift-platform-bottom"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_of_Tapoyauik",
+      "routesNote": "Pendant of Ates to the Twilight Temple, near the lift; the lift brings you to the centre of the slayer area on the bottom floor. Quetzal routes not curated."
+    },
+    {
+      "id": "ungael",
+      "row": "[[Ungael]]",
+      "name": "Ungael (Vorkath)",
+      "monsterKeys": [
+        "vorkath#post-quest"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Dragon Slayer II",
+          "questId": "DRAGON_SLAYER_II",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Blue_dragons",
+      "requirementsNote": "Task page: 'Fought once during Dragon Slayer II, and afterwards requires completion of the quest.'",
+      "routes": [
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "torfinn-rellekka"
+          ],
+          "then": "walk",
+          "transitions": 2,
+          "enterAt": "torfinn-ungael"
+        },
+        {
+          "methodId": "rellekka-teleport-tablet",
+          "path": [
+            "torfinn-rellekka"
+          ],
+          "then": "walk",
+          "transitions": 2,
+          "enterAt": "torfinn-ungael"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vorkath/Strategies",
+      "routesNote": "Same routes as the Vorkath boss location: Torfinn's boat from Rellekka to Ungael."
+    },
+    {
+      "id": "heroes-guild-basement",
+      "row": "[[Heroes' Guild]] (basement)",
+      "name": "Heroes' Guild basement",
+      "monsterKeys": [
+        "blue-dragon#1",
+        "blue-dragon#2",
+        "blue-dragon#3",
+        "blue-dragon#4",
+        "blue-dragon#5"
+      ],
+      "monsterKeysNote": "Blue dragon page: one blue dragon in the Heroes' Guild basement, no version named; all numbered versions are listed.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Heroes' Quest",
+          "questId": "HEROES_QUEST",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Heroes%27_Guild",
+      "requirementsNote": "'The guild is only accessible to members who have completed the Heroes' Quest.'",
+      "routes": [
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "heroes-guild"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Heroes%27_Guild",
+      "routesNote": "Games necklace to the Burthorpe Games Room, walk south to the guild, then the ladder on the ground floor to the basement. The Myths' Guild Portal of Heroes, combat bracelet and Taverley house routes are not curated."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "taskId": 30,
+  "page": "Slayer task/Black demons",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "black-demon#level-178",
+        "black-demon#level-184"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "wildernessNote": "Level 24-27 Wilderness (Wilderness Slayer Cave page)",
+      "monsterKeys": [
+        "black-demon#level-188"
+      ],
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance",
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "wilderness-crabs-teleport",
+          "path": [
+            "wilderness-slayer-cave-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave, the Graveyard of Shadows (Carrallanger) or the level 19 obelisk, north from the Chaos Temple (burning amulet), or east from the Corporeal Beast's lair (games necklace) to the level 18 entrance; the Wilderness crabs teleport lands in level 33 and runs west to the level 29 entrance. The Hunter cape route is not modelled."
+    },
+    {
+      "id": "edgeville-dungeon-wilderness",
+      "row": "[[Edgeville Dungeon]]",
+      "name": "Edgeville Dungeon (Wilderness)",
+      "wilderness": true,
+      "wildernessNote": "Task page: 'Located in level 5 Wilderness' (northern, members' half of the dungeon)",
+      "monsterKeys": [
+        "black-demon#level-172"
+      ],
+      "routes": [
+        {
+          "methodId": "paddewwa-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "routesNote": "Paddewwa Teleport lands inside the dungeon; otherwise the trapdoor south of the Edgeville bank."
+    },
+    {
+      "id": "brimhaven-dungeon",
+      "row": "[[Brimhaven Dungeon]]",
+      "name": "Brimhaven Dungeon",
+      "monsterKeys": [
+        "black-demon#level-172"
+      ],
+      "konarAreaId": 5,
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Axe (to cut the vines)",
+          "itemIds": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            25378,
+            30352,
+            13241,
+            25066,
+            30347,
+            23279,
+            23673,
+            20011
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (875 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 875
+            },
+            {
+              "type": "unknown",
+              "note": "One-off 1,000,000 coin payment to Saniboch for permanent access (not readable by the plugin)."
+            }
+          ]
+        },
+        {
+          "type": "skill",
+          "skill": "WOODCUTTING",
+          "level": 34,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "requirementsNote": "Saniboch charges 875 coins per entry (or 1,000,000 once); an axe and 10 Woodcutting cut the vines. Axe ids as in red-dragons.json. Brimhaven Dungeon page: 'To get further in the dungeon (Black Demons and beyond), you will need at least a Woodcutting level of 34'; boostability not stated, stored as not boostable.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ckr",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-karamja",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "routesNote": "From fairy ring CKR walk north to the entrance; from the Karamja glory teleport run west then south."
+    },
+    {
+      "id": "chasm-of-fire",
+      "row": "[[Chasm of Fire]]",
+      "name": "Chasm of Fire",
+      "monsterKeys": [
+        "black-demon#level-172"
+      ],
+      "konarAreaId": 4,
+      "routes": [
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [
+            "chasm-of-fire-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "battlefront-teleport",
+          "path": [
+            "chasm-of-fire-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chasm_of_Fire",
+      "routesNote": "Chasm of Fire page: demons there 'no longer require a Slayer task' (changes, Yama update)."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon (behind the dusty key gate)",
+      "monsterKeys": [
+        "black-demon#level-172"
+      ],
+      "konarAreaId": 6,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dusty key",
+              "itemIds": [
+                1590
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 70,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "requirementsNote": "Taverley Dungeon: the second half (hellhounds, black demons) 'requires a dusty key, or at least 70 Agility to use the obstacle pipe'.",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "charred-dungeon",
+      "row": "[[Charred Dungeon]]",
+      "name": "Charred Dungeon (Charred Island)",
+      "monsterKeys": [
+        "black-demon#level-172"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 60,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Charred_Island",
+      "requirementsNote": "Charred Island: 'Docking here requires level 60 Sailing, unboosted' and 'The island can only be reached using Sailing.' A rope is needed on the dark hole the first time (as in black-dragons.json).",
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Charred_Dungeon",
+      "routesNote": "Reached only by the player's own ship; sailing routes cannot be expressed as routes."
+    },
+    {
+      "id": "crash-site-cavern",
+      "row": "[[Crash Site Cavern]]",
+      "name": "Crash Site Cavern (demonic gorillas)",
+      "monsterKeys": [
+        "demonic-gorilla#1",
+        "demonic-gorilla#2"
+      ],
+      "monsterKeysNote": "Task page row: demonic gorillas, 'an upgraded version of Black Demons'; both versions listed.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Monkey Madness II",
+          "questId": "MONKEY_MADNESS_II",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Black_demons",
+      "requirementsNote": "Task page: 'Requires completion of Monkey Madness II'; the Crash Site Cavern page adds that the player must talk to Steve after the quest.",
+      "routes": [
+        {
+          "methodId": "royal-seed-pod-grand-tree",
+          "path": [
+            "crash-site-fence-opening"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Crash_Site_Cavern",
+      "routesNote": "Royal seed pod to the base of the Grand Tree ('the fastest travel option'), through the fence opening north-west of it, then north-east to the cavern. Spirit tree and gnome glider routes are not curated."
+    }
+  ]
+}

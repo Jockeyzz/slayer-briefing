@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "taskId": 75,
+  "page": "Slayer task/Icefiends",
+  "locations": [
+    {
+      "id": "ice-mountain",
+      "row": "[[Ice Mountain]]",
+      "name": "Ice Mountain",
+      "monsterKeys": [
+        "icefiend#level-13"
+      ],
+      "routes": [
+        {
+          "methodId": "lassar-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lassar-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ice_Mountain"
+    },
+    {
+      "id": "god-wars-dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "name": "God Wars Dungeon",
+      "monsterKeys": [
+        "icefiend#level-18"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon"
+    },
+    {
+      "id": "wilderness-god-wars-dungeon",
+      "row": "[[Wilderness God Wars Dungeon]]",
+      "name": "Wilderness God Wars Dungeon",
+      "wilderness": true,
+      "wildernessNote": "Level 28 Wilderness (the whole dungeon counts as the Wilderness)",
+      "monsterKeys": [
+        "icefiend#level-18"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "STRENGTH",
+              "level": 60,
+              "boostable": true
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 60,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "requirementsNote": "Past the entrance cavern, a boulder (60 Strength) or a jutting wall (60 Agility) leads to the main cavern; temporary boosts can be used. Monsters are aggressive unless an item of their god is worn.",
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "cemetery-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "burning-amulet-bandit-camp",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_God_Wars_Dungeon",
+      "routesNote": "Cemetery Teleport: run east; Dareeyak Teleport: Ruins (west), level 23; burning amulet: Bandit Camp, run west then north; or run from the Ferox Enclave. Transitions: the cave entrance and the crevice behind the boulder/jutting wall. The Trollheim Agility shortcut (64 Agility), Wilderness obelisks and the Revenant cave teleport are not modelled."
+    },
+    {
+      "id": "ruins-of-tapoyauik",
+      "row": "[[Ruins of Tapoyauik]]",
+      "name": "Ruins of Tapoyauik (bottom floor)",
+      "monsterKeys": [
+        "icefiend#level-13"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Heart of Darkness",
+          "questId": "THE_HEART_OF_DARKNESS",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Icefiends",
+      "requirementsNote": "'Ruins of Tapoyauik icefiends require completion of The Heart of Darkness in order to access.' The lift platform is also usable only after the quest (Ruins of Tapoyauik page).",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-twilight-temple",
+          "path": [
+            "tapoyauik-lift-platform-top"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "tapoyauik-lift-platform-bottom"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_of_Tapoyauik",
+      "routesNote": "Pendant of Ates to the Twilight Temple, near the lift; the lift brings the player to the bottom floor, where the icefiends are. Quetzal routes not curated."
+    },
+    {
+      "id": "ralos-rise",
+      "row": "[[Ralos' Rise]]",
+      "name": "Ralos' Rise",
+      "monsterKeys": [
+        "icefiend#level-13"
+      ],
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-ralos-rise",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "civitas-illa-fortis-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ralos%27_Rise",
+      "routesNote": "Pendant of Ates to Ralos' Rise, or Civitas illa Fortis Teleport and run west (Ralos' Rise page). Quetzal routes not curated."
+    },
+    {
+      "id": "mons-gratia",
+      "row": "[[Mons Gratia]]",
+      "name": "Mons Gratia",
+      "monsterKeys": [
+        "icefiend#level-13"
+      ],
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mons_Gratia",
+      "routesNote": "The Mons Gratia page lists only the Quetzal Transport System to Quetzacalli Gorge, which is not curated as a travel method."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 16,
+  "page": null,
+  "locations": [
+    {
+      "id": "zulrahs-shrine",
+      "name": "Zulrah's Shrine (east of Zul-Andra)",
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Zulrah",
+      "tableNote": "The shrine is entered by the sacrificial boat; the page gives no map point for Zulrah.",
+      "monsterKeys": [
+        "zulrah#magma",
+        "zulrah#serpentine",
+        "zulrah#tanzanite"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Regicide",
+          "questId": "REGICIDE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Zulrah",
+      "routes": [
+        {
+          "methodId": "zul-andra-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Zulrah",
+      "routesNote": "The scroll lands next to the dock; board the sacrificial boat. Fairy ring BJS (needs 76 Agility for the stepping stones) and the charter ship to Port Tyras are not modelled."
+    }
+  ]
+}

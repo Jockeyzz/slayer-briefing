@@ -1,0 +1,1702 @@
+{
+ "cases": [
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.547027107982627,
+    "attackRoll": 13353,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 1.8321066632434018,
+    "maxHit": 20,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "silverlight-normal-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.7028872648855876,
+    "attackRoll": 8346,
+    "attackSpeed": 5,
+    "defenceRoll": 4958,
+    "dps": 1.539657818320811,
+    "maxHit": 13,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "silverlight-normal-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 2402
+   },
+   "expected": {
+    "accuracy": 0.6117458279845956,
+    "attackRoll": 15579,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 2.455139922978177,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "silverlight-normal-demon-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 6746
+   },
+   "expected": {
+    "accuracy": 0.7919982477914872,
+    "attackRoll": 13696,
+    "attackSpeed": 5,
+    "defenceRoll": 5696,
+    "dps": 2.652565560063552,
+    "maxHit": 20,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "greater-demon#level-100",
+   "name": "darklight-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 6746
+   },
+   "expected": {
+    "accuracy": 0.7103142156290153,
+    "attackRoll": 8560,
+    "attackSpeed": 5,
+    "defenceRoll": 4958,
+    "dps": 1.555926377092129,
+    "maxHit": 13,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "darklight-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 6746
+   },
+   "expected": {
+    "accuracy": 0.8216923269495556,
+    "attackRoll": 15977,
+    "attackSpeed": 5,
+    "defenceRoll": 5696,
+    "dps": 3.297725205490884,
+    "maxHit": 24,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "greater-demon#level-100",
+   "name": "darklight-demon-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 19675
+   },
+   "expected": {
+    "accuracy": 0.6739786568933923,
+    "attackRoll": 18553,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 2.8216169961211466,
+    "maxHit": 20,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "arclight-charged-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 19675
+   },
+   "expected": {
+    "accuracy": 0.7727897388914338,
+    "attackRoll": 10914,
+    "attackSpeed": 4,
+    "defenceRoll": 4958,
+    "dps": 1.9567432491161305,
+    "maxHit": 12,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "arclight-charged-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 19675
+   },
+   "expected": {
+    "accuracy": 0.720561740656904,
+    "attackRoll": 21646,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.4652014264229587,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "arclight-charged-demon-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 30305
+   },
+   "expected": {
+    "accuracy": 0.6459149316292174,
+    "attackRoll": 14552,
+    "attackSpeed": 5,
+    "defenceRoll": 10304,
+    "dps": 2.3777158352727716,
+    "maxHit": 22,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "black-demon#level-172",
+   "name": "arclight-inactive-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 30305
+   },
+   "expected": {
+    "accuracy": 0.7103142156290153,
+    "attackRoll": 8560,
+    "attackSpeed": 5,
+    "defenceRoll": 4958,
+    "dps": 1.555926377092129,
+    "maxHit": 13,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "arclight-inactive-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 30305
+   },
+   "expected": {
+    "accuracy": 0.696471697001826,
+    "attackRoll": 16976,
+    "attackSpeed": 5,
+    "defenceRoll": 10304,
+    "dps": 2.9108945284948113,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "black-demon#level-172",
+   "name": "arclight-inactive-demon-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 29589
+   },
+   "expected": {
+    "accuracy": 0.7518358974358974,
+    "attackRoll": 24374,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.4595347454477885,
+    "maxHit": 22,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "emberlight-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 29589
+   },
+   "expected": {
+    "accuracy": 0.8270451216960737,
+    "attackRoll": 14338,
+    "attackSpeed": 4,
+    "defenceRoll": 4958,
+    "dps": 2.2645283094059163,
+    "maxHit": 13,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "emberlight-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 29589
+   },
+   "expected": {
+    "accuracy": 0.7872766915177943,
+    "attackRoll": 28435,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 4.113016048634631,
+    "maxHit": 25,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "emberlight-demon-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 29589
+   },
+   "expected": {
+    "accuracy": 0.3450431243337533,
+    "attackRoll": 21363,
+    "attackSpeed": 4,
+    "defenceRoll": 30956,
+    "dps": 1.3729840989113933,
+    "maxHit": 19,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "duke-sucellus#post-quest-awake",
+   "name": "emberlight-duke-70",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 19675
+   },
+   "expected": {
+    "accuracy": 0.30642504118616143,
+    "attackRoll": 18972,
+    "attackSpeed": 4,
+    "defenceRoll": 30956,
+    "dps": 1.282850866870636,
+    "maxHit": 20,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "duke-sucellus#post-quest-awake",
+   "name": "arclight-duke-70-mask",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 29589
+   },
+   "expected": {
+    "accuracy": 0.7467209646710387,
+    "attackRoll": 18907,
+    "attackSpeed": 4,
+    "defenceRoll": 9576,
+    "dps": 2.6619219573921287,
+    "maxHit": 17,
+    "oracleStyle": {
+     "name": "Slash",
+     "stance": "Aggressive",
+     "type": "slash"
+    }
+   },
+   "group": "bane",
+   "monster": "nechryael#normal",
+   "name": "emberlight-demon-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Slash"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 892,
+    "weapon": 29591
+   },
+   "expected": {
+    "accuracy": 0.7686895338610378,
+    "attackRoll": 26150,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 5.294160760170382,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "scorching-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 892,
+    "weapon": 29591
+   },
+   "expected": {
+    "accuracy": 0.8822389024208381,
+    "attackRoll": 20116,
+    "attackSpeed": 4,
+    "defenceRoll": 4736,
+    "dps": 4.792408852656404,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "scorching-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 892,
+    "head": 11774,
+    "weapon": 29591
+   },
+   "expected": {
+    "accuracy": 0.7988561167824959,
+    "attackRoll": 30072,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 6.166608620777162,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "scorching-demon-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 892,
+    "weapon": 29591
+   },
+   "expected": {
+    "accuracy": 0.11159302016376757,
+    "attackRoll": 24340,
+    "attackSpeed": 4,
+    "defenceRoll": 109056,
+    "dps": 0.7221579560077146,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "duke-sucellus#post-quest-awake",
+   "name": "scorching-duke",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 892,
+    "weapon": 29591
+   },
+   "expected": {
+    "accuracy": 0.9384304446416247,
+    "attackRoll": 20285,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 5.0976468597816655,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "bloodveld#normal",
+   "name": "scorching-demon-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9665311229277448,
+    "attackRoll": 9590,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 2.5963679184529616,
+    "maxHit": 16,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "inferior-demonbane-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Inferior Demonbane",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9665311229277448,
+    "attackRoll": 9590,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 3.718460014597018,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "superior-demonbane-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Superior Demonbane",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9665311229277448,
+    "attackRoll": 9590,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.84304842241214,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "dark-demonbane-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Dark Demonbane",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.028331166771366552,
+    "attackRoll": 9110,
+    "attackSpeed": 5,
+    "defenceRoll": 160776,
+    "dps": 0.10899629438428524,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "duke-sucellus#post-quest-awake",
+   "name": "superior-demonbane-duke",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Superior Demonbane",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 1387
+   },
+   "expected": {
+    "accuracy": 0.9598398598773927,
+    "attackRoll": 7992,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 0,
+    "maxHit": 0,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "fire-giant#level-86",
+   "name": "superior-demonbane-not-demon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Superior Demonbane",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.8276112060483662,
+    "attackRoll": 19310,
+    "attackSpeed": 4,
+    "defenceRoll": 6656,
+    "dps": 4.667628676969208,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#1",
+   "name": "lance-blue-dragon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 21012
+   },
+   "expected": {
+    "accuracy": 0.8259709725550481,
+    "attackRoll": 22116,
+    "attackSpeed": 5,
+    "defenceRoll": 7696,
+    "dps": 5.10073302349784,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#1",
+   "name": "dhcb-blue-dragon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 30070
+   },
+   "expected": {
+    "accuracy": 0.9589312876132531,
+    "attackRoll": 15120,
+    "attackSpeed": 5,
+    "defenceRoll": 1240,
+    "dps": 5.762226746288647,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#1",
+   "name": "dhw-fire-surge-blue-dragon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.39542122291845844,
+    "attackRoll": 19310,
+    "attackSpeed": 4,
+    "defenceRoll": 24416,
+    "dps": 2.230128623304996,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "hydra",
+   "name": "lance-hydra",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 21012
+   },
+   "expected": {
+    "accuracy": 0.8422480444906633,
+    "attackRoll": 22116,
+    "attackSpeed": 5,
+    "defenceRoll": 6976,
+    "dps": 5.2012510817669035,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "hydra",
+   "name": "dhcb-hydra",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 30070
+   },
+   "expected": {
+    "accuracy": 0.15410644760176936,
+    "attackRoll": 15120,
+    "attackSpeed": 5,
+    "defenceRoll": 49056,
+    "dps": 0.9260270319854069,
+    "maxHit": 36,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "hydra",
+   "name": "dhw-fire-surge-hydra",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.48104229983558366,
+    "attackRoll": 19310,
+    "attackSpeed": 4,
+    "defenceRoll": 20070,
+    "dps": 2.7130213041322353,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "vorkath#post-quest",
+   "name": "lance-vorkath",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 21012
+   },
+   "expected": {
+    "accuracy": 0.546231405706018,
+    "attackRoll": 22116,
+    "attackSpeed": 5,
+    "defenceRoll": 20070,
+    "dps": 3.3732185054126025,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "vorkath#post-quest",
+   "name": "dhcb-vorkath",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 30070
+   },
+   "expected": {
+    "accuracy": 0.1921509402734965,
+    "attackRoll": 18576,
+    "attackSpeed": 5,
+    "defenceRoll": 48336,
+    "dps": 1.4425244501691474,
+    "maxHit": 45,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "vorkath#post-quest",
+   "name": "dhw-fire-surge-vorkath",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.6241222891940595,
+    "attackRoll": 16092,
+    "attackSpeed": 4,
+    "defenceRoll": 12096,
+    "dps": 3.0014214254644878,
+    "maxHit": 23,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "lance-not-dragon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "weapon": 21012
+   },
+   "expected": {
+    "accuracy": 0.6444692606089103,
+    "attackRoll": 17013,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 3.229276080040346,
+    "maxHit": 30,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "dhcb-not-dragon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 30070
+   },
+   "expected": {
+    "accuracy": 0.9628515218146048,
+    "attackRoll": 8640,
+    "attackSpeed": 5,
+    "defenceRoll": 640,
+    "dps": 4.184243650354826,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "abyssal-demon#standard",
+   "name": "dhw-not-dragon",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 8901,
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.8522348972435527,
+    "attackRoll": 22528,
+    "attackSpeed": 4,
+    "defenceRoll": 6656,
+    "dps": 5.515113853255803,
+    "maxHit": 31,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#1",
+   "name": "lance-dragon-mask-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "ammo": 9144,
+    "head": 11774,
+    "weapon": 21012
+   },
+   "expected": {
+    "accuracy": 0.8486671384760557,
+    "attackRoll": 25433,
+    "attackSpeed": 5,
+    "defenceRoll": 7696,
+    "dps": 5.947248784359336,
+    "maxHit": 42,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#1",
+   "name": "dhcb-dragon-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": true
+   },
+   "equipment": {
+    "head": 11774,
+    "weapon": 30070
+   },
+   "expected": {
+    "accuracy": 0.9713943525726657,
+    "attackRoll": 21708,
+    "attackSpeed": 5,
+    "defenceRoll": 1240,
+    "dps": 8.424860454073622,
+    "maxHit": 52,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#1",
+   "name": "dhw-dragon-mask-i-on",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Water Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12018,
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.5669097656755707,
+    "attackRoll": 23172,
+    "attackSpeed": 4,
+    "defenceRoll": 20070,
+    "dps": 3.7865563894239513,
+    "maxHit": 32,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "vorkath#post-quest",
+   "name": "lance-vorkath-salve-ei",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Lunge"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "ammo": 9144,
+    "neck": 12018,
+    "weapon": 21012
+   },
+   "expected": {
+    "accuracy": 0.6218538055764884,
+    "attackRoll": 26539,
+    "attackSpeed": 5,
+    "defenceRoll": 20070,
+    "dps": 4.668409728820595,
+    "maxHit": 45,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "bane",
+   "monster": "vorkath#post-quest",
+   "name": "dhcb-vorkath-salve-ei",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "neck": 12017,
+    "weapon": 30070
+   },
+   "expected": {
+    "accuracy": 0.215611229492935,
+    "attackRoll": 20844,
+    "attackSpeed": 5,
+    "defenceRoll": 48336,
+    "dps": 1.8340775739559279,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Spell",
+     "stance": "Autocast",
+     "type": "magic"
+    }
+   },
+   "group": "bane",
+   "monster": "vorkath#post-quest",
+   "name": "dhw-vorkath-salve-i",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "spell": "Fire Surge",
+   "style": "Spell",
+   "styleStance": "Autocast"
+  },
+  {
+   "buffs": {
+    "inWilderness": false,
+    "onSlayerTask": false
+   },
+   "equipment": {
+    "weapon": 22978
+   },
+   "expected": {
+    "accuracy": 0.7783621837549933,
+    "attackRoll": 15019,
+    "attackSpeed": 4,
+    "defenceRoll": 6656,
+    "dps": 3.420076261953759,
+    "maxHit": 21,
+    "oracleStyle": {
+     "name": "Lunge",
+     "stance": "Controlled",
+     "type": "stab"
+    }
+   },
+   "group": "bane",
+   "monster": "blue-dragon#2",
+   "name": "lance-dragon-mid",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Lunge"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

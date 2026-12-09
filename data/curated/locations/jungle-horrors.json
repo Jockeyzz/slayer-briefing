@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "taskId": 81,
+  "page": null,
+  "locations": [
+    {
+      "id": "mos-le-harmless",
+      "name": "Mos Le'Harmless",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3657,
+            3010
+          ],
+          [
+            3670,
+            3021
+          ],
+          [
+            3676,
+            3021
+          ],
+          [
+            3676,
+            3030
+          ],
+          [
+            3681,
+            3012
+          ],
+          [
+            3684,
+            3032
+          ],
+          [
+            3686,
+            3030
+          ],
+          [
+            3686,
+            3039
+          ],
+          [
+            3687,
+            3020
+          ],
+          [
+            3696,
+            3043
+          ],
+          [
+            3697,
+            3011
+          ],
+          [
+            3698,
+            3024
+          ],
+          [
+            3701,
+            3021
+          ],
+          [
+            3703,
+            3011
+          ],
+          [
+            3708,
+            3030
+          ],
+          [
+            3713,
+            3024
+          ],
+          [
+            3717,
+            3036
+          ],
+          [
+            3721,
+            3005
+          ],
+          [
+            3721,
+            3039
+          ],
+          [
+            3723,
+            2986
+          ],
+          [
+            3726,
+            3011
+          ],
+          [
+            3728,
+            3021
+          ],
+          [
+            3729,
+            3032
+          ],
+          [
+            3731,
+            3016
+          ],
+          [
+            3733,
+            2957
+          ],
+          [
+            3734,
+            3040
+          ],
+          [
+            3736,
+            3019
+          ],
+          [
+            3739,
+            3034
+          ],
+          [
+            3741,
+            3042
+          ],
+          [
+            3744,
+            2947
+          ],
+          [
+            3744,
+            3002
+          ],
+          [
+            3744,
+            3009
+          ],
+          [
+            3744,
+            3055
+          ],
+          [
+            3748,
+            3039
+          ],
+          [
+            3749,
+            3050
+          ],
+          [
+            3751,
+            3029
+          ],
+          [
+            3752,
+            3019
+          ],
+          [
+            3758,
+            3016
+          ],
+          [
+            3760,
+            3009
+          ],
+          [
+            3762,
+            3028
+          ],
+          [
+            3764,
+            3045
+          ],
+          [
+            3769,
+            3023
+          ],
+          [
+            3773,
+            3042
+          ],
+          [
+            3774,
+            3006
+          ],
+          [
+            3775,
+            3053
+          ],
+          [
+            3780,
+            3021
+          ],
+          [
+            3782,
+            3010
+          ],
+          [
+            3786,
+            3022
+          ],
+          [
+            3786,
+            3037
+          ],
+          [
+            3790,
+            3019
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Jungle_horror",
+      "monsterKeys": [
+        "jungle-horror#guard",
+        "jungle-horror#warrior",
+        "jungle-horror#worker",
+        "jungle-horror#young-warrior",
+        "jungle-horror#young-worker"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Cabin Fever",
+          "questId": "CABIN_FEVER",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Mos_Le%27Harmless",
+      "routes": [
+        {
+          "methodId": "mos-le-harmless-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Mos_Le%27Harmless"
+    }
+  ]
+}

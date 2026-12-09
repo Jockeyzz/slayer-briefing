@@ -1,0 +1,431 @@
+{
+ "source": "abextm/osrs-cache release 2026-12-01-rev243 (dump-2026-12-01-rev243.tar.gz)",
+ "item_defs/4151.json params": {
+  "1": 82,
+  "434": 0,
+  "258": 24,
+  "436": 70,
+  "10": 82,
+  "1564": 3,
+  "14": 4
+ },
+ "item_defs/4710.json params": {
+  "0": 12,
+  "1": -1,
+  "2": 65,
+  "3": 15,
+  "451": "Check",
+  "5": 3,
+  "6": 5,
+  "7": 2,
+  "8": 15,
+  "10": 68,
+  "299": 50,
+  "14": 6,
+  "434": 6,
+  "435": 0,
+  "436": 70,
+  "437": 70,
+  "346": 1,
+  "1564": 3
+ },
+ "param_defs/434..437": {
+  "434": {
+   "type": "STAT",
+   "isMembers": true,
+   "defaultInt": -1,
+   "defaultLong": 0
+  },
+  "435": {
+   "type": "STAT",
+   "isMembers": true,
+   "defaultInt": -1,
+   "defaultLong": 0
+  },
+  "436": {
+   "type": "INTEGER",
+   "isMembers": true,
+   "defaultInt": 0,
+   "defaultLong": 0
+  },
+  "437": {
+   "type": "INTEGER",
+   "isMembers": true,
+   "defaultInt": 0,
+   "defaultLong": 0
+  }
+ },
+ "npc_defs/415.json params": {
+  "50": 42,
+  "5": 20,
+  "6": 20,
+  "7": 20,
+  "26": 0,
+  "46": 25775
+ },
+ "dbtable/113.json": {
+  "id": 113,
+  "types": [
+   [
+    "INTEGER"
+   ],
+   [
+    "INTEGER"
+   ],
+   [
+    "INTEGER",
+    "STAT"
+   ],
+   [
+    "INTEGER",
+    "STAT"
+   ],
+   [
+    "INTEGER"
+   ],
+   [
+    "INTEGER"
+   ],
+   null,
+   null,
+   [
+    "INTEGER"
+   ],
+   [
+    "STRING"
+   ],
+   [
+    "STRING"
+   ],
+   null,
+   null,
+   null,
+   null,
+   [
+    "DBROW",
+    "INTEGER",
+    "INTEGER"
+   ],
+   [
+    "DBROW",
+    "INTEGER",
+    "INTEGER"
+   ],
+   [
+    "DBROW",
+    "INTEGER"
+   ],
+   [
+    "DBROW"
+   ],
+   [
+    "INTEGER"
+   ]
+  ],
+  "defaultColumnValues": [
+   null,
+   [
+    0
+   ],
+   null,
+   null,
+   [
+    0
+   ],
+   [
+    126
+   ],
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "dbrow/6255.json (table 113 SlayerTask)": {
+  "id": 6255,
+  "tableId": 113,
+  "columnTypes": [
+   [
+    "INTEGER"
+   ],
+   [
+    "INTEGER"
+   ],
+   [
+    "INTEGER",
+    "STAT"
+   ],
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    "INTEGER"
+   ],
+   [
+    "STRING"
+   ],
+   [
+    "STRING"
+   ],
+   null,
+   null,
+   null,
+   null,
+   [
+    "DBROW",
+    "INTEGER",
+    "INTEGER"
+   ],
+   null,
+   null,
+   null,
+   null
+  ],
+  "columnValues": [
+   [
+    42
+   ],
+   [
+    85
+   ],
+   [
+    85,
+    18
+   ],
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    23,
+    5,
+    20,
+    1
+   ],
+   [
+    "abyssal demons"
+   ],
+   [
+    "Abyssal Demons"
+   ],
+   null,
+   null,
+   null,
+   null,
+   [
+    6405,
+    200,
+    250
+   ],
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "dbrow table 114 SlayerMasterTask rows for task row 6255": [
+  [
+   [
+    7
+   ],
+   [
+    6255
+   ],
+   [
+    5
+   ],
+   [
+    75
+   ],
+   [
+    125
+   ],
+   null,
+   [
+    6445
+   ],
+   null,
+   null
+  ],
+  [
+   [
+    5
+   ],
+   [
+    6255
+   ],
+   [
+    12
+   ],
+   [
+    130
+   ],
+   [
+    200
+   ],
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   [
+    10
+   ],
+   [
+    6255
+   ],
+   [
+    8
+   ],
+   [
+    120
+   ],
+   [
+    180
+   ],
+   null,
+   null,
+   [
+    1,
+    10,
+    25,
+    2,
+    50,
+    100,
+    3,
+    35,
+    75,
+    5,
+    10,
+    25,
+    4,
+    30,
+    60
+   ],
+   [
+    4149
+   ]
+  ],
+  [
+   [
+    3
+   ],
+   [
+    6255
+   ],
+   [
+    5
+   ],
+   [
+    40
+   ],
+   [
+    90
+   ],
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   [
+    4
+   ],
+   [
+    6255
+   ],
+   [
+    12
+   ],
+   [
+    70
+   ],
+   [
+    130
+   ],
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   [
+    8
+   ],
+   [
+    6255
+   ],
+   [
+    9
+   ],
+   [
+    120
+   ],
+   [
+    170
+   ],
+   [
+    6341,
+    6353,
+    6379
+   ],
+   null,
+   null,
+   null
+  ],
+  [
+   [
+    6
+   ],
+   [
+    6255
+   ],
+   [
+    9
+   ],
+   [
+    120
+   ],
+   [
+    185
+   ],
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "dbrow table 115 SlayerArea id 47": [
+  [
+   47
+  ],
+  null,
+  [
+   "on the Isle of Souls"
+  ],
+  [
+   "Isle of Souls"
+  ],
+  [
+   "The Isle of Souls is an isolated place. There are portals in Edgeville and Ferox Enclave that can take you there."
+  ],
+  null,
+  null,
+  null,
+  null
+ ]
+}

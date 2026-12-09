@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 5,
+  "page": null,
+  "locations": [
+    {
+      "id": "dagannoth-kings-lair",
+      "name": "Dagannoth Kings' lair (Waterbirth Island Dungeon)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2633,
+            9661
+          ],
+          [
+            2631,
+            9667
+          ],
+          [
+            2626,
+            9664
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Dagannoth_Rex",
+      "tableNote": "Pins from the LocLine of Dagannoth Rex, Prime and Supreme; multi-combat from the Dagannoth Kings page.",
+      "monsterKeys": [
+        "dagannoth-prime",
+        "dagannoth-rex",
+        "dagannoth-supreme"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 85,
+              "boostable": true
+            },
+            {
+              "type": "unknown",
+              "note": "Without the level 85 Agility rocks: a rune thrownaxe special attack plus a pet rock or Scrambled! egg (or a second player) to open the doors."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Waterbirth_Island_Dungeon",
+      "requirementsNote": "The level 85 Agility rocks south of Jarvald bypass the doors; a level 81 Agility one-way crevice is an optional shortcut (both boostable per the Dagannoth Kings page).",
+      "routes": [
+        {
+          "methodId": "waterbirth-teleport",
+          "path": [
+            "waterbirth-island-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "waterbirth-teleport-tablet",
+          "path": [
+            "waterbirth-island-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Waterbirth_Island",
+      "routesNote": "The kings are on the sixth level; transitions count only the dungeon entrance, the trek passes several doors and ladders."
+    },
+    {
+      "id": "dagannoth-kings-slayer-lair",
+      "name": "Dagannoth Kings' Slayer lair",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2689,
+            9661
+          ],
+          [
+            2687,
+            9667
+          ],
+          [
+            2682,
+            9664
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Dagannoth_Rex",
+      "tableNote": "Pins from the '(Slayer lair)' LocLines of Dagannoth Rex, Prime and Supreme.",
+      "taskOnlyNote": "\"a Slayer-only lair for players who have been assigned dagannoth or a Dagannoth King slayer assignment\" (Dagannoth Kings page)",
+      "monsterKeys": [
+        "dagannoth-prime",
+        "dagannoth-rex",
+        "dagannoth-supreme"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 85,
+              "boostable": true
+            },
+            {
+              "type": "unknown",
+              "note": "Without the level 85 Agility rocks: a rune thrownaxe special attack plus a pet rock or Scrambled! egg (or a second player) to open the doors."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Waterbirth_Island_Dungeon",
+      "requirementsNote": "The level 85 Agility rocks south of Jarvald bypass the doors; a level 81 Agility one-way crevice is an optional shortcut (both boostable per the Dagannoth Kings page).",
+      "routes": [
+        {
+          "methodId": "waterbirth-teleport",
+          "path": [
+            "waterbirth-island-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "waterbirth-teleport-tablet",
+          "path": [
+            "waterbirth-island-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Waterbirth_Island",
+      "routesNote": "The kings are on the sixth level; transitions count only the dungeon entrance, the trek passes several doors and ladders."
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "taskId": 29,
+  "page": "Slayer task/Greater demons",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "greater-demon#level-100",
+        "greater-demon#level-101",
+        "greater-demon#level-113"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "wildernessNote": "Level 29-32 Wilderness (Wilderness Slayer Cave page)",
+      "monsterKeys": [
+        "greater-demon#level-104-wilderness-slayer-cave"
+      ],
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance",
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "wilderness-crabs-teleport",
+          "path": [
+            "wilderness-slayer-cave-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave, the Graveyard of Shadows (Carrallanger) or the level 19 obelisk, north from the Chaos Temple (burning amulet), or east from the Corporeal Beast's lair (games necklace) to the level 18 entrance; the Wilderness crabs teleport lands in level 33 and runs west to the level 29 entrance. The Hunter cape route is not modelled."
+    },
+    {
+      "id": "lava-maze-dungeon",
+      "row": "[[Lava Maze Dungeon]]",
+      "name": "Lava Maze Dungeon",
+      "wilderness": true,
+      "wildernessNote": "The eastern entrance's part of the dungeon covers level 41 to 47 Wilderness",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "requirementsNote": "Lava Maze page: spiderwebs in the entrance and partway through the maze must be cut with a slash weapon or a knife (knife spawns inside). The task page recommends 82 Agility (stepping-stone shortcut to the centre).",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [
+            "lava-maze-dungeon-east-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "Burning amulet lands at the maze's west entrance; Ghorrock Teleport and the level 44 obelisk give quick access to the west side. Walk through the maze to the eastern dungeon entrance in its centre (Lava Maze Dungeon / Lava Maze Dungeon mine pages)."
+    },
+    {
+      "id": "demonic-ruins",
+      "row": "[[Demonic Ruins]]",
+      "name": "Demonic Ruins (Wilderness)",
+      "wilderness": true,
+      "wildernessNote": "Level 44-48 Wilderness (Demonic Ruins page)",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Demonic_Ruins",
+      "routesNote": "Annakarl Teleport (spell or tablet) teleports directly to the ruins; the level 50 obelisk is 'reasonably close'."
+    },
+    {
+      "id": "brimhaven-dungeon",
+      "row": "[[Brimhaven Dungeon]]",
+      "name": "Brimhaven Dungeon",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "konarAreaId": 5,
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Axe (to cut the vines)",
+          "itemIds": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            25378,
+            30352,
+            13241,
+            25066,
+            30347,
+            23279,
+            23673,
+            20011
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Coins (875 entry fee)",
+              "itemIds": [
+                995
+              ],
+              "quantity": 875
+            },
+            {
+              "type": "unknown",
+              "note": "One-off 1,000,000 coin payment to Saniboch for permanent access (not readable by the plugin)."
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "Brimhaven Dungeon page: 34 Woodcutting is needed 'to get further in the dungeon (Black Demons and beyond)'; whether the upper-level greater demons are past that point is not stated."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "requirementsNote": "Saniboch charges 875 coins per entry (or 1,000,000 once); an axe and 10 Woodcutting cut the vines. Axe ids as in red-dragons.json. ",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ckr",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-karamja",
+          "path": [
+            "brimhaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Brimhaven_Dungeon",
+      "routesNote": "From fairy ring CKR walk north to the entrance; from the Karamja glory teleport run west then south."
+    },
+    {
+      "id": "chasm-of-fire",
+      "row": "[[Chasm of Fire]]",
+      "name": "Chasm of Fire",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "konarAreaId": 4,
+      "routes": [
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [
+            "chasm-of-fire-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "battlefront-teleport",
+          "path": [
+            "chasm-of-fire-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Chasm_of_Fire",
+      "routesNote": "Chasm of Fire page: demons there 'no longer require a Slayer task' (changes, Yama update)."
+    },
+    {
+      "id": "karuulm-slayer-dungeon",
+      "row": "[[Karuulm Slayer Dungeon]]",
+      "name": "Karuulm Slayer Dungeon",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "konarAreaId": 3,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "battlefront-teleport",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; fairy ring CIR is a short walk south of the mountain; the Battlefront Teleport lands just south-east of it."
+    },
+    {
+      "id": "isle-of-souls-dungeon",
+      "row": "[[Isle of Souls Dungeon]]",
+      "name": "Isle of Souls Dungeon",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "konarAreaId": 47,
+      "routes": [
+        {
+          "methodId": "fairy-ring-bjp",
+          "path": [
+            "isle-of-souls-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Isle_of_Souls_Dungeon",
+      "routesNote": "'teleporting to fairy ring code BJP on the northern coast of the isle, then running south-east'. The greater demons are in the first room anti-clockwise from the entrance. The Soul Wars minigame teleport is not curated."
+    },
+    {
+      "id": "ogre-enclave",
+      "row": "[[Ogre Enclave]]",
+      "name": "Ogre Enclave",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Watchtower",
+              "questId": "WATCHTOWER",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Before completing the Watchtower Quest, cave nightshade is needed to get past the Enclave guards."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ogre_Enclave",
+      "requirementsNote": "Ogre Enclave: 'If returning to this cave after completing the Watchtower Quest, you will not need any cave nightshade'. The task page notes most greater demons here are behind a cage (halberd or ranged/magic).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ciq",
+          "path": [
+            "ogre-enclave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-aks",
+          "path": [
+            "ogre-enclave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ring-of-dueling-castle-wars",
+          "path": [
+            "ogre-enclave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ogre_Enclave",
+      "routesNote": "Fairy ring CIQ (north-west of Yanille, run south), AKS (Feldip Hills, run north), or ring of dueling to Castle Wars and run south then east, to the cave in the Gu'Tanoth market."
+    },
+    {
+      "id": "entrana-dungeon",
+      "row": "[[Entrana Dungeon]]",
+      "name": "Entrana Dungeon",
+      "monsterKeys": [
+        "greater-demon#level-92"
+      ],
+      "requirements": [
+        {
+          "type": "unknown",
+          "note": "Weapons and armour cannot be brought to Entrana; they must be obtained from the zombies or demons inside the dungeon."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Entrana_Dungeon",
+      "requirementsNote": "Entering the dungeon drains Prayer to almost zero, and there is no way back up to Entrana; the only exit besides teleporting is a magic door to level 32 Wilderness. The task page advises against doing the task here.",
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Entrana_Dungeon",
+      "routesNote": "Entrana is reached by the monks' boat from Port Sarim (no teleport); boat routes cannot be expressed as routes. The dungeon entrance is on the north-west corner of the island."
+    }
+  ]
+}

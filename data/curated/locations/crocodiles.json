@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "taskId": 65,
+  "page": "Slayer task/Crocodiles",
+  "locations": [
+    {
+      "id": "south-of-pollnivneach",
+      "row": "South of [[Pollnivneach]]",
+      "name": "River Elid, south of Pollnivneach",
+      "monsterKeys": [
+        "crocodile#land",
+        "crocodile#water",
+        "crocodile#water-land"
+      ],
+      "routes": [
+        {
+          "methodId": "pollnivneach-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "nardah-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Pollnivneach_teleport",
+      "routesNote": "The Pollnivneach teleport tablet is the only direct teleport to Pollnivneach (tablet page); the task page notes Nardah is nearby. Desert heat: bring waterskins.",
+      "monsterKeysNote": "The task page lists one Crocodile (level 63) with three movement varieties (water, land, both); the row does not say which spawn here, so all three are listed."
+    }
+  ]
+}

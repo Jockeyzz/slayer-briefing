@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 18,
+  "page": null,
+  "locations": [
+    {
+      "id": "kraken-cove-boss-lair",
+      "name": "Kraken Cove (Kraken's lair)",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2278,
+            10034
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Kraken",
+      "tableNote": "Pin from the Kraken page's location table (LocLine x:2278,y:10034, plane 0).",
+      "monsterKeys": [
+        "kraken#kraken",
+        "kraken#whirlpool"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-akq",
+          "path": [
+            "kraken-cove-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Kraken/Strategies",
+      "routesNote": "Fairy ring AKQ, run west into Kraken Cove, then west again to the Kraken's lair entrance."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "taskId": 111,
+  "page": "Slayer task/Wyrms",
+  "locations": [
+    {
+      "id": "karuulm-slayer-dungeon",
+      "row": "[[Karuulm Slayer Dungeon]]",
+      "name": "Karuulm Slayer Dungeon",
+      "konarAreaId": 3,
+      "monsterKeys": [
+        "wyrm#idle",
+        "wyrm#attacking"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; from fairy ring CIR the mountain is a short walk north."
+    },
+    {
+      "id": "neypotzli",
+      "row": "[[Neypotzli]]",
+      "name": "Neypotzli (Earthbound Cavern)",
+      "konarAreaId": 50,
+      "monsterKeys": [
+        "wyrmling#idle-neypotzli",
+        "wyrmling#attacking-neypotzli"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Perilous Moons",
+              "questId": "PERILOUS_MOONS",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Perilous Moons: access to Neypotzli is gained during the quest."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Neypotzli",
+      "requirementsNote": "'Accessing Neypotzli requires having gained access during the Perilous Moons quest.'",
+      "routes": [
+        {
+          "methodId": "calcified-moth-cam-torum",
+          "path": [
+            "neypotzli-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Neypotzli",
+      "routesNote": "Calcified moth to Cam Torum, then the entrance at the northernmost end of the city; the wyrmlings are in the Earthbound Cavern. Quetzal routes not curated."
+    },
+    {
+      "id": "wyrmscraig",
+      "row": "[[Wyrmscraig]]",
+      "name": "Wyrmscraig (surface wyrmling nest)",
+      "konarAreaId": 56,
+      "monsterKeys": [
+        "wyrmling#idle-wyrmscraig",
+        "wyrmling#attacking-wyrmscraig"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 62,
+          "boostable": false
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Fallen From Grace",
+              "questId": "FALLEN_FROM_GRACE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Fallen From Grace: the required part of the quest unlocks access (not readable by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wyrmscraig",
+      "requirementsNote": "Wyrmscraig 'requires 62 Sailing to access' (Fallen From Grace also needs 62 Sailing, not boostable). The task page row says 'Requires partial completion of Fallen From Grace to access', though its text says the surface wyrmlings are reachable before that.",
+      "routes": [
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wyrmscraig",
+      "routesNote": "Necklace of passage after Fallen From Grace; the wyrmling nest is close to the teleport (task page). Mooring by boat and Teleport to Boat are not expressible as routes."
+    },
+    {
+      "id": "wyrmscraig-cavern",
+      "row": "[[Wyrmscraig Cavern]]",
+      "name": "Wyrmscraig Cavern (wyrms)",
+      "konarAreaId": 56,
+      "rowNote": "The page has a second Wyrmscraig Cavern row (lava strykewyrms); the parser matches the first (wyrms). The second is the 'wyrmscraig-cavern-strykewyrms' location with a copied table.",
+      "monsterKeys": [
+        "wyrm#idle",
+        "wyrm#attacking"
+      ],
+      "konarAreaNote": "Konar's area is 'Wyrmscraig' (cache text 'on Wyrmscraig'); the Konar quo Maten page lists Wyrmscraig Cavern as the place for this area.",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 62,
+          "boostable": false
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Fallen From Grace",
+              "questId": "FALLEN_FROM_GRACE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Fallen From Grace: the required part of the quest unlocks access (not readable by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "requirementsNote": "Wyrmscraig Cavern is 'accessible after partial completion of Fallen From Grace'; the island itself needs 62 Sailing (Fallen From Grace also needs it).",
+      "routes": [
+        {
+          "methodId": "slayer-ring-wyrmscraig-cavern",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [
+            "wyrmscraig-cavern-land-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "routesNote": "Slayer ring to the northern end of the cavern (after Fallen From Grace); or necklace of passage to the surface and a land entrance unlocked during the quest. Teleport to Boat not expressible."
+    },
+    {
+      "id": "wyrmscraig-cavern-strykewyrms",
+      "name": "Wyrmscraig Cavern (lava strykewyrms)",
+      "konarAreaId": 56,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2594,
+            8581
+          ],
+          [
+            2598,
+            8583
+          ],
+          [
+            2602,
+            8581
+          ]
+        ],
+        "amount": 3,
+        "multiCombat": "no",
+        "cannon": "no",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Slayer_task/Wyrms",
+      "tableNote": "Second '[[Wyrmscraig Cavern]]' row of the task page (Lava Strykewyrm, 3 pins, {{No}} {{No}} {{Yes}}); copied because the parser matches only the first row of a label.",
+      "monsterKeys": [
+        "lava-strykewyrm"
+      ],
+      "konarAreaNote": "Konar quo Maten page: 'Wyrmscraig Cavern: Wyrmling and Lava Strykewyrm'.",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 62,
+          "boostable": false
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Fallen From Grace",
+              "questId": "FALLEN_FROM_GRACE",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Fallen From Grace: the required part of the quest unlocks access (not readable by the plugin)."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "requirementsNote": "Wyrmscraig Cavern is 'accessible after partial completion of Fallen From Grace'; the island itself needs 62 Sailing (Fallen From Grace also needs it).",
+      "routes": [
+        {
+          "methodId": "slayer-ring-wyrmscraig-cavern",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [
+            "wyrmscraig-cavern-land-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wyrmscraig_Cavern",
+      "routesNote": "Slayer ring to the northern end of the cavern (after Fallen From Grace); or necklace of passage to the surface and a land entrance unlocked during the quest. Teleport to Boat not expressible."
+    },
+    {
+      "id": "charred-dungeon",
+      "row": "[[Charred Dungeon]]",
+      "name": "Charred Dungeon",
+      "konarAreaId": 54,
+      "monsterKeys": [
+        "lava-strykewyrm"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 60,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "Charred Island can only be reached by sailing a player-owned boat there (or Teleport to Boat with a docked boat); a rope is needed on the dark hole the first time (one spawns on the island)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Charred_Dungeon",
+      "requirementsNote": "Task page: 'This location requires level 60 Sailing (not boostable) to access'; Charred Island: docking 'requires level 60 Sailing, unboosted'.",
+      "routes": [
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [
+            "charred-island-mooring",
+            "charred-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Nechryael",
+      "routesNote": "Slayer task/Nechryael: the Charred Dungeon 'is very close to Wyrmscraig, allowing for reasonably quick access with a necklace of passage should the player not have a boat docked at Charred Island'. The sail from Wyrmscraig to Charred Island has no wiki coordinates, so this route is not timed against others. Sailing from Red Rock / the Void Knights' Outpost and Teleport to Boat cannot be expressed as routes."
+    }
+  ]
+}

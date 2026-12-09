@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 2,
+  "page": null,
+  "locations": [
+    {
+      "id": "saradomins-encampment",
+      "name": "God Wars Dungeon: Saradomin's Encampment",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2897,
+            5269
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Commander_Zilyana",
+      "monsterKeys": [
+        "commander-zilyana"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        },
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "skill",
+              "skill": "STRENGTH",
+              "level": 60,
+              "boostable": true
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 60,
+              "boostable": false
+            }
+          ]
+        },
+        {
+          "type": "skill",
+          "skill": "AGILITY",
+          "level": 70,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "God Wars Dungeon entry needs Strength 60 (boulder; Strength potions may boost it) or Agility 60 (little crack; boostability not stated, stored as not boostable), and a rope the first time. The god chambers' level requirement cannot be boosted except Zamorak's Hitpoints. Saradomin's Encampment: Agility 70 (not boostable) and 2 ropes on the first entry only (they stay attached).",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "routesNote": "From Trollheim go down the mountain and north to the entrance; Ghommal's hilt teleports to the entrance itself. Pins are the boss's spawn inside the dungeon, so routes end at the entrance.",
+      "killCountNote": "40 essence (kill count) of this god's followers per entry, reduced by Combat Achievements; an Ecumenical key skips it (not readable by the plugin). Not a requirement: the kill count is earned inside the dungeon on each visit."
+    }
+  ]
+}

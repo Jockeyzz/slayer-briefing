@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taskId": 1,
+  "page": "Slayer task/Monkeys",
+  "locations": [
+    {
+      "id": "ardougne-zoo",
+      "row": "[[Ardougne Zoo]]",
+      "name": "Ardougne Zoo",
+      "monsterKeys": [
+        "monkey-monster#common"
+      ],
+      "rowNote": "Caged: ranged or magic from outside; melee inside the cage needs partial Monkey Madness I (row note). Only 6 monkeys, the other pins are alternate spawns.",
+      "routes": [
+        {
+          "methodId": "ardougne-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ardougne-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-djp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-east-ardougne",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ardougne_Zoo"
+    },
+    {
+      "id": "ape-atoll-dungeon",
+      "row": "[[Ape Atoll Dungeon]]",
+      "name": "Ape Atoll Dungeon",
+      "monsterKeys": [
+        "monkey-zombie#level-98"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Monkey Madness I",
+              "questId": "MONKEY_MADNESS_I",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Access needs partial completion of Monkey Madness I."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Monkeys",
+      "routes": [
+        {
+          "methodId": "ape-atoll-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ape-atoll-teleport-arceuus",
+          "path": [
+            "ape-atoll-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ape_Atoll_Dungeon",
+      "routesNote": "The tablet's map lands inside the dungeon; the Arceuus spell's map point is at the surface entrance (see the method's arrivalNote)."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "taskId": 123,
+  "page": "Slayer task/Lesser Nagua",
+  "locations": [
+    {
+      "id": "neypotzli",
+      "row": "[[Neypotzli]]",
+      "name": "Neypotzli",
+      "konarAreaId": 50,
+      "monsterKeys": [
+        "sulphur-nagua"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Perilous Moons",
+              "questId": "PERILOUS_MOONS",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Perilous Moons: access to Neypotzli is gained during the quest."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Neypotzli",
+      "requirementsNote": "'Accessing Neypotzli requires having gained access during the Perilous Moons quest.'",
+      "routes": [
+        {
+          "methodId": "calcified-moth-cam-torum",
+          "path": [
+            "neypotzli-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Neypotzli",
+      "routesNote": "Calcified moth to Cam Torum, then the entrance at the northernmost end of the city. The Quetzal Transport System routes the page names are not curated."
+    },
+    {
+      "id": "ruins-of-tapoyauik",
+      "row": "[[Ruins of Tapoyauik]]",
+      "name": "Ruins of Tapoyauik",
+      "konarAreaId": 51,
+      "monsterKeys": [
+        "frost-nagua",
+        "amoxliatl#post-quest"
+      ],
+      "monsterKeysNote": "Task page: Amoxliatl may be killed instead of frost nagua at the Ruins of Tapoyauik; the post-quest version is the one met after The Heart of Darkness.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Heart of Darkness",
+          "questId": "THE_HEART_OF_DARKNESS",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ruins_of_Tapoyauik",
+      "requirementsNote": "'after completion of which the ruins become populated ... Prior to quest completion, they are not accessible.' The lift platform also needs the quest.",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-twilight-temple",
+          "path": [
+            "tapoyauik-lift-platform-top"
+          ],
+          "then": "walk",
+          "transitions": 1,
+          "enterAt": "tapoyauik-lift-platform-bottom"
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ruins_of_Tapoyauik",
+      "routesNote": "Pendant of Ates to the Twilight Temple, near the lift; the lift lands in the middle of the frost nagua platform. Quetzal routes not curated."
+    },
+    {
+      "id": "tonali-cavern-southern-middle",
+      "row": "[[Tonali Cavern]] (Southern Cavern, middle floor)",
+      "name": "Tonali Cavern, Southern Cavern (middle floor)",
+      "konarAreaId": 52,
+      "monsterKeys": [
+        "earthen-nagua#normal",
+        "earthen-nagua#reinforced",
+        "earthen-nagua#weakened"
+      ],
+      "monsterKeysNote": "Reinforced and weakened are states of the same earthen nagua (Earthen Nagua page, Mechanics).",
+      "konarAreaNote": "Konar area 'Crypt of Tonali': Konar quo Maten lists 'Crypt of Tonali: Earthen Nagua'; the Tonali Cavern is the dungeon beneath the crypt (Crypt of Tonali page).",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Final Dawn",
+          "questId": "THE_FINAL_DAWN",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "requirementsNote": "'Accessing it requires completion of the The Final Dawn quest.'",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-kastori",
+          "path": [
+            "tonali-cavern-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "routesNote": "Pendant of Ates to Kastori, 'just east of the cavern's entrances'. The page maps two entrances (1309,3104 and 1305,3033) without saying which part of the cavern each leads to; the northern one is used (57 vs 61 tiles from the Kastori arrival, so the estimate barely depends on the choice). Mokhaiotl waystones and Quetzal routes not curated."
+    },
+    {
+      "id": "tonali-cavern-southern-bottom",
+      "row": "[[Tonali Cavern]] (Southern Cavern, bottom floor)",
+      "name": "Tonali Cavern, Southern Cavern (bottom floor)",
+      "konarAreaId": 52,
+      "monsterKeys": [
+        "earthen-nagua#normal",
+        "earthen-nagua#reinforced",
+        "earthen-nagua#weakened"
+      ],
+      "monsterKeysNote": "Reinforced and weakened are states of the same earthen nagua (Earthen Nagua page, Mechanics).",
+      "konarAreaNote": "Konar area 'Crypt of Tonali': Konar quo Maten lists 'Crypt of Tonali: Earthen Nagua'; the Tonali Cavern is the dungeon beneath the crypt (Crypt of Tonali page).",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Final Dawn",
+          "questId": "THE_FINAL_DAWN",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "requirementsNote": "'Accessing it requires completion of the The Final Dawn quest.'",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-kastori",
+          "path": [
+            "tonali-cavern-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "routesNote": "Pendant of Ates to Kastori, 'just east of the cavern's entrances'. The page maps two entrances (1309,3104 and 1305,3033) without saying which part of the cavern each leads to; the northern one is used (57 vs 61 tiles from the Kastori arrival, so the estimate barely depends on the choice). Mokhaiotl waystones and Quetzal routes not curated."
+    },
+    {
+      "id": "tonali-cavern-sun-chamber",
+      "row": "[[Tonali Cavern]] (Sun Chamber)",
+      "name": "Tonali Cavern, Sun Chamber",
+      "konarAreaId": 52,
+      "monsterKeys": [
+        "earthen-nagua#normal",
+        "earthen-nagua#reinforced",
+        "earthen-nagua#weakened"
+      ],
+      "monsterKeysNote": "Reinforced and weakened are states of the same earthen nagua (Earthen Nagua page, Mechanics).",
+      "konarAreaNote": "Konar area 'Crypt of Tonali': Konar quo Maten lists 'Crypt of Tonali: Earthen Nagua'; the Tonali Cavern is the dungeon beneath the crypt (Crypt of Tonali page).",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Final Dawn",
+          "questId": "THE_FINAL_DAWN",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "requirementsNote": "'Accessing it requires completion of the The Final Dawn quest.'",
+      "routes": [
+        {
+          "methodId": "pendant-of-ates-kastori",
+          "path": [
+            "tonali-cavern-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Tonali_Cavern",
+      "routesNote": "Pendant of Ates to Kastori, 'just east of the cavern's entrances'. The page maps two entrances (1309,3104 and 1305,3033) without saying which part of the cavern each leads to; the northern one is used (57 vs 61 tiles from the Kastori arrival, so the estimate barely depends on the choice). Mokhaiotl waystones and Quetzal routes not curated."
+    }
+  ]
+}

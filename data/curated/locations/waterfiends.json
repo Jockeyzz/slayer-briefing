@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taskId": 88,
+  "page": "Slayer task/Waterfiends",
+  "locations": [
+    {
+      "id": "ancient-cavern",
+      "row": "[[Ancient Cavern]]",
+      "name": "Ancient Cavern",
+      "monsterKeys": [
+        "waterfiend#normal"
+      ],
+      "konarAreaId": 30,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Barbarian Training",
+              "questId": "BARBARIAN_TRAINING",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Only the first part of Barbarian Firemaking (pyre ships) is needed to enter."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Ancient_Cavern",
+      "requirementsNote": "'The cavern can only be accessed after the player has completed the first part of Barbarian Firemaking'.",
+      "routes": [
+        {
+          "methodId": "games-necklace-barbarian-outpost",
+          "path": [
+            "ancient-cavern-whirlpool"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ancient_Cavern"
+    },
+    {
+      "id": "kraken-cove",
+      "row": "[[Kraken Cove]]",
+      "name": "Kraken Cove",
+      "monsterKeys": [
+        "waterfiend#slayer-task-area"
+      ],
+      "konarAreaId": 13,
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "fairy-ring-akq",
+          "path": [
+            "kraken-cove-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Kraken_Cove"
+    },
+    {
+      "id": "iorwerth-dungeon",
+      "row": "[[Iorwerth Dungeon]]",
+      "name": "Iorwerth Dungeon",
+      "monsterKeys": [
+        "waterfiend#normal"
+      ],
+      "konarAreaId": 42,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-prifddinas",
+          "path": [
+            "iorwerth-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Waterfiends",
+      "routesNote": "Task page: 'Quickly accessed with a teleport crystal'."
+    }
+  ]
+}

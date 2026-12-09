@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "taskId": 95,
+  "page": "Slayer task/Smoke devils",
+  "locations": [
+    {
+      "id": "smoke-devil-dungeon",
+      "row": "[[Smoke Devil Dungeon]]",
+      "name": "Smoke Devil Dungeon",
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "fairy-ring-bkp",
+          "path": [
+            "smoke-devil-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Smoke_Devil_Dungeon",
+      "monsterKeys": [
+        "smoke-devil"
+      ],
+      "konarAreaId": 19
+    }
+  ]
+}

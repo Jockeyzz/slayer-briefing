@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "taskId": 76,
+  "page": "Slayer task/Minotaurs",
+  "locations": [
+    {
+      "id": "stronghold-of-security-vault-of-war",
+      "row": "[[Stronghold of Security]]: [[Vault of War]]",
+      "name": "Stronghold of Security: Vault of War",
+      "monsterKeys": [
+        "minotaur#level-12",
+        "minotaur#level-27"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "Barbarian Village page: skull sceptre to the Stronghold entrance, or amulet of glory to Edgeville and walk south. The Vault of War is the first floor below the entrance."
+    }
+  ]
+}

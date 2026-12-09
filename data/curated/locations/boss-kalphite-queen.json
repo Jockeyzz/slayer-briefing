@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 7,
+  "page": null,
+  "locations": [
+    {
+      "id": "kalphite-lair",
+      "name": "Kalphite Lair (Queen's chamber)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3186,
+            9424
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Kalphite_Queen",
+      "monsterKeys": [
+        "kalphite-queen#airborne",
+        "kalphite-queen#crawling"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Rope",
+              "itemIds": [
+                954
+              ],
+              "quantity": 2
+            },
+            {
+              "type": "diary",
+              "region": "DESERT",
+              "tier": "HARD"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Kalphite_Lair",
+      "requirementsNote": "One rope to enter the lair and another for the Queen's level each visit, unless the Hard Desert Diary is done (ropes then stay once placed). Elite Desert Diary + 86 Agility unlocks a crevice shortcut.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-biq",
+          "path": [
+            "kalphite-lair-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Kalphite_Lair",
+      "routesNote": "Run north-west from fairy ring BIQ; two rope climbs (lair, then the Queen's level)."
+    }
+  ]
+}

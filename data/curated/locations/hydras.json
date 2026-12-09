@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taskId": 113,
+  "page": "Slayer task/Hydras",
+  "locations": [
+    {
+      "id": "karuulm-slayer-dungeon",
+      "row": "[[Karuulm Slayer Dungeon]]",
+      "name": "Karuulm Slayer Dungeon",
+      "monsterKeys": [
+        "hydra"
+      ],
+      "taskOnlyNote": "The dungeon has 9 normal and 8 task-only hydras (Karuulm Slayer Dungeon page).",
+      "konarAreaId": 3,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "battlefront-teleport",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; fairy ring CIR is a short walk south of the mountain; the Battlefront Teleport lands just south-east of it."
+    },
+    {
+      "id": "alchemical-hydra-room",
+      "row": "[[Karuulm Slayer Dungeon]] (Alchemical Hydra room)",
+      "name": "Karuulm Slayer Dungeon, Alchemical Hydra room",
+      "monsterKeys": [
+        "alchemical-hydra#serpentine",
+        "alchemical-hydra#electric",
+        "alchemical-hydra#fire",
+        "alchemical-hydra#extinguished"
+      ],
+      "taskOnly": true,
+      "taskOnlyNote": "Task page: 'The Alchemical Hydra can only be killed while on a Hydra task.'",
+      "konarAreaId": 3,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "battlefront-teleport",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; fairy ring CIR is a short walk south of the mountain; the Battlefront Teleport lands just south-east of it."
+    }
+  ]
+}

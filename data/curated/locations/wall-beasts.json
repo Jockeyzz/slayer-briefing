@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taskId": 61,
+  "page": null,
+  "locations": [
+    {
+      "id": "lumbridge-swamp-caves",
+      "name": "Lumbridge Swamp Caves",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3161,
+            9547
+          ],
+          [
+            3162,
+            9574
+          ],
+          [
+            3164,
+            9556
+          ],
+          [
+            3198,
+            9554
+          ],
+          [
+            3198,
+            9572
+          ],
+          [
+            3215,
+            9560
+          ],
+          [
+            3216,
+            9588
+          ]
+        ],
+        "amount": 7,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Wall_beast",
+      "monsterKeys": [
+        "wall-beast#beast",
+        "wall-beast#hole"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+              "itemIds": [
+                32,
+                33,
+                594,
+                4524,
+                4531,
+                4534,
+                4539,
+                4550,
+                4702,
+                5013,
+                9065,
+                9804,
+                9805,
+                13137,
+                13138,
+                13139,
+                13140,
+                13280,
+                13342,
+                20720,
+                26824,
+                26826,
+                26828,
+                26830,
+                26832,
+                26834,
+                26836,
+                26838,
+                26840,
+                26842,
+                26844,
+                26846,
+                26848,
+                29777,
+                34030
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "unknown",
+              "note": "A Fire of Eternal Light built near the cave entrance replaces the light source."
+            }
+          ]
+        },
+        {
+          "type": "unknown",
+          "note": "The swamp entrance needs a rope the first time; after one rope has been used further ropes are not required (not readable by the plugin)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lumbridge_Swamp_Caves",
+      "requirementsNote": "Lumbridge Swamp Caves page: rope entrance 'After one rope has been used, further ropes are not required'; the caves 'require a light source, unless the player has lit a fire of eternal light near the rope entrance'.",
+      "routes": [
+        {
+          "methodId": "ring-of-the-elements-water-altar",
+          "path": [
+            "lumbridge-swamp-caves-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lumbridge_Swamp",
+      "routesNote": "Lumbridge Swamp page names the ring of the elements (Water Altar) as a way to reach the swamp; the Lumbridge Swamp Caves page itself names no teleport.",
+      "monsterKeysNote": "Wall beast versions 'Beast' and 'Hole' are the same monster's two NPC forms; the LocLine names no version.",
+      "lightSourceNote": "Lit item ids from the Light source page and each item's version list (as cave-horrors.json): https://oldschool.runescape.wiki/w/Light_source"
+    }
+  ]
+}

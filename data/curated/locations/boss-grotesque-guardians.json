@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 22,
+  "page": null,
+  "locations": [
+    {
+      "id": "slayer-tower-roof",
+      "name": "Slayer Tower rooftop",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Grotesque_Guardians",
+      "tableNote": "The boss page gives no map of the rooftop (instanced fight).",
+      "monsterKeys": [
+        "dawn",
+        "dusk#first-form",
+        "dusk#second-form"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Grotesque_Guardians",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Grotesque_Guardians/Strategies",
+      "routesNote": "The rooftop entrance is on the top floor (UK 2nd floor) of the Slayer Tower; 81 Agility allows the ivy shortcut straight to the roof.",
+      "requirementsNote": "Priest in Peril for Morytania. The roof's brittle-key unlock is not a requirement here: 'Grotesque Guardians can no longer be assigned as a boss task if players have not yet unlocked the roof entrance' (Grotesque Guardians, changes). The rock hammer is a finishing item (task info, step 13), not access."
+    }
+  ]
+}

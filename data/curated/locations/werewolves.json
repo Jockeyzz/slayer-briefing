@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "taskId": 33,
+  "page": null,
+  "locations": [
+    {
+      "id": "god-wars-dungeon",
+      "name": "God Wars Dungeon",
+      "monsterKeys": [
+        "werewolf#god-wars-dungeon-1",
+        "werewolf#god-wars-dungeon-2"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2836,
+            5349
+          ],
+          [
+            2847,
+            5352
+          ],
+          [
+            2858,
+            5315
+          ],
+          [
+            2869,
+            5328
+          ],
+          [
+            2872,
+            5318
+          ],
+          [
+            2875,
+            5313
+          ],
+          [
+            2880,
+            5321
+          ],
+          [
+            2886,
+            5323
+          ],
+          [
+            2892,
+            5320
+          ],
+          [
+            2896,
+            5312
+          ],
+          [
+            2884,
+            5295
+          ],
+          [
+            2891,
+            5285
+          ],
+          [
+            2835,
+            5286
+          ],
+          [
+            2924,
+            5237
+          ],
+          [
+            2909,
+            5297
+          ],
+          [
+            2848,
+            5277
+          ],
+          [
+            2859,
+            5283
+          ],
+          [
+            2884,
+            5354
+          ],
+          [
+            2891,
+            5361
+          ],
+          [
+            2897,
+            5352
+          ],
+          [
+            2900,
+            5355
+          ],
+          [
+            2910,
+            5342
+          ],
+          [
+            2912,
+            5353
+          ],
+          [
+            2914,
+            5335
+          ],
+          [
+            2916,
+            5342
+          ],
+          [
+            2916,
+            5354
+          ],
+          [
+            2920,
+            5347
+          ],
+          [
+            2920,
+            5358
+          ],
+          [
+            2927,
+            5354
+          ],
+          [
+            2931,
+            5357
+          ],
+          [
+            2933,
+            5347
+          ],
+          [
+            2936,
+            5350
+          ],
+          [
+            2951,
+            5285
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Werewolf",
+      "tableNote": "Pins from the Werewolf page's God Wars Dungeon location line; no Slayer task page exists.",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "routesNote": "From Trollheim go down the mountain and north to the entrance; Ghommal's hilt teleports to the entrance itself."
+    },
+    {
+      "id": "canifis",
+      "name": "Canifis (werewolf citizens)",
+      "monsterKeys": [
+        "werewolf#alexis",
+        "werewolf#boris",
+        "werewolf#eduard",
+        "werewolf#galina",
+        "werewolf#georgy",
+        "werewolf#imre",
+        "werewolf#irina",
+        "werewolf#joseph",
+        "werewolf#ksenia",
+        "werewolf#lev",
+        "werewolf#liliya",
+        "werewolf#milla",
+        "werewolf#nikita",
+        "werewolf#nikolai",
+        "werewolf#sofiya",
+        "werewolf#svetlana",
+        "werewolf#vera",
+        "werewolf#yadviga",
+        "werewolf#yuri",
+        "werewolf#zoja"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3489,
+            3490
+          ],
+          [
+            3511,
+            3482
+          ],
+          [
+            3483,
+            3478
+          ],
+          [
+            3485,
+            3488
+          ],
+          [
+            3474,
+            3474
+          ],
+          [
+            3502,
+            3487
+          ],
+          [
+            3497,
+            3474
+          ],
+          [
+            3479,
+            3498
+          ],
+          [
+            3495,
+            3476
+          ],
+          [
+            3483,
+            3495
+          ],
+          [
+            3501,
+            3493
+          ],
+          [
+            3490,
+            3473
+          ],
+          [
+            3479,
+            3492
+          ],
+          [
+            3497,
+            3497
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Canifis",
+      "tableNote": "Canifis page: attacking a human citizen turns them into a level 88 werewolf. Pins are the plane-0 location lines of the citizens' own pages (Boris, Eduard, Georgy, Irina, Joseph, Lev, Milla, Nikita, Nikolai, Sofiya, Svetlana, Vera, Yadviga, Yuri); Galina, Ksenia and Liliya are upstairs (plane 1) and Alexis, Imre and Zoja pages have no location line.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Priest in Peril",
+          "questId": "PRIEST_IN_PERIL",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Canifis",
+      "routes": [
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Canifis",
+      "routesNote": "CKS lands just west of Canifis and the Salve Graveyard Teleport slightly west of the town."
+    }
+  ]
+}

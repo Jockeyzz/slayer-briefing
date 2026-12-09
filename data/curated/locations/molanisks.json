@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "taskId": 87,
+  "page": null,
+  "locations": [
+    {
+      "id": "dorgesh-kaan-south-dungeon",
+      "name": "Dorgesh-Kaan South Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2703,
+            5227
+          ],
+          [
+            2704,
+            5215
+          ],
+          [
+            2712,
+            5193
+          ],
+          [
+            2713,
+            5213
+          ],
+          [
+            2727,
+            5234
+          ],
+          [
+            2730,
+            5205
+          ],
+          [
+            2732,
+            5221
+          ],
+          [
+            2740,
+            5209
+          ],
+          [
+            2742,
+            5231
+          ],
+          [
+            2747,
+            5206
+          ]
+        ],
+        "amount": 10,
+        "multiCombat": "no",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Molanisk",
+      "tableNote": "Pins from the Molanisk page; amount and flags from the Slayer task/Molanisks table, whose row has no pins.",
+      "monsterKeys": [
+        "molanisk"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Death to the Dorgeshuun",
+          "questId": "DEATH_TO_THE_DORGESHUUN",
+          "state": "FINISHED"
+        },
+        {
+          "type": "item",
+          "name": "Slayer bell",
+          "itemIds": [
+            10952
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "item",
+          "name": "Light source (lit torch, candle, lantern, lit mining helmet, Kandarin headgear, bruma torch, abyssal lantern, Firemaking or max cape, Jar of Light)",
+          "itemIds": [
+            32,
+            33,
+            594,
+            4524,
+            4531,
+            4534,
+            4539,
+            4550,
+            4702,
+            5013,
+            9065,
+            9804,
+            9805,
+            13137,
+            13138,
+            13139,
+            13140,
+            13280,
+            13342,
+            20720,
+            26824,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            29777,
+            34030
+          ],
+          "quantity": 1
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_South_Dungeon",
+      "requirementsNote": "Entry needs Death to the Dorgeshuun; the dungeon is dark (Light source page lists it under 'Light source required'); molanisks 'must be lured off with a Slayer bell' (Molanisk page).",
+      "routes": [
+        {
+          "methodId": "fairy-ring-ajq",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dorgesh-Kaan_South_Dungeon"
+    }
+  ]
+}

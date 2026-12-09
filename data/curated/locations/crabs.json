@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "taskId": 125,
+  "page": null,
+  "locations": [
+    {
+      "id": "hosidius-southern-coast",
+      "name": "Hosidius southern coast (sand crabs)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1815,
+            3456
+          ],
+          [
+            1822,
+            3457
+          ],
+          [
+            1833,
+            3457
+          ],
+          [
+            1834,
+            3459
+          ],
+          [
+            1831,
+            3460
+          ],
+          [
+            1773,
+            3460
+          ],
+          [
+            1817,
+            3461
+          ],
+          [
+            1844,
+            3461
+          ],
+          [
+            1772,
+            3461
+          ],
+          [
+            1698,
+            3461
+          ],
+          [
+            1842,
+            3462
+          ],
+          [
+            1774,
+            3462
+          ],
+          [
+            1802,
+            3464
+          ],
+          [
+            1844,
+            3464
+          ],
+          [
+            1731,
+            3464
+          ],
+          [
+            1748,
+            3464
+          ],
+          [
+            1772,
+            3465
+          ],
+          [
+            1786,
+            3466
+          ],
+          [
+            1694,
+            3466
+          ],
+          [
+            1766,
+            3467
+          ],
+          [
+            1790,
+            3467
+          ],
+          [
+            1737,
+            3468
+          ],
+          [
+            1750,
+            3468
+          ],
+          [
+            1764,
+            3468
+          ],
+          [
+            1766,
+            3468
+          ],
+          [
+            1775,
+            3468
+          ],
+          [
+            1777,
+            3468
+          ],
+          [
+            1797,
+            3469
+          ],
+          [
+            1733,
+            3469
+          ],
+          [
+            1738,
+            3469
+          ],
+          [
+            1757,
+            3469
+          ],
+          [
+            1766,
+            3469
+          ],
+          [
+            1776,
+            3469
+          ],
+          [
+            1791,
+            3469
+          ],
+          [
+            1733,
+            3470
+          ],
+          [
+            1748,
+            3470
+          ],
+          [
+            1750,
+            3470
+          ],
+          [
+            1694,
+            3470
+          ],
+          [
+            1753,
+            3471
+          ],
+          [
+            1787,
+            3472
+          ],
+          [
+            1695,
+            3472
+          ],
+          [
+            1741,
+            3473
+          ],
+          [
+            1688,
+            3474
+          ],
+          [
+            1675,
+            3477
+          ],
+          [
+            1676,
+            3477
+          ],
+          [
+            1674,
+            3478
+          ],
+          [
+            1684,
+            3478
+          ],
+          [
+            1685,
+            3479
+          ],
+          [
+            1690,
+            3479
+          ],
+          [
+            1698,
+            3479
+          ],
+          [
+            1696,
+            3482
+          ],
+          [
+            1697,
+            3486
+          ],
+          [
+            1683,
+            3487
+          ],
+          [
+            1694,
+            3487
+          ],
+          [
+            1685,
+            3489
+          ],
+          [
+            1686,
+            3490
+          ]
+        ],
+        "amount": 56,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Sand_Crab",
+      "tableNote": "Pins of the Sand Crab page's 'Hosidius - southern coast' line; 'The dwarf multicannon cannot be used against them.'",
+      "monsterKeys": [
+        "sand-crab#active",
+        "sand-crab#hidden"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-glade",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-akr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Sand_Crab",
+      "routesNote": "Sand Crab page, Transportation: fairy ring AKR then run south-west; Xeric's talisman 'Xeric's Glade'. House teleport (Hosidius), Tithe Farm and minecart routes not curated."
+    },
+    {
+      "id": "north-of-rellekka",
+      "name": "North of Rellekka (rock crabs)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2694,
+            3724
+          ],
+          [
+            2700,
+            3718
+          ],
+          [
+            2701,
+            3728
+          ],
+          [
+            2702,
+            3720
+          ],
+          [
+            2703,
+            3716
+          ],
+          [
+            2704,
+            3727
+          ],
+          [
+            2705,
+            3725
+          ],
+          [
+            2708,
+            3719
+          ],
+          [
+            2711,
+            3715
+          ],
+          [
+            2712,
+            3719
+          ],
+          [
+            2712,
+            3725
+          ],
+          [
+            2715,
+            3729
+          ],
+          [
+            2716,
+            3721
+          ],
+          [
+            2719,
+            3719
+          ],
+          [
+            2663,
+            3716
+          ],
+          [
+            2666,
+            3715
+          ],
+          [
+            2667,
+            3727
+          ],
+          [
+            2669,
+            3718
+          ],
+          [
+            2670,
+            3727
+          ],
+          [
+            2671,
+            3724
+          ],
+          [
+            2672,
+            3732
+          ],
+          [
+            2673,
+            3716
+          ],
+          [
+            2675,
+            3729
+          ],
+          [
+            2676,
+            3713
+          ],
+          [
+            2677,
+            3717
+          ],
+          [
+            2677,
+            3721
+          ],
+          [
+            2677,
+            3733
+          ],
+          [
+            2678,
+            3729
+          ],
+          [
+            2681,
+            3727
+          ],
+          [
+            2681,
+            3733
+          ],
+          [
+            2683,
+            3716
+          ],
+          [
+            2684,
+            3720
+          ],
+          [
+            2686,
+            3713
+          ],
+          [
+            2687,
+            3724
+          ]
+        ],
+        "amount": 34,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Rock_Crab",
+      "tableNote": "Pins of the Rock Crab page's 'North of Rellekka' line.",
+      "monsterKeys": [
+        "rock-crab#active",
+        "rock-crab#hidden"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-dks",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fairy_ring",
+      "routesNote": "Fairy ring code table, DKS: 'Keldagrim entrance, Brine Rat Cavern, Rock crabs, Rellekka west.' The Rellekka page's other teleports (sea boots, lyre, house) are not curated."
+    },
+    {
+      "id": "fossil-island-mushroom-forest",
+      "name": "Fossil Island, Mushroom Forest (ammonite crabs)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3800,
+            3752
+          ],
+          [
+            3802,
+            3756
+          ],
+          [
+            3806,
+            3755
+          ],
+          [
+            3817,
+            3760
+          ],
+          [
+            3656,
+            3878
+          ],
+          [
+            3657,
+            3872
+          ],
+          [
+            3658,
+            3875
+          ],
+          [
+            3707,
+            3898
+          ],
+          [
+            3714,
+            3881
+          ],
+          [
+            3714,
+            3887
+          ],
+          [
+            3714,
+            3898
+          ],
+          [
+            3715,
+            3845
+          ],
+          [
+            3715,
+            3870
+          ],
+          [
+            3716,
+            3849
+          ],
+          [
+            3716,
+            3862
+          ],
+          [
+            3718,
+            3843
+          ],
+          [
+            3718,
+            3878
+          ],
+          [
+            3718,
+            3892
+          ],
+          [
+            3720,
+            3868
+          ],
+          [
+            3722,
+            3845
+          ],
+          [
+            3723,
+            3897
+          ],
+          [
+            3726,
+            3889
+          ],
+          [
+            3731,
+            3844
+          ],
+          [
+            3732,
+            3848
+          ],
+          [
+            3735,
+            3888
+          ],
+          [
+            3736,
+            3845
+          ],
+          [
+            3746,
+            3848
+          ],
+          [
+            3751,
+            3853
+          ]
+        ],
+        "amount": 28,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Ammonite_Crab",
+      "tableNote": "Pins of the Ammonite Crab page's 'Mushroom Forest' line (it repeats the four Fossil Island Volcano pins); ammonite crabs are cannon-immune.",
+      "monsterKeys": [
+        "ammonite-crab"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Bone Voyage",
+          "questId": "BONE_VOYAGE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Crabs",
+      "requirementsNote": "Task page: ammonite crabs on Fossil Island 'Requires completion of Bone Voyage'.",
+      "routes": [
+        {
+          "methodId": "digsite-pendant-fossil-island",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Fossil_Island",
+      "routesNote": "Digsite pendant to the House on the Hill (first floor)."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taskId": 131,
+  "page": "Slayer task/Venators",
+  "locations": [
+    {
+      "id": "apsul-hunting-ground",
+      "row": "[[Apsul Hunting Ground]]",
+      "name": "Apsul Hunting Ground",
+      "monsterKeys": [
+        "venator#1",
+        "venator#2",
+        "venator#3",
+        "venator#4",
+        "venator#5"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Blood Moon Rises",
+          "questId": "THE_BLOOD_MOON_RISES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "requirementsNote": "'The quest The Blood Moon Rises unlocks access to Vampyrium.' Deaths in Vampyrium are unsafe.",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-castle-drakan",
+          "path": [
+            "castle-drakan-vampyrium-portal"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "routesNote": "Drakan's medallion to Castle Drakan, then the portal to Vampyrium (lands in the Vampyrium castle courtyard; no map point). The Aranei scout fast travel and Agility shortcut are not curated."
+    },
+    {
+      "id": "virer-hunting-ground",
+      "row": "[[Virer Hunting Ground]]",
+      "name": "Virer Hunting Ground",
+      "rowNote": "Task page: one of the 12 venators is on a hill and can only be attacked with ranged.",
+      "monsterKeys": [
+        "venator#1",
+        "venator#2",
+        "venator#3",
+        "venator#4",
+        "venator#5"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Blood Moon Rises",
+          "questId": "THE_BLOOD_MOON_RISES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "requirementsNote": "'The quest The Blood Moon Rises unlocks access to Vampyrium.' Deaths in Vampyrium are unsafe.",
+      "routes": [
+        {
+          "methodId": "drakans-medallion-castle-drakan",
+          "path": [
+            "castle-drakan-vampyrium-portal"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Vampyrium",
+      "routesNote": "Drakan's medallion to Castle Drakan, then the portal to Vampyrium (lands in the Vampyrium castle courtyard; no map point). The Aranei scout fast travel and Agility shortcut are not curated."
+    }
+  ]
+}

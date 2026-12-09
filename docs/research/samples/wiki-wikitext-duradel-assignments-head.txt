@@ -1,0 +1,58 @@
+<!-- Unlock Requirement sort value is in the format {slayer req}{combat req}
+So an Aberrant Spectre has a sort value of 6065 because it has a 60 Slayer req and a 65 combat req.
+A Crocodile only has a combat req of 50, so its sort value is 50
+Lizards have a slayer req of 22 with no combat req, so their sort value is 2200, with the 0s at the end to make sure it sorts correctly-->
+{| class="wikitable sortable lighttable qc-active"
+!Monster
+!Amount
+![[Slayer Rewards#Extend|Extended amt.]]
+!Unlock requirement
+!class="unsortable"|Alternative(s)
+![[Task weight|Weight]]
+|-
+|[[Slayer task/Aberrant spectres|Aberrant Spectres]]
+|130-200
+|200-250
+|data-sort-value="6065"|{{SCP|Slayer|60}}, {{SCP|Combat|65}}, completion of [[Priest in Peril]]
+|[[Deviant spectre]]
+|{{+=|weight|7|echo=2}}
+|-
+|[[Slayer task/Abyssal demons|Abyssal Demons]]
+|130-200
+|200-250
+|data-sort-value="8585"|{{SCP|Slayer|85}}, {{SCP|Combat|85}}, completion of [[Priest in Peril]] or [[Fairytale II - Cure a Queen]] {{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1122846921331224576|date=29 April 2019|archiveurl=https://reldo.runescape.wiki/i/108660|archivedate=4 March 2023|quote=(...) Abyssal demons will accept Fairy Tale II for abyss access.}}
+|[[Abyssal Sire]], [[Reanimated abyssal]]
+|{{+=|weight|12|echo=2}}
+|-
+|[[Slayer task/Ankou|Ankou]]
+|50-80
+|91-150
+|data-sort-value="40"|{{SCP|Combat|40}}
+|[[Dark Ankou]]
+|{{+=|weight|5|echo=2}}
+|-
+|[[Slayer task/Aquanites|Aquanites]]
+|30-50
+|150-200
+|data-sort-value="7873"|{{SCP|Slayer|78}}, {{SCP|Sailing|73}}, Unlocked the ''Lured In'' ability via spending 80 [[Slayer reward points]]
+|{{NA|None}}
+|{{+=|weight|5|echo=2}}
+|-
+|[[Slayer task/Araxytes|Araxytes]]
+|data-sort-value="60"|60-80
+|200-250
+|data-sort-value="9200"|{{SCP|Slayer|92}}, Completion of [[Priest in Peril]]
+|[[Araxxor]]
+|{{+=|weight|10|echo=2}}
+|-
+|[[Slayer task/Aviansie|Aviansie]]
+|120-200
+|200-250
+|data-sort-value="0"|Unlocked the ''Watch the birdie'' ability via spending 80 [[Slayer reward points]]
+|[[Kree'arra]], [[Flight Kilisa]], [[Flockleader Geerin]], [[Wingman Skree]], [[Reanimated aviansie]]
+|{{+=|weight|8|echo=2}}
+|-
+|[[Slayer task/Basilisks|Basilisks]]
+|130-200
+|200-250
+|da

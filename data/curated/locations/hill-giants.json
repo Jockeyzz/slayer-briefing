@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "taskId": 14,
+  "page": "Slayer task/Hill giants",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "hill-giant",
+        "cyclops-catacombs-of-kourend#level-56",
+        "cyclops-catacombs-of-kourend#level-76"
+      ],
+      "rowNote": "Amount cell: '13 (Hill Giant), 6 (Cyclops)'. 'hill-giant' is the Catacombs version (Hill Giant page, id 7261).",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "edgeville-dungeon",
+      "row": "[[Edgeville Dungeon]]",
+      "name": "Edgeville Dungeon",
+      "monsterKeys": [
+        "hill-giant#1",
+        "hill-giant#2",
+        "hill-giant#3",
+        "hill-giant#4",
+        "hill-giant#5",
+        "hill-giant#6"
+      ],
+      "routes": [
+        {
+          "methodId": "giantsoul-amulet-obors-lair",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "paddewwa-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "edgeville-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Edgeville_Dungeon",
+      "routesNote": "Paddewwa Teleport lands inside the dungeon (Edgeville Dungeon page); the amulet of glory to Edgeville is from the Edgeville page, then the trapdoor south of the bank. The giantsoul amulet (named on the dungeon page) lands at Obor's lair, inside the hill giant area."
+    },
+    {
+      "id": "giant-pit",
+      "row": "[[Giant Pit]] (South of [[Chasm of Fire]])",
+      "name": "Giant Pit",
+      "monsterKeys": [
+        "hill-giant#1",
+        "hill-giant#2",
+        "hill-giant#3",
+        "hill-giant#4",
+        "hill-giant#5",
+        "hill-giant#6"
+      ],
+      "routes": [
+        {
+          "methodId": "fairy-ring-djr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Hill_giants",
+      "routesNote": "The Giant Pit page lists no teleport; the task page row notes 'South of Fairy Ring code DJR'."
+    },
+    {
+      "id": "lava-maze",
+      "row": "[[Lava Maze]]",
+      "name": "Lava Maze (Wilderness)",
+      "monsterKeys": [
+        "hill-giant#1",
+        "hill-giant#2",
+        "hill-giant#3",
+        "hill-giant#4",
+        "hill-giant#5",
+        "hill-giant#6"
+      ],
+      "monsterKeysNote": "Hill Giant page: the Lava Maze line is the standard hill giant (versions 1-6).",
+      "wilderness": true,
+      "wildernessNote": "Lava Maze page: 'located deep in the Wilderness, around level 40-45'.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-35",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "Lava Maze page: the burning amulet teleports 'directly to the maze's entrance on the west side'; Ghorrock Teleport (the tablet goes to the same plateau) and the level 44 obelisk also reach the west side; the level 35 obelisk and the Revenant cave teleport land near the south-east side. Webs in the maze need a slash weapon or knife."
+    },
+    {
+      "id": "bone-yard-hunter-area",
+      "row": "[[Bone Yard Hunter area]]",
+      "name": "Bone Yard Hunter area (Wilderness)",
+      "monsterKeys": [
+        "hill-giant#1",
+        "hill-giant#2",
+        "hill-giant#3",
+        "hill-giant#4",
+        "hill-giant#5",
+        "hill-giant#6"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Bone Yard Hunter area page: level 20 Wilderness (Krystilia's task list: ~20).",
+      "routes": [
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Bone_Yard_Hunter_area",
+      "routesNote": "Bone Yard Hunter area page: burning amulet to the Chaos Temple and run north-east; level 19 obelisk; Carrallanger Teleport (or tablet) and run east; games necklace to the Corporeal Beast lair and run east."
+    },
+    {
+      "id": "deep-wilderness-dungeon",
+      "row": "[[Deep Wilderness Dungeon]]",
+      "name": "Deep Wilderness Dungeon",
+      "monsterKeys": [
+        "hill-giant#1",
+        "hill-giant#2",
+        "hill-giant#3",
+        "hill-giant#4",
+        "hill-giant#5",
+        "hill-giant#6"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Deep Wilderness Dungeon page: 'It is entirely single-way combat and covers level 49 to 56 Wilderness.'",
+      "routes": [
+        {
+          "methodId": "ice-plateau-teleport",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [
+            "deep-wilderness-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Deep_Wilderness_Dungeon",
+      "routesNote": "Deep Wilderness Dungeon page: Ice Plateau Teleport and run east (~90 tiles); the Edgeville/Ardougne lever and run west past the Mage Arena (needs a knife or slash weapon for the web at the Deserted Keep); or the level 44 obelisk, north to the gate in the Wilderness fence, then east."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon",
+      "monsterKeys": [
+        "hill-giant#1",
+        "hill-giant#2",
+        "hill-giant#3",
+        "hill-giant#4",
+        "hill-giant#5",
+        "hill-giant#6"
+      ],
+      "requirementsNote": "Taverley Dungeon page: hill giants are in the first half (no dusty key or Agility shortcut needed).",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "skills-necklace-crafting-guild",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "ardougne-zoo",
+      "row": "[[Ardougne Zoo]]",
+      "name": "Ardougne Zoo (cyclops)",
+      "monsterKeys": [
+        "cyclops-ardougne-zoo"
+      ],
+      "rowNote": "Task page row note: 'In an enclosure.'",
+      "routes": [
+        {
+          "methodId": "ardougne-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ardougne-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-djp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-east-ardougne",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ardougne_Zoo"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taskId": 53,
+  "page": "Slayer task/Kalphites",
+  "locations": [
+    {
+      "id": "kalphite-lair",
+      "row": "[[Kalphite Lair]]",
+      "name": "Kalphite Lair",
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Rope",
+              "itemIds": [
+                954
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "DESERT",
+              "tier": "HARD"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Kalphite_Lair",
+      "requirementsNote": "The main entrance requires one rope each visit unless the Hard Desert Diary is done.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-biq",
+          "path": [
+            "kalphite-lair-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Kalphite_Lair",
+      "monsterKeys": [
+        "kalphite-worker",
+        "kalphite-soldier#kalphite-lair",
+        "kalphite-guardian#lower-level",
+        "kalphite-guardian#upper-level"
+      ],
+      "konarAreaId": 11
+    },
+    {
+      "id": "kalphite-cave",
+      "row": "[[Kalphite Cave]]",
+      "name": "Kalphite Cave",
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "fairy-ring-biq",
+          "path": [
+            "kalphite-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Kalphite_Cave",
+      "monsterKeys": [
+        "kalphite-soldier#kalphite-cave-task-only",
+        "kalphite-worker"
+      ],
+      "konarAreaId": 12
+    }
+  ]
+}

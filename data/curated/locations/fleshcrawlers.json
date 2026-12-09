@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "taskId": 77,
+  "page": null,
+  "locations": [
+    {
+      "id": "stronghold-of-security-catacomb-of-famine",
+      "name": "Stronghold of Security: Catacomb of Famine (level 2)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1892,
+            5139
+          ],
+          [
+            1893,
+            5143
+          ],
+          [
+            1895,
+            5146
+          ],
+          [
+            1896,
+            5139
+          ],
+          [
+            1898,
+            5143
+          ],
+          [
+            1898,
+            5145
+          ],
+          [
+            1907,
+            5106
+          ],
+          [
+            1907,
+            5109
+          ],
+          [
+            1909,
+            5103
+          ],
+          [
+            1910,
+            5106
+          ],
+          [
+            1910,
+            5109
+          ],
+          [
+            1912,
+            5105
+          ],
+          [
+            1912,
+            5108
+          ],
+          [
+            1917,
+            5141
+          ],
+          [
+            1925,
+            5141
+          ],
+          [
+            1936,
+            5135
+          ],
+          [
+            1941,
+            5097
+          ],
+          [
+            1942,
+            5091
+          ],
+          [
+            1944,
+            5090
+          ],
+          [
+            1944,
+            5135
+          ],
+          [
+            1945,
+            5094
+          ],
+          [
+            1946,
+            5096
+          ],
+          [
+            1947,
+            5090
+          ],
+          [
+            1948,
+            5093
+          ],
+          [
+            1949,
+            5097
+          ],
+          [
+            1949,
+            5137
+          ]
+        ],
+        "amount": 26,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Flesh_Crawler",
+      "tableNote": "Pins from the Flesh Crawler page's location lines; amount from the Stronghold of Security page monster table (spawns=26).",
+      "monsterKeys": [
+        "flesh-crawler#level-28",
+        "flesh-crawler#level-35",
+        "flesh-crawler#level-41"
+      ],
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village",
+      "routesNote": "Skull sceptre lands at the Stronghold entrance; glory lands in Edgeville just north. Pass the Vault of War to reach level 2."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taskId": 41,
+  "page": "Slayer task/Aberrant spectres",
+  "locations": [
+    {
+      "id": "slayer-tower-floor-1",
+      "row": "[[Slayer Tower]] ({{FloorNumber|uk=1}})",
+      "name": "Slayer Tower, first floor",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "monsterKeys": [
+        "aberrant-spectre"
+      ],
+      "konarAreaId": 9
+    },
+    {
+      "id": "stronghold-slayer-cave",
+      "row": "[[Stronghold Slayer Cave]]",
+      "name": "Stronghold Slayer Cave",
+      "routes": [
+        {
+          "methodId": "slayer-ring-stronghold-slayer-cave",
+          "path": [
+            "stronghold-slayer-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stronghold_Slayer_Cave",
+      "monsterKeys": [
+        "aberrant-spectre"
+      ],
+      "konarAreaId": 2
+    },
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "deviant-spectre"
+      ],
+      "konarAreaId": 1
+    }
+  ]
+}

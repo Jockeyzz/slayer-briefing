@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 26,
+  "page": null,
+  "locations": [
+    {
+      "id": "ghorrock-dungeon-muspah-lair",
+      "name": "Ghorrock Dungeon (Phantom Muspah's lair)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2909,
+            10317
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Phantom_Muspah",
+      "tableNote": "Pin from the boss page's location table (2909,10317, plane 0): the lair is entered from a crevice in the south-west of Ghorrock Dungeon.",
+      "monsterKeys": [
+        "phantom-muspah#melee",
+        "phantom-muspah#post-shield",
+        "phantom-muspah#ranged",
+        "phantom-muspah#shielded",
+        "phantom-muspah#teleporting"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Secrets of the North",
+          "questId": "SECRETS_OF_THE_NORTH",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Phantom_Muspah/Strategies",
+      "routes": [
+        {
+          "methodId": "ring-of-shadows-ghorrock-dungeon",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "icy-basalt-weiss",
+          "path": [
+            "weiss-salt-mine-entrance"
+          ],
+          "then": "enter",
+          "transitions": 3
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Phantom_Muspah/Strategies",
+      "routesNote": "Icy basalt: through the gap in the fence, down the staircase in Snowflake and My Arm's hut into the Salt Mine, into Ghorrock Dungeon, then south to the crevice."
+    }
+  ]
+}

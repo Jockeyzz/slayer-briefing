@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 30,
+  "page": null,
+  "locations": [
+    {
+      "id": "the-scar",
+      "name": "The Scar",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2081,
+            6372
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/The_Leviathan",
+      "tableNote": "Pin from the boss page's location table (2081,6372, plane 0).",
+      "monsterKeys": [
+        "the-leviathan#post-quest",
+        "the-leviathan#awakened"
+      ],
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Desert Treasure II - The Fallen Empire",
+          "questId": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/The_Leviathan/Strategies",
+      "routes": [
+        {
+          "methodId": "ring-of-shadows-the-scar",
+          "path": [],
+          "then": "walk",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-the-eye-temple-of-the-eye",
+          "path": [
+            "temple-of-the-eye-catalytic-guardian"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/The_Leviathan/Strategies",
+      "routesNote": "From the Abyssal Rift go east to Wizard Persten's camp and take the rowboat to the Leviathan's island (The Leviathan page). From the Temple of the Eye, the Catalytic Guardian travels to the Scar."
+    }
+  ]
+}

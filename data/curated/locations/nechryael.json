@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "taskId": 52,
+  "page": "Slayer task/Nechryael",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "greater-nechryael#regular"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "slayer-tower-floor-2",
+      "row": "[[Slayer Tower]] (top floor)",
+      "name": "Slayer Tower, top floor",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "monsterKeys": [
+        "nechryael#normal"
+      ],
+      "konarAreaId": 9
+    },
+    {
+      "id": "slayer-tower-basement",
+      "name": "Slayer Tower basement",
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "routesNote": "The basement ladder is on the ground floor near the entrance.",
+      "row": "[[Slayer Tower]] (basement)",
+      "monsterKeys": [
+        "nechryael#slayer-tower-basement"
+      ]
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "monsterKeys": [
+        "greater-nechryael#wilderness-slayer-cave"
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave to the level 18 entrance."
+    },
+    {
+      "id": "iorwerth-dungeon",
+      "row": "[[Iorwerth Dungeon]]",
+      "name": "Iorwerth Dungeon",
+      "konarAreaId": 42,
+      "monsterKeys": [
+        "greater-nechryael#regular"
+      ],
+      "monsterKeysNote": "Greater Nechryael page: the Iorwerth Dungeon location line has dropversion Regular.",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Song of the Elves",
+          "questId": "SONG_OF_THE_ELVES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "requirementsNote": "'Players have access to the dungeon after the completion of Song of the Elves quest'.",
+      "routes": [
+        {
+          "methodId": "teleport-crystal-prifddinas",
+          "path": [
+            "iorwerth-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Iorwerth_Dungeon",
+      "routesNote": "The dungeon entrance is in Prifddinas' Iorwerth district (south-west of the city); the task page note: 'Quickly accessed with a teleport crystal'."
+    },
+    {
+      "id": "charred-dungeon",
+      "row": "[[Charred Dungeon]]",
+      "name": "Charred Dungeon",
+      "monsterKeys": [
+        "nechryael#normal"
+      ],
+      "monsterKeysNote": "Nechryael page lists the Charred Dungeon without a version; its two versions are Normal and Slayer Tower basement (the latter only in the basement).",
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 60,
+          "boostable": false
+        },
+        {
+          "type": "unknown",
+          "note": "Charred Island can only be reached by sailing a player-owned boat there (or Teleport to Boat with a docked boat); a rope is needed on the dark hole the first time (one spawns on the island)."
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Charred_Dungeon",
+      "requirementsNote": "Charred Island 'requires level 60 Sailing' to dock, unboosted (Charred Island page); task page row: 'Requires level 60 Sailing to access.'",
+      "routes": [
+        {
+          "methodId": "necklace-of-passage-wyrmscraig",
+          "path": [
+            "charred-island-mooring",
+            "charred-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_task/Nechryael",
+      "routesNote": "Slayer task/Nechryael: the Charred Dungeon 'is very close to Wyrmscraig, allowing for reasonably quick access with a necklace of passage should the player not have a boat docked at Charred Island'. The sail from Wyrmscraig to Charred Island has no wiki coordinates, so this route is not timed against others. Sailing from Red Rock / the Void Knights' Outpost and Teleport to Boat cannot be expressed as routes."
+    }
+  ]
+}

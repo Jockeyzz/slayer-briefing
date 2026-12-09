@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "taskId": 100,
+  "page": null,
+  "locations": [
+    {
+      "id": "rogues-castle",
+      "name": "Rogues' Castle (Wilderness, ground floor)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3276,
+            3930
+          ],
+          [
+            3276,
+            3933
+          ],
+          [
+            3276,
+            3939
+          ],
+          [
+            3278,
+            3927
+          ],
+          [
+            3279,
+            3941
+          ],
+          [
+            3281,
+            3934
+          ],
+          [
+            3282,
+            3931
+          ],
+          [
+            3284,
+            3929
+          ],
+          [
+            3284,
+            3946
+          ],
+          [
+            3285,
+            3933
+          ],
+          [
+            3285,
+            3939
+          ],
+          [
+            3285,
+            3943
+          ],
+          [
+            3286,
+            3927
+          ],
+          [
+            3287,
+            3930
+          ],
+          [
+            3287,
+            3933
+          ],
+          [
+            3288,
+            3946
+          ],
+          [
+            3290,
+            3938
+          ],
+          [
+            3291,
+            3932
+          ],
+          [
+            3292,
+            3924
+          ],
+          [
+            3296,
+            3939
+          ],
+          [
+            3297,
+            3942
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Rogue",
+      "monsterKeys": [
+        "rogue#level-15",
+        "rogue#level-135"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Rogues' Castle page: 'located in levels 52-56 of the Wilderness', multicombat.",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Obelisk",
+      "routesNote": "The Rogues' Castle page names no teleport; the Wilderness Obelisk page gives Annakarl Teleport as the nearest teleport to the level 50 obelisk 'Near the Rogues' Castle'. Annakarl lands at the Demonic Ruins (level 47)."
+    }
+  ]
+}

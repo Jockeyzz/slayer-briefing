@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 20,
+  "page": null,
+  "locations": [
+    {
+      "id": "cerberus-lair",
+      "name": "Cerberus' Lair (Taverley Dungeon)",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1238,
+            1250
+          ],
+          [
+            1366,
+            1250
+          ],
+          [
+            1302,
+            1314
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Cerberus",
+      "tableNote": "Pins: the three Cerberus rooms from the boss page's location table (LocLine, mapID 10030, plane 0). Amount left unknown: the page says Cerberus can be found in 3 rooms, not how many spawn.",
+      "monsterKeys": [
+        "cerberus"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dusty key",
+              "itemIds": [
+                1590
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 70,
+              "boostable": true
+            },
+            {
+              "type": "item",
+              "name": "Key master teleport",
+              "itemIds": [
+                13249
+              ],
+              "quantity": 1
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "routes": [
+        {
+          "methodId": "key-master-teleport",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Cerberus/Strategies",
+      "requirementsNote": "The hellhound half of Taverley Dungeon needs a dusty key or 70 Agility for the obstacle pipe (80 for the floor spikes); Cerberus/Strategies says both shortcuts can be boosted. A key master teleport skips the dungeon. The Key Master only lets players on a hellhound or Cerberus task fight it (Cerberus' Lair page).",
+      "routesNote": "Key master teleport lands next to the Key Master (Key master teleport page map 1310,1250). From Falador, run west to the Taverley Dungeon entrance, then to the hellhound area and crawl into the lair."
+    }
+  ]
+}

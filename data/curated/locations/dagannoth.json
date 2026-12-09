@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "taskId": 35,
+  "page": "Slayer task/Dagannoth",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "dagannoth#level-74-2",
+        "dagannoth#level-92-2"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "lighthouse-dungeon",
+      "row": "[[Lighthouse Dungeon]]",
+      "name": "Lighthouse Dungeon",
+      "monsterKeys": [
+        "dagannoth#level-74-1",
+        "dagannoth#level-92-1"
+      ],
+      "monsterKeysNote": "Dagannoth page: versions 'Level 74 (2)'/'Level 92 (2)' are the Catacombs ones, so the numbered '(1)' versions are listed for this location.",
+      "konarAreaId": 14,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Horror from the Deep",
+          "questId": "HORROR_FROM_THE_DEEP",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Lighthouse",
+      "requirementsNote": "Infobox requirement Horror from the Deep; 'After the quest, the dungeon is crawling with many dagannoth.'",
+      "routes": [
+        {
+          "methodId": "fairy-ring-alp",
+          "path": [
+            "lighthouse"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "games-necklace-barbarian-outpost",
+          "path": [
+            "lighthouse"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lighthouse",
+      "routesNote": "Fairy ring ALP is on the Lighthouse island; from the Barbarian Outpost jump the basalt rocks north (can fail). Inside: ladder to the basement, the wall to the foyer, ladder down to the dungeon."
+    },
+    {
+      "id": "waterbirth-island-dungeon",
+      "row": "[[Waterbirth Island Dungeon]]",
+      "name": "Waterbirth Island Dungeon",
+      "monsterKeys": [
+        "dagannoth-waterbirth-island#level-88",
+        "dagannoth-waterbirth-island#level-90",
+        "dagannoth-spawn",
+        "dagannoth-fledgeling"
+      ],
+      "monsterKeysNote": "Waterbirth Island Dungeon page: sublevel 1 has level 90 dagannoth with their spawn and fledglings; the south path has level 88 (ranged) dagannoth.",
+      "konarAreaId": 15,
+      "flags": {
+        "safespot": {
+          "value": "yes",
+          "source": "https://oldschool.runescape.wiki/w/Waterbirth_Island_Dungeon",
+          "quote": "they can be safely ranged across the skeleton just north-east of the entry stairs"
+        }
+      },
+      "routes": [
+        {
+          "methodId": "waterbirth-teleport",
+          "path": [
+            "waterbirth-island-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "waterbirth-teleport-tablet",
+          "path": [
+            "waterbirth-island-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Waterbirth_Island",
+      "routesNote": "The main entrance is on the western side of the island. Jarvald's boat from Rellekka is not curated."
+    },
+    {
+      "id": "jormungands-prison",
+      "row": "[[Jormungand's Prison]]",
+      "name": "Jormungand's Prison",
+      "monsterKeys": [
+        "dagannoth#level-74-1",
+        "dagannoth#level-92-1"
+      ],
+      "monsterKeysNote": "Dagannoth page: versions 'Level 74 (2)'/'Level 92 (2)' are the Catacombs ones, so the numbered '(1)' versions are listed for this location.",
+      "konarAreaId": 43,
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "The Fremennik Exiles",
+          "questId": "THE_FREMENNIK_EXILES",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Slayer_task/Dagannoth",
+      "requirementsNote": "'Only accessible after completing The Fremennik Exiles.'",
+      "routes": [
+        {
+          "methodId": "fremennik-sea-boots-4-rellekka",
+          "path": [
+            "haskell-rellekka"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "rellekka-teleport-tablet",
+          "path": [
+            "haskell-rellekka"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Jormungand%27s_Prison",
+      "routesNote": "Talk to Haskell on the western-most dock of Rellekka to sail to the Island of Stone, then enter the prison at the centre of the island (transitions: boat + entrance)."
+    }
+  ]
+}

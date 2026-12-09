@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "taskId": 42,
+  "page": "Slayer task/Abyssal demons",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "abyssal-demon#catacombs-of-kourend"
+      ],
+      "goodForBursting": "yes",
+      "burstingNote": "Multi-combat area allows for barraging in primary rooms",
+      "konarAreaId": 1
+    },
+    {
+      "id": "slayer-tower-basement",
+      "name": "Slayer Tower basement",
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "routesNote": "The basement ladder is on the ground floor near the entrance.",
+      "row": "[[Slayer Tower]] (Basement)",
+      "monsterKeys": [
+        "abyssal-demon#standard"
+      ]
+    },
+    {
+      "id": "slayer-tower-floor-2",
+      "row": "[[Slayer Tower]] ({{FloorNumber|uk=2}})",
+      "name": "Slayer Tower, top floor",
+      "routes": [
+        {
+          "methodId": "slayer-ring-slayer-tower",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-cks",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        },
+        {
+          "methodId": "salve-graveyard-teleport",
+          "path": [
+            "slayer-tower-entrance"
+          ],
+          "then": "walk",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Slayer_Tower",
+      "monsterKeys": [
+        "abyssal-demon#standard"
+      ],
+      "konarAreaId": 9
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "taskOnly": true,
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "monsterKeys": [
+        "abyssal-demon#wilderness-slayer-cave"
+      ],
+      "wildernessNote": "Level 29-32 Wilderness and task only",
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave to the level 18 entrance."
+    },
+    {
+      "id": "abyssal-area",
+      "row": "[[Abyssal Area]]",
+      "name": "Abyssal Area (the Abyss)",
+      "monsterKeys": [
+        "abyssal-demon#standard"
+      ],
+      "monsterKeysNote": "Task page monster variants: the standard abyssal demons are in the Abyssal Area.",
+      "konarAreaId": 38,
+      "routes": [
+        {
+          "methodId": "fairy-ring-alr",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Abyssal_Area",
+      "routesNote": "Fairy ring ALR, the only fairy ring, in the south-east corner. The Mage of Zamorak teleport leads to the runecrafting part of the Abyss, which has no abyssal demons."
+    }
+  ]
+}

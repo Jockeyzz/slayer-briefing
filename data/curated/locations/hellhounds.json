@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "taskId": 31,
+  "page": "Slayer task/Hellhounds",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "konarAreaId": 1
+    },
+    {
+      "id": "stronghold-slayer-cave",
+      "row": "[[Stronghold Slayer Dungeon]]",
+      "name": "Stronghold Slayer Cave",
+      "routes": [
+        {
+          "methodId": "slayer-ring-stronghold-slayer-cave",
+          "path": [
+            "stronghold-slayer-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stronghold_Slayer_Cave",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "konarAreaId": 2
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "Wilderness (Level 18-22), [[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "wildernessNote": "Level 18-22 Wilderness (task page row); the cave page gives 21-24",
+      "monsterKeys": [
+        "hellhound#level-136"
+      ],
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance",
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "wilderness-crabs-teleport",
+          "path": [
+            "wilderness-slayer-cave-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave, the Graveyard of Shadows (Carrallanger) or the level 19 obelisk, north from the Chaos Temple (burning amulet), or east from the Corporeal Beast's lair (games necklace) to the level 18 entrance; the Wilderness crabs teleport lands in level 33 and runs west to the level 29 entrance. The Hunter cape route is not modelled."
+    },
+    {
+      "id": "wilderness-resource-area",
+      "row": "Wilderness (Level 49-55), near the [[Resource Area]]",
+      "name": "Wilderness, outside the Resource Area",
+      "wilderness": true,
+      "wildernessNote": "Level 49-55 Wilderness (task page row)",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "routes": [
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ice-plateau-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Resource_Area",
+      "routesNote": "Resource Area: lever in Ardougne or Edgeville to the Deserted Keep, run north, slash the web, then east; level 50 obelisk, run west; or Ice Plateau / Ghorrock Teleport to the Frozen Waste Plateau and run east."
+    },
+    {
+      "id": "taverley-dungeon",
+      "row": "[[Taverley Dungeon]]",
+      "name": "Taverley Dungeon (behind the dusty key gate)",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "konarAreaId": 6,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Dusty key",
+              "itemIds": [
+                1590
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "skill",
+              "skill": "AGILITY",
+              "level": 70,
+              "boostable": true
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon",
+      "requirementsNote": "Taverley Dungeon: the second half (hellhounds, black demons) 'requires a dusty key, or at least 70 Agility to use the obstacle pipe'.",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "karuulm-slayer-dungeon",
+      "row": "[[Karuulm Slayer Dungeon]]",
+      "name": "Karuulm Slayer Dungeon",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "konarAreaId": 3,
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "battlefront-teleport",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routesNote": "Rada's blessing 3/4 teleports straight to the dungeon; fairy ring CIR is a short walk south of the mountain; the Battlefront Teleport lands just south-east of it."
+    },
+    {
+      "id": "god-wars-dungeon",
+      "row": "[[God Wars Dungeon]]",
+      "name": "God Wars Dungeon",
+      "monsterKeys": [
+        "hellhound#level-127"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "quest",
+              "quest": "Troll Stronghold",
+              "questId": "TROLL_STRONGHOLD",
+              "state": "FINISHED"
+            },
+            {
+              "type": "unknown",
+              "note": "Partial completion of Troll Stronghold (defeating Dad), or the easy Combat Achievements for the Ghommal's hilt 1 teleport."
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon",
+      "requirementsNote": "A rope is needed to enter the dungeon the first time. Hellhounds are Zamorak followers; the task page recommends god-aligned items.",
+      "routes": [
+        {
+          "methodId": "trollheim-teleport",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "trollheim-teleport-tablet",
+          "path": [
+            "god-wars-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ghommals-hilt-god-wars-dungeon",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/God_Wars_Dungeon"
+    },
+    {
+      "id": "charred-dungeon",
+      "row": "[[Charred Dungeon]]",
+      "name": "Charred Dungeon (Charred Island)",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 60,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Charred_Island",
+      "requirementsNote": "Charred Island: 'Docking here requires level 60 Sailing, unboosted' and 'The island can only be reached using Sailing.' A rope is needed on the dark hole the first time (as in black-dragons.json).",
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Charred_Dungeon",
+      "routesNote": "Reached only by the player's own ship; sailing routes cannot be expressed as routes."
+    },
+    {
+      "id": "buccaneers-laboratory",
+      "row": "[[Buccaneers' Laboratory]]",
+      "name": "Buccaneers' Laboratory (Buccaneers' Haven)",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "requirements": [
+        {
+          "type": "skill",
+          "skill": "SAILING",
+          "level": 76,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Buccaneers%27_Haven",
+      "requirementsNote": "Buccaneers' Haven 'requires 76 Sailing (not boostable) to moor on'. Once its rowboat amenity is built, a rowboat on the south coast of Pirates' Cove also reaches the island (needs an earlier Lunar Diplomacy visit).",
+      "routes": [],
+      "routesSource": "https://oldschool.runescape.wiki/w/Buccaneers%27_Haven",
+      "routesNote": "Reached by the player's own ship, or the player-built rowboat from Pirates' Cove; neither can be expressed as a route."
+    },
+    {
+      "id": "witchaven-dungeon",
+      "row": "[[Witchaven Dungeon]]",
+      "name": "Witchaven Dungeon",
+      "monsterKeys": [
+        "hellhound#level-122"
+      ],
+      "konarAreaId": 7,
+      "requirementsNote": "Witchaven Dungeon: a lever puzzle must be solved to enter the hellhound room the first time (logging out before finishing restarts it).",
+      "routes": [
+        {
+          "methodId": "ardougne-teleport",
+          "path": [
+            "witchaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "ardougne-teleport-tablet",
+          "path": [
+            "witchaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "fairy-ring-blr",
+          "path": [
+            "witchaven-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Witchaven_Dungeon",
+      "routesNote": "Ardougne Teleport (spell or tablet) then head east; fairy ring BLR and head south."
+    }
+  ]
+}

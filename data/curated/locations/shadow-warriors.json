@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taskId": 32,
+  "page": null,
+  "locations": [
+    {
+      "id": "legends-guild-dungeon",
+      "name": "Legends' Guild dungeon",
+      "monsterKeys": [
+        "shadow-warrior"
+      ],
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2693,
+            9776
+          ],
+          [
+            2697,
+            9773
+          ],
+          [
+            2697,
+            9779
+          ],
+          [
+            2700,
+            9770
+          ],
+          [
+            2700,
+            9774
+          ],
+          [
+            2700,
+            9777
+          ],
+          [
+            2701,
+            9781
+          ],
+          [
+            2703,
+            9770
+          ],
+          [
+            2703,
+            9774
+          ],
+          [
+            2703,
+            9779
+          ],
+          [
+            2705,
+            9757
+          ],
+          [
+            2705,
+            9760
+          ],
+          [
+            2705,
+            9766
+          ],
+          [
+            2706,
+            9753
+          ],
+          [
+            2706,
+            9763
+          ],
+          [
+            2706,
+            9772
+          ],
+          [
+            2707,
+            9756
+          ],
+          [
+            2707,
+            9761
+          ],
+          [
+            2708,
+            9758
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "yes",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Shadow_warrior",
+      "tableNote": "Pins from the Shadow warrior page's location line; cannon from the Legends' Guild page Dungeon section: 'A dwarf multicannon can be used.'",
+      "requirements": [
+        {
+          "type": "quest",
+          "quest": "Legends' Quest",
+          "questId": "LEGENDS_QUEST",
+          "state": "FINISHED"
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Legends%27_Guild",
+      "requirementsNote": "The dungeon is downstairs in the guild building, which needs the entire Legends' Quest completed.",
+      "routes": [
+        {
+          "methodId": "fairy-ring-blr",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Legends%27_Guild",
+      "routesNote": "Fairy ring BLR lands just east of the guild entrance; the dungeon is downstairs inside the guild.",
+      "flags": {
+        "safespot": {
+          "value": "yes",
+          "source": "https://oldschool.runescape.wiki/w/Shadow_warrior",
+          "quote": "It is possible to safespot shadow warriors through the fence separating them from the pit scorpions."
+        }
+      }
+    }
+  ]
+}

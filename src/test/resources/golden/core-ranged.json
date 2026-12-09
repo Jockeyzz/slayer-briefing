@@ -1,0 +1,838 @@
+{
+ "cases": [
+  {
+   "equipment": {
+    "ammo": 890,
+    "body": 2503,
+    "cape": 10499,
+    "feet": 6328,
+    "hands": 2491,
+    "head": 1169,
+    "legs": 2497,
+    "neck": 1712,
+    "weapon": 861
+   },
+   "expected": {
+    "accuracy": 0.9785735542108918,
+    "attackRoll": 10080,
+    "attackSpeed": 3,
+    "defenceRoll": 430,
+    "dps": 1.9707384077858237,
+    "maxHit": 7,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "cow#1",
+   "name": "msb-rapid-low-cow-adamant",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 890,
+    "body": 2503,
+    "cape": 10499,
+    "feet": 6328,
+    "hands": 2491,
+    "head": 1169,
+    "legs": 2497,
+    "neck": 1712,
+    "weapon": 861
+   },
+   "expected": {
+    "accuracy": 0.9066380356642704,
+    "attackRoll": 10710,
+    "attackSpeed": 4,
+    "defenceRoll": 1998,
+    "dps": 1.5530373759063891,
+    "maxHit": 8,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "cave-crawler#standard-1",
+   "name": "msb-accurate-low-crawler-adamant",
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "ammo": 892,
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 861
+   },
+   "expected": {
+    "accuracy": 0.9398101296323069,
+    "attackRoll": 20750,
+    "attackSpeed": 4,
+    "defenceRoll": 2496,
+    "dps": 3.155734994108481,
+    "maxHit": 16,
+    "oracleStyle": {
+     "name": "Longrange",
+     "stance": "Longrange",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "bloodveld#normal",
+   "name": "msb-longrange-mid-bloodveld-rune",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Longrange"
+  },
+  {
+   "equipment": {
+    "ammo": 892,
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 861
+   },
+   "expected": {
+    "accuracy": 0.7962214373856431,
+    "attackRoll": 23500,
+    "attackSpeed": 3,
+    "defenceRoll": 9576,
+    "dps": 4.004388515506744,
+    "maxHit": 18,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "nechryael#normal",
+   "name": "msb-rapid-mid-nechryael-rune-ranging",
+   "potions": [
+    "RANGING"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 892,
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 859
+   },
+   "expected": {
+    "accuracy": 0.8671885080211603,
+    "attackRoll": 23250,
+    "attackSpeed": 6,
+    "defenceRoll": 6174,
+    "dps": 2.6624208579597033,
+    "maxHit": 20,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "mutated-terrorbird",
+   "name": "mlb-accurate-mid-terrorbird-rune",
+   "prayers": [
+    "HAWK_EYE"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "ammo": 9143,
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8363563616964524,
+    "attackRoll": 22493,
+    "attackSpeed": 5,
+    "defenceRoll": 7360,
+    "dps": 3.0787610995782453,
+    "maxHit": 22,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "hellhound#level-127",
+   "name": "rcb-rapid-mid-hellhound-adamant-bolts",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 9143,
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8346013390139988,
+    "attackRoll": 26287,
+    "attackSpeed": 6,
+    "defenceRoll": 8694,
+    "dps": 3.022424602190614,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "warped-terrorbird#level-138",
+   "name": "rcb-accurate-mid-warped-terrorbird",
+   "prayers": [
+    "EAGLE_EYE"
+   ],
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "ammo": 9144,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 11785
+   },
+   "expected": {
+    "accuracy": 0.8158599695585997,
+    "attackRoll": 32849,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 4.495228459724833,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "abyssal-demon#standard",
+   "name": "acb-rapid-max-abyssal-demon-runite",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 9144,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 11785
+   },
+   "expected": {
+    "accuracy": 0.8612455556829912,
+    "attackRoll": 43594,
+    "attackSpeed": 5,
+    "defenceRoll": 12096,
+    "dps": 6.465582577446223,
+    "maxHit": 45,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "abyssal-demon#standard",
+   "name": "acb-rapid-max-abyssal-demon-runite-rigour",
+   "potions": [
+    "RANGING"
+   ],
+   "prayers": [
+    "RIGOUR"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 9144,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 11785
+   },
+   "expected": {
+    "accuracy": 0.9377708897002811,
+    "attackRoll": 38068,
+    "attackSpeed": 6,
+    "defenceRoll": 4736,
+    "dps": 5.477009469759476,
+    "maxHit": 40,
+    "oracleStyle": {
+     "name": "Longrange",
+     "stance": "Longrange",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "lizardman-brute#standard",
+   "name": "acb-longrange-max-lizardman-brute-deadeye",
+   "prayers": [
+    "DEADEYE"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Longrange"
+  },
+  {
+   "equipment": {
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 868
+   },
+   "expected": {
+    "accuracy": 0.8304579215158782,
+    "attackRoll": 17098,
+    "attackSpeed": 2,
+    "defenceRoll": 5796,
+    "dps": 4.205524089727845,
+    "maxHit": 12,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "warped-terrorbird#level-138",
+   "name": "rune-knife-rapid-mid-warped-terrorbird",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 892,
+    "body": 11828,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 2491,
+    "head": 11826,
+    "legs": 11830,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 868
+   },
+   "expected": {
+    "accuracy": 0.8194046435464062,
+    "attackRoll": 17098,
+    "attackSpeed": 2,
+    "defenceRoll": 6174,
+    "dps": 5.515223562331579,
+    "maxHit": 14,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "mutated-terrorbird",
+   "name": "rune-knife-rapid-mid-terrorbird-arrows-in-ammo",
+   "skills": {
+    "atk": 75,
+    "def": 70,
+    "hp": 75,
+    "magic": 75,
+    "prayer": 52,
+    "ranged": 75,
+    "str": 75
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 22804
+   },
+   "expected": {
+    "accuracy": 0.2818118662851283,
+    "attackRoll": 34075,
+    "attackSpeed": 3,
+    "defenceRoll": 60456,
+    "dps": 2.0411065212420816,
+    "maxHit": 26,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "night-beast",
+   "name": "dragon-knife-accurate-max-night-beast",
+   "potions": [
+    "RANGING"
+   ],
+   "prayers": [
+    "RIGOUR"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 23983
+   },
+   "expected": {
+    "accuracy": 0.8542161339421613,
+    "attackRoll": 32849,
+    "attackSpeed": 4,
+    "defenceRoll": 9576,
+    "dps": 4.817677303036892,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "nechryael#normal",
+   "name": "crystal-bow-rapid-max-nechryael",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 892,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 23983
+   },
+   "expected": {
+    "accuracy": 0.8542161339421613,
+    "attackRoll": 32849,
+    "attackSpeed": 4,
+    "defenceRoll": 9576,
+    "dps": 4.817677303036892,
+    "maxHit": 27,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "nechryael#normal",
+   "name": "crystal-bow-rapid-max-nechryael-arrows-in-ammo",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 19484,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 19481
+   },
+   "expected": {
+    "accuracy": 0.892386000140092,
+    "attackRoll": 42828,
+    "attackSpeed": 7,
+    "defenceRoll": 9216,
+    "dps": 5.422143874477574,
+    "maxHit": 51,
+    "oracleStyle": {
+     "name": "Accurate",
+     "stance": "Accurate",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "malevolent-mage",
+   "name": "ballista-accurate-max-malevolent-mage-javelins",
+   "prayers": [
+    "RIGOUR"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Accurate"
+  },
+  {
+   "equipment": {
+    "ammo": 19484,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 19481
+   },
+   "expected": {
+    "accuracy": 0.8657565095003519,
+    "attackRoll": 35524,
+    "attackSpeed": 6,
+    "defenceRoll": 9536,
+    "dps": 4.935728248606504,
+    "maxHit": 41,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "lizardman-shaman#standard",
+   "name": "ballista-rapid-max-lizardman-shaman",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 890,
+    "body": 2503,
+    "cape": 10499,
+    "feet": 6328,
+    "hands": 2491,
+    "head": 1169,
+    "legs": 2497,
+    "neck": 1712,
+    "weapon": 861
+   },
+   "expected": {
+    "accuracy": 0.9894295781354157,
+    "attackRoll": 10500,
+    "attackSpeed": 3,
+    "defenceRoll": 220,
+    "dps": 1.9926012337449344,
+    "maxHit": 7,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "chicken#normal",
+   "name": "msb-rapid-low-chicken-sharp-eye",
+   "prayers": [
+    "SHARP_EYE"
+   ],
+   "skills": {
+    "atk": 40,
+    "def": 40,
+    "hp": 40,
+    "magic": 40,
+    "prayer": 31,
+    "ranged": 40,
+    "str": 40
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 9144,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 9185
+   },
+   "expected": {
+    "accuracy": 0.8182149771330771,
+    "attackRoll": 35640,
+    "attackSpeed": 5,
+    "defenceRoll": 12956,
+    "dps": 5.052836350014792,
+    "maxHit": 37,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "aquanite#no-lure",
+   "name": "rcb-rapid-max-aquanite",
+   "potions": [
+    "RANGING"
+   ],
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  },
+  {
+   "equipment": {
+    "ammo": 9144,
+    "body": 27238,
+    "cape": 22109,
+    "feet": 13237,
+    "hands": 26235,
+    "head": 27235,
+    "legs": 27241,
+    "neck": 19547,
+    "ring": 11771,
+    "weapon": 11785
+   },
+   "expected": {
+    "accuracy": 0.9424961948249619,
+    "attackRoll": 32849,
+    "attackSpeed": 5,
+    "defenceRoll": 3776,
+    "dps": 5.1929692303100845,
+    "maxHit": 33,
+    "oracleStyle": {
+     "name": "Rapid",
+     "stance": "Rapid",
+     "type": "ranged"
+    }
+   },
+   "group": "ranged",
+   "monster": "spawn-of-sarachnis#level-68",
+   "name": "acb-rapid-max-spawn-of-sarachnis",
+   "skills": {
+    "atk": 99,
+    "def": 99,
+    "hp": 99,
+    "magic": 99,
+    "prayer": 99,
+    "ranged": 99,
+    "str": 99
+   },
+   "style": "Rapid"
+  }
+ ],
+ "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
+ "generatedBy": "python3 tools/oracle/golden.py tools/oracle/cases/core.json core",
+ "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
+ "oracle": {
+  "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",
+  "repository": "https://github.com/weirdgloop/osrs-dps-calc"
+ }
+}

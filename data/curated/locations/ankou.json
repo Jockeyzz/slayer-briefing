@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "taskId": 79,
+  "page": "Slayer task/Ankou",
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "row": "[[Catacombs of Kourend]]",
+      "name": "Catacombs of Kourend",
+      "monsterKeys": [
+        "ankou#level-95"
+      ],
+      "konarAreaId": 1,
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "stronghold-of-security-sepulchre-of-death",
+      "row": "[[Stronghold of Security]]: [[Sepulchre of Death]]",
+      "name": "Stronghold of Security: Sepulchre of Death (level 4)",
+      "monsterKeys": [
+        "ankou#level-75",
+        "ankou#level-82",
+        "ankou#level-86"
+      ],
+      "konarAreaId": 31,
+      "routes": [
+        {
+          "methodId": "skull-sceptre-stronghold-of-security",
+          "path": [],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-edgeville",
+          "path": [
+            "stronghold-of-security-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Barbarian_Village"
+    },
+    {
+      "id": "stronghold-slayer-cave",
+      "row": "[[Stronghold Slayer Cave]]",
+      "name": "Stronghold Slayer Cave",
+      "monsterKeys": [
+        "ankou#level-75",
+        "ankou#level-82",
+        "ankou#level-86"
+      ],
+      "konarAreaId": 2,
+      "taskOnly": true,
+      "taskOnlyNote": "Ankou page location line: '[[Stronghold Slayer Cave]] (Task only)'.",
+      "routes": [
+        {
+          "methodId": "slayer-ring-stronghold-slayer-cave",
+          "path": [
+            "stronghold-slayer-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Stronghold_Slayer_Cave"
+    },
+    {
+      "id": "wilderness-slayer-cave",
+      "row": "[[Wilderness Slayer Cave]]",
+      "name": "Wilderness Slayer Cave",
+      "wilderness": true,
+      "wildernessNote": "Level 19-22 Wilderness (Wilderness Slayer Cave page)",
+      "monsterKeys": [
+        "ankou#level-98"
+      ],
+      "routes": [
+        {
+          "methodId": "ring-of-dueling-ferox-enclave",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "burning-amulet-chaos-temple",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "carrallanger-teleport-tablet",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "house-obelisk-level-19",
+          "path": [
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-corporeal-beast",
+          "path": [
+            "corporeal-beast-lair-wilderness-entrance",
+            "wilderness-slayer-cave-south-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "wilderness-crabs-teleport",
+          "path": [
+            "wilderness-slayer-cave-north-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Wilderness_Slayer_Cave",
+      "routesNote": "Run east from the Ferox Enclave, the Graveyard of Shadows (Carrallanger) or the level 19 obelisk, north from the Chaos Temple (burning amulet), or east from the Corporeal Beast's lair (games necklace) to the level 18 entrance; the Wilderness crabs teleport lands in level 33 and runs west to the level 29 entrance. The Hunter cape route is not modelled."
+    },
+    {
+      "id": "the-forgotten-cemetery",
+      "row": "[[The Forgotten Cemetery]]",
+      "name": "The Forgotten Cemetery",
+      "wilderness": true,
+      "wildernessNote": "Around level 30 Wilderness (The Forgotten Cemetery page; Krystilia page: 27-31)",
+      "monsterKeys": [
+        "ankou#level-86"
+      ],
+      "routes": [
+        {
+          "methodId": "cemetery-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "cemetery-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "dareeyak-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/The_Forgotten_Cemetery",
+      "routesNote": "Cemetery Teleport (spell or tablet) lands in the cemetery; Dareeyak Teleport lands at the ruins to the south; burning amulet to the Lava Maze, then run south-west. The level 27 obelisk is not modelled."
+    }
+  ]
+}

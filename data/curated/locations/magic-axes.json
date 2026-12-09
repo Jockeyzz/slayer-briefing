@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "taskId": 91,
+  "page": null,
+  "locations": [
+    {
+      "id": "catacombs-of-kourend",
+      "name": "Catacombs of Kourend",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1637,
+            10033
+          ],
+          [
+            1639,
+            10031
+          ],
+          [
+            1639,
+            10033
+          ],
+          [
+            1639,
+            10035
+          ],
+          [
+            1639,
+            10044
+          ],
+          [
+            1641,
+            10033
+          ],
+          [
+            1641,
+            10035
+          ],
+          [
+            1641,
+            10044
+          ],
+          [
+            1649,
+            10017
+          ],
+          [
+            1650,
+            10016
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Magic_axe",
+      "tableNote": "Pins of the Magic axe page plus the Catacombs pins of the Possessed pickaxe page.",
+      "monsterKeys": [
+        "magic-axe#catacombs-of-kourend",
+        "possessed-pickaxe#catacombs-of-kourend"
+      ],
+      "routes": [
+        {
+          "methodId": "xerics-talisman-heart",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "kourend-castle-teleport",
+          "path": [
+            "catacombs-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Catacombs_of_Kourend"
+    },
+    {
+      "id": "taverley-dungeon",
+      "name": "Taverley Dungeon",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2955,
+            9775
+          ],
+          [
+            2955,
+            9795
+          ],
+          [
+            2956,
+            9790
+          ],
+          [
+            2957,
+            9780
+          ],
+          [
+            2962,
+            9791
+          ],
+          [
+            2966,
+            9775
+          ],
+          [
+            2966,
+            9787
+          ]
+        ],
+        "amount": 7,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Magic_axe",
+      "tableNote": "Pins from the Magic axe page; amount from the Taverley Dungeon page monster table (spawns=7).",
+      "monsterKeys": [
+        "magic-axe#normal"
+      ],
+      "requirementsNote": "The Taverley Dungeon page lists magic axes in the first-half monster table (no dusty key or Agility shortcut needed); not otherwise confirmed.",
+      "routes": [
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "games-necklace-burthorpe",
+          "path": [
+            "taverley-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Taverley_Dungeon"
+    },
+    {
+      "id": "magic-axe-hut",
+      "name": "Magic axe hut (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3187,
+            3959
+          ],
+          [
+            3188,
+            3961
+          ],
+          [
+            3189,
+            3960
+          ],
+          [
+            3190,
+            3959
+          ],
+          [
+            3191,
+            3959
+          ],
+          [
+            3191,
+            3961
+          ],
+          [
+            3192,
+            3960
+          ],
+          [
+            3193,
+            3958
+          ],
+          [
+            3194,
+            3960
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Magic_axe",
+      "tableNote": "Pins of the Magic axe page's 'Magic axe hut' line.",
+      "flags": {
+        "multiCombat": {
+          "value": "no",
+          "source": "https://oldschool.runescape.wiki/w/Magic_Axe_Hut",
+          "quote": "the area is single-way combat"
+        },
+        "cannon": {
+          "value": "yes",
+          "source": "https://oldschool.runescape.wiki/w/Magic_Axe_Hut",
+          "quote": "A Dwarf multicannon may be put down within the hut"
+        }
+      },
+      "monsterKeys": [
+        "magic-axe#normal"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Magic axe hut page: 'level 54 Wilderness'.",
+      "requirements": [
+        {
+          "type": "item",
+          "name": "Lockpick",
+          "itemIds": [
+            1523
+          ],
+          "quantity": 1
+        },
+        {
+          "type": "skill",
+          "skill": "THIEVING",
+          "level": 32,
+          "boostable": false
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Magic_Axe_Hut",
+      "requirementsNote": "'A lockpick and level 32 Thieving are required to unlock either of the doors.' Boostability not stated; stored as not boostable. Krystilia's page says she assigns magic axes only with 23 Thieving (conflicting with 32).",
+      "routes": [
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Magic_Axe_Hut",
+      "routesNote": "Magic axe hut page: the Ardougne/Edgeville lever to the Deserted Keep, run north, slash the web, then east; or the level 50 obelisk, west past the Rogues' Castle and the Chaos Elemental, then north-west."
+    }
+  ]
+}

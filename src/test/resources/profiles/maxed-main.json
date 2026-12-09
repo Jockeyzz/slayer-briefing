@@ -1,0 +1,468 @@
+{
+  "name": "maxed-main",
+  "description": "Maxed main: every level 99, every quest, diary and slayer reward; best-in-slot gear for every style.",
+  "accountType": "NORMAL",
+  "members": true,
+  "spellbook": "ANCIENT",
+  "levels": {
+    "ATTACK": 99,
+    "DEFENCE": 99,
+    "STRENGTH": 99,
+    "HITPOINTS": 99,
+    "RANGED": 99,
+    "PRAYER": 99,
+    "MAGIC": 99,
+    "COOKING": 99,
+    "WOODCUTTING": 99,
+    "FLETCHING": 99,
+    "FISHING": 99,
+    "FIREMAKING": 99,
+    "CRAFTING": 99,
+    "SMITHING": 99,
+    "MINING": 99,
+    "HERBLORE": 99,
+    "AGILITY": 99,
+    "THIEVING": 99,
+    "SLAYER": 99,
+    "FARMING": 99,
+    "RUNECRAFT": 99,
+    "HUNTER": 99,
+    "CONSTRUCTION": 99,
+    "SAILING": 99
+  },
+  "allQuestsFinished": true,
+  "allDiaries": true,
+  "allSlayerUnlocks": true,
+  "quests": {
+    "FINISHED": [],
+    "IN_PROGRESS": []
+  },
+  "diaries": [],
+  "slayerUnlocks": [],
+  "varbits": {},
+  "bankCapturedAt": "2026-12-07T21:00:00Z",
+  "items": {
+    "WORN": [
+      {
+        "id": 11865,
+        "name": "Slayer helmet (i)",
+        "qty": 1
+      },
+      {
+        "id": 21295,
+        "name": "Infernal cape",
+        "version": "Normal",
+        "qty": 1
+      },
+      {
+        "id": 19553,
+        "name": "Amulet of torture",
+        "qty": 1
+      },
+      {
+        "id": 22947,
+        "name": "Rada's blessing 4",
+        "qty": 1
+      },
+      {
+        "id": 26219,
+        "name": "Osmumten's fang",
+        "qty": 1
+      },
+      {
+        "id": 26384,
+        "name": "Torva platebody",
+        "version": "Restored",
+        "qty": 1
+      },
+      {
+        "id": 22322,
+        "name": "Avernic defender",
+        "version": "Normal",
+        "qty": 1
+      },
+      {
+        "id": 26386,
+        "name": "Torva platelegs",
+        "version": "Restored",
+        "qty": 1
+      },
+      {
+        "id": 22981,
+        "name": "Ferocious gloves",
+        "qty": 1
+      },
+      {
+        "id": 13239,
+        "name": "Primordial boots",
+        "qty": 1
+      },
+      {
+        "id": 28307,
+        "name": "Ultor ring",
+        "qty": 1
+      }
+    ],
+    "INVENTORY": [
+      {
+        "id": 12018,
+        "name": "Salve amulet(ei)",
+        "qty": 1
+      },
+      {
+        "id": 19675,
+        "name": "Arclight",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 385,
+        "gameval": "SHARK",
+        "qty": 10
+      },
+      {
+        "id": 27281,
+        "gameval": "DIVINE_RUNE_POUCH",
+        "qty": 1
+      }
+    ],
+    "RUNE_POUCH": [
+      {
+        "id": 565,
+        "gameval": "BLOODRUNE",
+        "qty": 10000
+      },
+      {
+        "id": 560,
+        "gameval": "DEATHRUNE",
+        "qty": 10000
+      },
+      {
+        "id": 555,
+        "gameval": "WATERRUNE",
+        "qty": 10000
+      },
+      {
+        "id": 566,
+        "gameval": "SOULRUNE",
+        "qty": 4000
+      }
+    ],
+    "BANK": [
+      {
+        "id": 20997,
+        "name": "Twisted bow",
+        "qty": 1
+      },
+      {
+        "id": 22325,
+        "name": "Scythe of Vitur",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 27275,
+        "name": "Tumeken's shadow",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 22324,
+        "name": "Ghrazi rapier",
+        "qty": 1
+      },
+      {
+        "id": 22978,
+        "name": "Dragon hunter lance",
+        "qty": 1
+      },
+      {
+        "id": 21012,
+        "name": "Dragon hunter crossbow",
+        "qty": 1
+      },
+      {
+        "id": 12926,
+        "name": "Toxic blowpipe",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 25865,
+        "name": "Bow of Faerdhinen",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 23971,
+        "name": "Crystal helm",
+        "version": "Active",
+        "qty": 1
+      },
+      {
+        "id": 23975,
+        "name": "Crystal body",
+        "version": "Active",
+        "qty": 1
+      },
+      {
+        "id": 23979,
+        "name": "Crystal legs",
+        "version": "Active",
+        "qty": 1
+      },
+      {
+        "id": 21006,
+        "name": "Kodai wand",
+        "qty": 1
+      },
+      {
+        "id": 22323,
+        "name": "Sanguinesti staff",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 11905,
+        "name": "Trident of the Seas",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 30070,
+        "name": "Dragon hunter wand",
+        "qty": 1
+      },
+      {
+        "id": 29589,
+        "name": "Emberlight",
+        "qty": 1
+      },
+      {
+        "id": 20727,
+        "name": "Leaf-bladed battleaxe",
+        "qty": 1
+      },
+      {
+        "id": 25981,
+        "name": "Keris partisan of breaching",
+        "qty": 1
+      },
+      {
+        "id": 13576,
+        "name": "Dragon warhammer",
+        "qty": 1
+      },
+      {
+        "id": 26382,
+        "name": "Torva full helm",
+        "version": "Restored",
+        "qty": 1
+      },
+      {
+        "id": 11832,
+        "name": "Bandos chestplate",
+        "qty": 1
+      },
+      {
+        "id": 11834,
+        "name": "Bandos tassets",
+        "qty": 1
+      },
+      {
+        "id": 27235,
+        "name": "Masori mask (f)",
+        "qty": 1
+      },
+      {
+        "id": 27238,
+        "name": "Masori body (f)",
+        "qty": 1
+      },
+      {
+        "id": 27241,
+        "name": "Masori chaps (f)",
+        "qty": 1
+      },
+      {
+        "id": 26235,
+        "name": "Zaryte vambraces",
+        "qty": 1
+      },
+      {
+        "id": 13237,
+        "name": "Pegasian boots",
+        "qty": 1
+      },
+      {
+        "id": 19547,
+        "name": "Necklace of anguish",
+        "qty": 1
+      },
+      {
+        "id": 28310,
+        "name": "Venator ring",
+        "qty": 1
+      },
+      {
+        "id": 28951,
+        "name": "Dizana's quiver",
+        "version": "Charged",
+        "qty": 1
+      },
+      {
+        "id": 11212,
+        "name": "Dragon arrow",
+        "version": "Unpoisoned",
+        "qty": 2000
+      },
+      {
+        "id": 21944,
+        "name": "Ruby dragon bolts (e)",
+        "qty": 1500
+      },
+      {
+        "id": 21946,
+        "name": "Diamond dragon bolts (e)",
+        "qty": 1500
+      },
+      {
+        "id": 11875,
+        "name": "Broad bolts",
+        "qty": 3000
+      },
+      {
+        "id": 21018,
+        "name": "Ancestral hat",
+        "qty": 1
+      },
+      {
+        "id": 21021,
+        "name": "Ancestral robe top",
+        "qty": 1
+      },
+      {
+        "id": 21024,
+        "name": "Ancestral robe bottom",
+        "qty": 1
+      },
+      {
+        "id": 12002,
+        "name": "Occult necklace",
+        "qty": 1
+      },
+      {
+        "id": 19544,
+        "name": "Tormented bracelet",
+        "qty": 1
+      },
+      {
+        "id": 13235,
+        "name": "Eternal boots",
+        "qty": 1
+      },
+      {
+        "id": 28313,
+        "name": "Magus ring",
+        "qty": 1
+      },
+      {
+        "id": 21795,
+        "name": "Imbued Zamorak cape",
+        "version": "Normal",
+        "qty": 1
+      },
+      {
+        "id": 12817,
+        "name": "Elysian spirit shield",
+        "qty": 1
+      },
+      {
+        "id": 25818,
+        "name": "Book of the Dead",
+        "qty": 1
+      },
+      {
+        "id": 4156,
+        "name": "Mirror shield",
+        "qty": 1
+      },
+      {
+        "id": 4166,
+        "name": "Earmuffs",
+        "qty": 1
+      },
+      {
+        "id": 4168,
+        "name": "Nose peg",
+        "qty": 1
+      },
+      {
+        "id": 4551,
+        "name": "Spiny helmet",
+        "qty": 1
+      },
+      {
+        "id": 7159,
+        "name": "Insulated boots",
+        "qty": 1
+      },
+      {
+        "id": 4164,
+        "name": "Facemask",
+        "qty": 1
+      },
+      {
+        "id": 8923,
+        "name": "Witchwood icon",
+        "qty": 1
+      },
+      {
+        "id": 4162,
+        "gameval": "SLAYER_ROCK_HAMMER",
+        "qty": 1
+      },
+      {
+        "id": 4161,
+        "gameval": "SLAYER_BAG_OF_SALT",
+        "qty": 500
+      },
+      {
+        "id": 6696,
+        "gameval": "SLAYER_ICY_WATER",
+        "qty": 500
+      },
+      {
+        "id": 556,
+        "gameval": "AIRRUNE",
+        "qty": 50000
+      },
+      {
+        "id": 554,
+        "gameval": "FIRERUNE",
+        "qty": 50000
+      },
+      {
+        "id": 562,
+        "gameval": "CHAOSRUNE",
+        "qty": 20000
+      },
+      {
+        "id": 563,
+        "gameval": "LAWRUNE",
+        "qty": 5000
+      },
+      {
+        "id": 385,
+        "gameval": "SHARK",
+        "qty": 2000
+      },
+      {
+        "id": 995,
+        "gameval": "COINS",
+        "qty": 250000000
+      }
+    ]
+  },
+  "combatLevel": 126
+}

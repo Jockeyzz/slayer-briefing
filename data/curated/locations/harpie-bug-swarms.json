@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "taskId": 70,
+  "page": null,
+  "locations": [
+    {
+      "id": "colossal-wyrm-remains",
+      "name": "East of the Colossal Wyrm Remains (Varlamore)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1693,
+            2908
+          ],
+          [
+            1690,
+            2901
+          ],
+          [
+            1686,
+            2907
+          ],
+          [
+            1696,
+            2908
+          ],
+          [
+            1690,
+            2907
+          ],
+          [
+            1687,
+            2909
+          ],
+          [
+            1690,
+            2912
+          ],
+          [
+            1694,
+            2902
+          ],
+          [
+            1692,
+            2911
+          ],
+          [
+            1688,
+            2904
+          ],
+          [
+            1694,
+            2905
+          ],
+          [
+            1698,
+            2902
+          ],
+          [
+            1692,
+            2904
+          ],
+          [
+            1695,
+            2910
+          ],
+          [
+            1690,
+            2903
+          ],
+          [
+            1689,
+            2910
+          ],
+          [
+            1697,
+            2904
+          ],
+          [
+            1687,
+            2902
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Harpie_Bug_Swarm",
+      "tableNote": "Pins from the Harpie Bug Swarm page's location map; 'offers several safespots'. No amount is given.",
+      "monsterKeys": [
+        "harpie-bug-swarm"
+      ],
+      "requirementsNote": "A lit bug lantern must be equipped to damage them (Harpie Bug Swarm page).",
+      "routes": [
+        {
+          "methodId": "colossal-wyrm-teleport-scroll",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-ajp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Harpie_Bug_Swarm",
+      "routesNote": "Harpie Bug Swarm page: the closest fairy ring is AJP, 'requiring you to run south across the open savannah'."
+    },
+    {
+      "id": "tai-bwo-wannai",
+      "name": "North-east of Tai Bwo Wannai (Karamja)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            2854,
+            3106
+          ],
+          [
+            2859,
+            3106
+          ],
+          [
+            2863,
+            3109
+          ],
+          [
+            2863,
+            3115
+          ],
+          [
+            2867,
+            3105
+          ],
+          [
+            2870,
+            3112
+          ],
+          [
+            2872,
+            3117
+          ],
+          [
+            2873,
+            3108
+          ],
+          [
+            2875,
+            3123
+          ],
+          [
+            2878,
+            3114
+          ],
+          [
+            2880,
+            3112
+          ],
+          [
+            2882,
+            3115
+          ],
+          [
+            2886,
+            3116
+          ],
+          [
+            2889,
+            3113
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "yes",
+        "safespot": "yes"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Harpie_Bug_Swarm",
+      "tableNote": "Pins from the Harpie Bug Swarm page's location map; 'There are two safespots' and 'You can use a dwarf multicannon in this location'. No amount is given.",
+      "monsterKeys": [
+        "harpie-bug-swarm"
+      ],
+      "requirementsNote": "A lit bug lantern must be equipped to damage them; antipoison recommended (Harpie Bug Swarm page).",
+      "routes": [
+        {
+          "methodId": "tai-bwo-wannai-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-dkp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Harpie_Bug_Swarm",
+      "routesNote": "Tai bwo wannai teleport lands 'just south-west of the swarms'. From DKP you run south past jogres, cross the river by the log shortcut and run north, so the straight-line walk estimate is low."
+    }
+  ]
+}

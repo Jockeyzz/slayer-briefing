@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 24,
+  "page": null,
+  "locations": [
+    {
+      "id": "karuulm-slayer-dungeon-hydra-lair",
+      "name": "Karuulm Slayer Dungeon (Alchemical Hydra's lair)",
+      "taskOnly": true,
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            1364,
+            10265
+          ]
+        ],
+        "amount": 1,
+        "multiCombat": "unknown",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Alchemical_Hydra",
+      "tableNote": "Pin from the boss page's location table (LocLine x:1364,y:10265, plane 0); no cannon in the Alchemical Hydra area per the Karuulm Slayer Dungeon page.",
+      "monsterKeys": [
+        "alchemical-hydra#electric",
+        "alchemical-hydra#extinguished",
+        "alchemical-hydra#fire",
+        "alchemical-hydra#serpentine"
+      ],
+      "requirements": [
+        {
+          "type": "anyOf",
+          "of": [
+            {
+              "type": "item",
+              "name": "Boots of stone, boots of brimstone or granite boots",
+              "itemIds": [
+                23037,
+                22951,
+                21643
+              ],
+              "quantity": 1
+            },
+            {
+              "type": "diary",
+              "region": "KOUREND",
+              "tier": "ELITE"
+            }
+          ]
+        }
+      ],
+      "requirementsSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "routes": [
+        {
+          "methodId": "radas-blessing-mount-karuulm",
+          "path": [],
+          "then": "enter",
+          "transitions": 2
+        },
+        {
+          "methodId": "fairy-ring-cir",
+          "path": [
+            "karuulm-slayer-dungeon-entrance"
+          ],
+          "then": "enter",
+          "transitions": 2
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Karuulm_Slayer_Dungeon",
+      "requirementsNote": "Beyond the entrance chamber the floor burns without boots of stone, boots of brimstone or granite boots, unless the elite Kourend & Kebos Diary is done.",
+      "routesNote": "The lair is on the lower level, north side, past the Tasakaal and east past the hydras (Alchemical Hydra page). 88 Agility allows the mysterious pipe shortcut."
+    }
+  ]
+}

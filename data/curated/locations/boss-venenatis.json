@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "taskId": 98,
+  "bossSublistId": 10,
+  "page": null,
+  "locations": [
+    {
+      "id": "silk-chasm",
+      "name": "Silk Chasm",
+      "wilderness": true,
+      "table": {
+        "plane": 0,
+        "pins": [],
+        "amount": null,
+        "multiCombat": "yes",
+        "cannon": "no",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Silk_Chasm",
+      "tableNote": "The boss page's location pin is on the surface map (the lair's position), not the boss's spawn inside the lair, so no pins.",
+      "monsterKeys": [
+        "venenatis"
+      ],
+      "requirementsNote": "Entry needs the medium Wilderness Diary OR a Slayer task for this boss (met while on this task), and a 50,000-coin fee (can be taken from the bank; reduced by kills; repaid only after a PvP death).",
+      "routes": [
+        {
+          "methodId": "annakarl-teleport",
+          "path": [
+            "silk-chasm-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "annakarl-teleport-tablet",
+          "path": [
+            "silk-chasm-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Venenatis/Strategies"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "taskId": 7,
+  "page": "Slayer task/Scorpions",
+  "locations": [
+    {
+      "id": "al-kharid-mine",
+      "row": "[[Al Kharid Mine]]",
+      "name": "Al Kharid mine",
+      "monsterKeys": [
+        "scorpion#level-14"
+      ],
+      "routes": [
+        {
+          "methodId": "amulet-of-glory-al-kharid",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ring-of-dueling-emirs-arena",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-al-kharid",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Al_Kharid",
+      "routesNote": "The mine page has no transport section; the Al Kharid page lists the amulet of glory and ring of dueling (Emir's Arena); the mine is north of the town."
+    },
+    {
+      "id": "dwarven-mine",
+      "row": "[[Dwarven Mine]]",
+      "name": "Dwarven Mine",
+      "monsterKeys": [
+        "scorpion#level-14"
+      ],
+      "routes": [
+        {
+          "methodId": "combat-bracelet-edgeville-monastery",
+          "path": [
+            "dwarven-mine-main-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport",
+          "path": [
+            "dwarven-mine-falador-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "falador-teleport-tablet",
+          "path": [
+            "dwarven-mine-falador-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "walk-from-falador",
+          "path": [
+            "dwarven-mine-falador-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Dwarven_Mine"
+    },
+    {
+      "id": "scorpion-pit",
+      "row": "[[Scorpion Pit]]",
+      "name": "Scorpion Pit (Wilderness)",
+      "monsterKeys": [
+        "scorpion#level-14"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Scorpion Pit page: 'extending from level 53 to 55'; multi-combat and a PK hotspot.",
+      "routes": [
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Scorpion_Pit",
+      "routesNote": "Scorpion Pit page: the Ardougne/Edgeville lever to the Deserted Keep, run north, slash the web, then east; or the level 50 obelisk and run west past the Rogues' Castle and the Chaos Elemental."
+    },
+    {
+      "id": "scorpion-pit-cave",
+      "row": "[[Scorpion Pit]] (Cave)",
+      "name": "Scorpia's cave (Scorpion Pit)",
+      "monsterKeys": [
+        "scorpia",
+        "scorpias-offspring-monster"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Task page row note: 'In the Wilderness.' Scorpion Pit page: level 53 to 55.",
+      "routes": [
+        {
+          "methodId": "house-obelisk-level-50",
+          "path": [
+            "scorpion-pit-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        },
+        {
+          "methodId": "lever-deserted-keep",
+          "path": [
+            "scorpion-pit-cave-entrance"
+          ],
+          "then": "enter",
+          "transitions": 1
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Scorpion_Pit",
+      "routesNote": "Same ways as the pit; the page says multiple cave entrances lead down but maps none."
+    },
+    {
+      "id": "west-of-air-obelisk",
+      "name": "West of the Air Obelisk (Wilderness)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3025,
+            3568
+          ],
+          [
+            3028,
+            3577
+          ],
+          [
+            3032,
+            3570
+          ],
+          [
+            3040,
+            3581
+          ],
+          [
+            3041,
+            3572
+          ],
+          [
+            3047,
+            3567
+          ],
+          [
+            3055,
+            3574
+          ],
+          [
+            3056,
+            3566
+          ],
+          [
+            3062,
+            3555
+          ],
+          [
+            3062,
+            3570
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/Scorpion",
+      "tableNote": "Pins of the Scorpion page's 'Wilderness (West of the Air Obelisk)' line; the task page lists this place only in its monster table.",
+      "monsterKeys": [
+        "scorpion#level-14"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Krystilia's task list: level 5-9 Wilderness.",
+      "routes": [
+        {
+          "methodId": "amulet-of-glory-edgeville",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Air_Obelisk",
+      "routesNote": "Air Obelisk page: 'using an Amulet of glory to Edgeville can be used to bank and run to the obelisk' (level 7 Wilderness); the scorpions are west of it."
+    },
+    {
+      "id": "lava-maze-king-scorpions",
+      "name": "Lava Maze (King Scorpions)",
+      "table": {
+        "plane": 0,
+        "pins": [
+          [
+            3090,
+            3841
+          ],
+          [
+            3075,
+            3848
+          ],
+          [
+            3070,
+            3829
+          ],
+          [
+            3070,
+            3836
+          ]
+        ],
+        "amount": null,
+        "multiCombat": "unknown",
+        "cannon": "unknown",
+        "safespot": "unknown"
+      },
+      "tableSource": "https://oldschool.runescape.wiki/w/King_Scorpion",
+      "tableNote": "Pins of the King Scorpion page's Lava Maze line; Krystilia's task list names the Lava Maze king scorpions.",
+      "monsterKeys": [
+        "king-scorpion"
+      ],
+      "wilderness": true,
+      "wildernessNote": "Lava Maze page: 'around level 40-45'.",
+      "routes": [
+        {
+          "methodId": "burning-amulet-lava-maze",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ghorrock-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-44",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "house-obelisk-level-35",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "revenant-cave-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Lava_Maze",
+      "routesNote": "Lava Maze page: the burning amulet teleports 'directly to the maze's entrance on the west side'; Ghorrock Teleport (the tablet goes to the same plateau) and the level 44 obelisk also reach the west side; the level 35 obelisk and the Revenant cave teleport land near the south-east side. Webs in the maze need a slash weapon or knife."
+    },
+    {
+      "id": "ardougne-zoo",
+      "row": "[[Ardougne Zoo]]",
+      "name": "Ardougne Zoo",
+      "monsterKeys": [
+        "scorpion#level-14",
+        "pit-scorpion"
+      ],
+      "rowNote": "Amount cell: '3 Scorpions (level 14), 4 Pit scorpions'; row note 'In an enclosure.'",
+      "routes": [
+        {
+          "methodId": "ardougne-teleport",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "ardougne-teleport-tablet",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "fairy-ring-djp",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        },
+        {
+          "methodId": "walk-from-east-ardougne",
+          "path": [],
+          "then": "walk",
+          "transitions": 0
+        }
+      ],
+      "routesSource": "https://oldschool.runescape.wiki/w/Ardougne_Zoo"
+    }
+  ]
+}
