@@ -137,9 +137,7 @@ Requires JDK 11 or newer (developed on JDK 17, compiled with `--release 11`). Us
 ```
 
 Logging in to a dev client with a Jagex account needs the one-time setup in RuneLite's wiki:
-[Using Jagex Accounts](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts). The in-client test
-checklist is [`docs/MANUAL_TEST.md`](docs/MANUAL_TEST.md); [`docs/RELEASE.md`](docs/RELEASE.md) covers testing a
-build and submitting to the Plugin Hub.
+[Using Jagex Accounts](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts). 
 
 ## License
 
