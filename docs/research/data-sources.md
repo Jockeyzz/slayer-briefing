@@ -1,6 +1,6 @@
 # Data sources: monsters, equipment, slayer tasks
 
-Checked 2026-12-08. Raw downloads are cached under `tools/datagen/.cache/research/` (gitignored); trimmed samples are in `docs/research/samples/`.
+Checked 2026-12-08. Raw downloads are cached under `tools/datagen/.cache/research/` (gitignored).
 
 ## 1. Wiki DPS calculator JSON (`weirdgloop/osrs-dps-calc`)
 
@@ -20,14 +20,10 @@ How checked: `curl` of the URLs above, field census with Python; directory listi
 ### Monster fields (every record has all of these)
 `id` (one NPC id; other ids of the same version are **not** listed), `name`, `version` (e.g. "Catacombs of Kourend"), `image`, `level`, `speed` (ticks), `style` (list of free-text strings or null), `size`, `max_hit` (**string**, e.g. `"8"`, `"66 (Melee)"`), `skills{atk,def,hp,magic,ranged,str}`, `offensive{atk,magic,magic_str,ranged,ranged_str,str}`, `defensive{stab,slash,crush,magic,light,standard,heavy,flat_armour}`, `attributes` (list: undead, demon, spectral, dragon, fiery, vampyre1/2/3, kalphite, golem, flying, xerician, rat, penance, leafy, shade), `immunities{burn}`, `is_slayer_monster` (bool), `weakness` (`null` or `{element: fire|earth|air|water|none, severity: int %}` — 1,247 monsters have one).
 
-Sample: `samples/dpscalc-monster-abyssal-demon.json`.
-
 `style` is messy free text (65 distinct values: "Crush", "Magical melee", "Dragonfire", "Typeless|Typeless Stab", "Magic (100% prayer penetration)", stray control characters …). The generator must normalise to {melee-stab/slash/crush, ranged, magic, dragonfire, typeless, other} and keep the raw string.
 
 ### Equipment fields
 `id`, `name`, `version`, `slot` (head, cape, neck, ammo, weapon, body, shield, legs, hands, feet, ring), `image`, `speed` (ticks, weapons), `category` (weapon category: "Whip", "Stab Sword", "Powered Staff", "Powered Book", …; empty for non-weapons), `bonuses{str,ranged_str,magic_str,prayer}`, `offensive{stab,slash,crush,magic,ranged}`, `defensive{stab,slash,crush,magic,ranged}`, `isTwoHanded`, `weight`.
-
-Sample: `samples/dpscalc-equipment-whip-slayerhelm-i.json`.
 
 ### Missing from the calculator JSON (need other sources)
 | Needed | In calc JSON? | Source found |
@@ -44,7 +40,7 @@ Sample: `samples/dpscalc-equipment-whip-slayerhelm-i.json`.
 
 ## 2. Game cache dump (`abextm/osrs-cache`)
 
-**What it is:** decoded OSRS cache published as GitHub releases. Release used: `2026-12-01-rev243`, asset `dump-2026-12-01-rev243.tar.gz` (35,217,512 B). Contains `item_defs/`, `npc_defs/`, `dbtable/`, `dbrow/`, `param_defs/`, `enums/`, `structs/`, `var_bits/`… as JSON. How checked: `gh api repos/abextm/osrs-cache/releases`, download, `tar`, Python. Sample: `samples/cache-dump-slayer-and-params.json`.
+**What it is:** decoded OSRS cache published as GitHub releases. Release used: `2026-12-01-rev243`, asset `dump-2026-12-01-rev243.tar.gz` (35,217,512 B). Contains `item_defs/`, `npc_defs/`, `dbtable/`, `dbrow/`, `param_defs/`, `enums/`, `structs/`, `var_bits/`… as JSON. How checked: `gh api repos/abextm/osrs-cache/releases`, download, `tar`, Python.
 
 Findings:
 

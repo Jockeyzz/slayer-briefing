@@ -12,9 +12,9 @@ import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
 /**
- * Layer 3 (docs/TESTING.md): core formulas against the wiki DPS calculator run as an oracle
- * (tools/oracle/golden.py), run with the real {@link EffectModifierSource}. Tolerances: max hit, attack speed, attack roll and defence roll exact; accuracy and DPS
- * within 0.1% relative. Expected values are never edited; a disagreement is investigated and explained here.
+ * Layer 3 (docs/TESTING.md): core formulas against expected values from the wiki's DPS calculator (osrs-dps-calc),
+ * run with the real {@link EffectModifierSource}. Tolerances: max hit, attack speed, attack roll and defence roll
+ * exact; accuracy and DPS within 0.1% relative. Expected values are never edited; a disagreement is investigated and explained here.
  */
 @RunWith(Parameterized.class)
 public class GoldenCoreDpsTest

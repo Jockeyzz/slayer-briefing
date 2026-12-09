@@ -1693,7 +1693,7 @@
   }
  ],
  "dataDpsCalcCommit": "880ab3f324ebea2644681d835448ab9d45c04f5c",
- "generatedBy": "python3 tools/oracle/golden.py --effects tools/oracle/cases/effects.json effects",
+ "generatedBy": "osrs-dps-calc reference run (driver kept outside this repository)",
  "note": "Generated; never edit expected values. Monster and item stats were checked equal in both data sets.",
  "oracle": {
   "commit": "69eb3b45194c34c35a7f6aa976baea4f9b925ac4",

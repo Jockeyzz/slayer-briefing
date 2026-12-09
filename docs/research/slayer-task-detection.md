@@ -4,8 +4,8 @@ Researched 2026-12-08.
 
 ## Sources read
 
-- `runelite/runelite` at commit `53b7a5ec927c2afd2d2ae9c43b369a86a0de23a1` (master, 2026-12-04), sparse clone in
-  `tools/oracle/.cache/runelite` (gitignored).
+- `runelite/runelite` at commit `53b7a5ec927c2afd2d2ae9c43b369a86a0de23a1` (master, 2026-12-04), read from a local sparse
+  clone.
   - `runelite-client/src/main/java/net/runelite/client/plugins/slayer/SlayerPlugin.java` (851 lines)
   - `.../slayer/Task.java`, `SlayerPluginService.java`, `SlayerPluginServiceImpl.java`, `SlayerConfig.java`
 - Our build target, from the Gradle cache:

@@ -27,4 +27,3 @@ __pycache__/
 
 # macOS
 .DS_Store
-tools/oracle/cases/sweep.json

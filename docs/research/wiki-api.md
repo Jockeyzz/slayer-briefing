@@ -21,8 +21,6 @@ bucket('infobox_monster')
 - **Bulk:** `limit(5000)` returned all **3,377** monster rows (≈640 KB) in one request; `offset(5000)` returned 0. One request covers the whole monster set.
 - Repeated fields come back as JSON arrays (`id`, `slayer_category`, `assigned_by`, `attack_style`, `max_hit`).
 
-Sample: `samples/wiki-bucket-infobox-monster-abyssal-demon.json`.
-
 ### `infobox_monster` fields we need
 `id` (repeated text NPC ids per version), `version_anchor`, `combat_level`, `poisonous`, `attribute`, `max_hit`, `slayer_level`, `slayer_category`, `assigned_by`, `attack_style`, `attack_speed`, `elemental_weakness`, `elemental_weakness_percent`, `poison_resistance`, `venom_resistance`, `cannon_immune`, `thrall_immune`, `burn_immune`, `freeze_resistance`, plus all stat/bonus fields. Full list in the cached schema.
 
@@ -41,8 +39,8 @@ Value hygiene observed over all 3,377 rows (the generator must normalise and kee
 ## Slayer tasks and locations (page wikitext)
 Fetch with `action=parse&page=<title>&prop=wikitext&format=json&formatversion=2`.
 - **`Slayer task`** page: "List of assignments" table: Slayer level, task link, superiors/alternatives, locations, required items (e.g. nose peg / slayer helmet), other requirements (quests, combat), masters. Useful for `task-info.json` required items.
-- **Per-master task tables** (amount, extended amount, unlock requirement, alternatives, weight): on `Duradel/Slayer assignments`, `Nieve/Slayer assignments`, `Turael/Slayer assignments`, `Mazchna/Slayer assignments` (transcluded subpages); inline on the master pages `Mortimer`, `Krystilia`, `Konar quo Maten`, `Chaeldar`, `Vannaka`, `Spria`. Column sets differ per master (Konar adds "Possible locations"; Krystilia adds wilderness level). Sample: `samples/wiki-wikitext-duradel-assignments-head.txt`.
-- **`Slayer task/<Task>`** pages (209 titles under that prefix, many redirects/aliases): `{{Infobox Slayer}}` with per-master amounts and weights, a "Monster variants" table, and a **"Locations" table** with columns Location, Maplink (coordinates), Amount, Multicombat, Cannonable, Safespottable, Notes. This is the best seed for curated `locations.json`. Sample: `samples/wiki-wikitext-slayer-task-abyssal-demons-locations.txt`.
+- **Per-master task tables** (amount, extended amount, unlock requirement, alternatives, weight): on `Duradel/Slayer assignments`, `Nieve/Slayer assignments`, `Turael/Slayer assignments`, `Mazchna/Slayer assignments` (transcluded subpages); inline on the master pages `Mortimer`, `Krystilia`, `Konar quo Maten`, `Chaeldar`, `Vannaka`, `Spria`. Column sets differ per master (Konar adds "Possible locations"; Krystilia adds wilderness level).
+- **`Slayer task/<Task>`** pages (209 titles under that prefix, many redirects/aliases): `{{Infobox Slayer}}` with per-master amounts and weights, a "Monster variants" table, and a **"Locations" table** with columns Location, Maplink (coordinates), Amount, Multicombat, Cannonable, Safespottable, Notes. This is the best seed for curated `locations.json`.
 - Note the masters now include **Mortimer** (wiki: "the second-highest level Slayer master" is Duradel, "after Mortimer"), and Metal dragons is one combined task since 27 Aug 2025. Plan for 12 masters including variants (Steve/Nieve, Kuradal/Duradel).
 
 ## Monster locations

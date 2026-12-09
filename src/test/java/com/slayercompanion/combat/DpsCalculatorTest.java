@@ -43,7 +43,8 @@ public class DpsCalculatorTest
 	@Test
 	public void whipLashMatchesTheHandCheck()
 	{
-		// docs/research/oracle.md: max hit 25, rolls 15768 / 12096, DPS 3.2202910286492 (hand + oracle).
+		// Worked by hand from the wiki formula pages and matched by osrs-dps-calc: max hit 25, rolls 15768 / 12096,
+		// DPS 3.2202910286492.
 		DpsResult r = calculator().calculate(loadout(style("WHIP", "Lash"), item(WHIP)), MAXED, monster(ABYSSAL_DEMON),
 			CombatAssumptions.NONE);
 		assertEquals(CombatStyle.MELEE, r.getCombatStyle());

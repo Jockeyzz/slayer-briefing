@@ -4,7 +4,7 @@ import static org.junit.Assert.assertEquals;
 import org.junit.Test;
 
 /**
- * Hand-computed examples from the wiki formula pages (worked in docs/research/oracle.md, "Proven result").
+ * Hand-computed examples from the wiki formula pages.
  */
 public class HitFormulasTest
 {

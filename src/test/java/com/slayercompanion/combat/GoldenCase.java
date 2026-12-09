@@ -26,8 +26,8 @@ import lombok.Value;
 import net.runelite.api.Skill;
 
 /**
- * One golden DPS case from {@code src/test/resources/golden/*.json} (written by tools/oracle/golden.py), turned
- * into our inputs.
+ * One golden DPS case from {@code src/test/resources/golden/*.json} (expected values from the osrs-dps-calc
+ * reference calculator; each file records the calculator commit), turned into our inputs.
  */
 @Value
 final class GoldenCase

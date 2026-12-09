@@ -424,7 +424,7 @@ when a set is complete.
 
 ---
 
-## 11. Settled (against the oracle, `tools/oracle/golden.py`, 73 core cases)
+## 11. Settled (against the osrs-dps-calc reference calculator, 73 core cases)
 
 - **A1 resolved:** magic effective level = ⌊visible Magic × prayer⌋ + invisible style bonus + **9**. Autocast and manual
   casts add 0 (+9 total); powered-staff Accurate adds the data's "+2 Magic" (= Combat Options' +3 with +8). 28 cases

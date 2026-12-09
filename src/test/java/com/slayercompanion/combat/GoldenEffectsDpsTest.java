@@ -14,8 +14,8 @@ import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
 /**
- * Layer 3 (docs/TESTING.md): step-09 effects against the wiki DPS calculator run as an oracle
- * (tools/oracle/effects_cases.py, golden.py --effects). Same tolerances as {@link GoldenCoreDpsTest}: max hit, attack
+ * Layer 3 (docs/TESTING.md): equipment effects against expected values from the wiki's DPS calculator
+ * (osrs-dps-calc). Same tolerances as {@link GoldenCoreDpsTest}: max hit, attack
  * speed and both rolls exact; accuracy and DPS within 0.1% relative. Expected values are never edited. Where the
  * oracle and the wiki disagree, the engine follows the wiki and the case is listed in {@link #KNOWN} with the reason
  * and a bound on the difference.

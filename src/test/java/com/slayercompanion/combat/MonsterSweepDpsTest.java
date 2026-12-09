@@ -11,7 +11,7 @@ import org.junit.Test;
 /**
  * Layer 3 sweep: every bundled monster whose stats equal the oracle's, attacked by a plain whip, rune crossbow and
  * fire surge (plus the spell of its elemental weakness), off task and without effect items
- * (tools/oracle/sweep.py, {@code golden/effects-sweep.json}). It catches monster-side rules — immunities, damage
+ * ({@code golden/effects-sweep.json}). It catches monster-side rules — immunities, damage
  * reductions, weaknesses — the engine would otherwise miss. Same tolerances as the other golden tests.
  *
  * <p>Monsters the engine does not model match the oracle on are listed in {@link #NOT_MODELLED} (by key before the

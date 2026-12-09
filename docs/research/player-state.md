@@ -4,7 +4,7 @@ Researched 2026-12-08.
 
 ## Sources read
 
-- `runelite/runelite` at commit `53b7a5ec927c2afd2d2ae9c43b369a86a0de23a1`, sparse clone in `tools/oracle/.cache/runelite`:
+- `runelite/runelite` at commit `53b7a5ec927c2afd2d2ae9c43b369a86a0de23a1`, read from a local sparse clone:
   - `runelite-api/.../api/Client.java` (skill getters lines 88-102, `getAccountType` 207-214, `runScript` 1605-1615)
   - `api/Quest.java` (`getState`, lines 262-274), `api/QuestState.java`, `api/ScriptID.java:137`, `api/events/StatChanged.java`,
     `api/vars/AccountType.java`, `api/Varbits.java` (deprecated; javadoc for `ACCOUNT_TYPE` lines 583-594)
